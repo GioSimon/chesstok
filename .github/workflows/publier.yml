@@ -38,7 +38,7 @@ jobs:
           fi
           if [ "$nombre" -eq 1 ]; then
             dossier=$(dirname "$videos")
-            [[ "$dossier" =~ ^publications/[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::Dossier inattendu"; exit 1; }
+            [[ "$dossier" =~ ^publications/[0-9]{4}-[0-9]{2}-[0-9]{2}-(matin|midi|soir)$ ]] || { echo "::error::Dossier inattendu"; exit 1; }
             echo "dossier=$dossier" >> "$GITHUB_OUTPUT"
           fi
 

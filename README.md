@@ -1,9 +1,10 @@
 # Chesstok
 
-Chaque jour : une vidéo de problème d'échecs est créée, déposée ici, puis envoyée sur TikTok par Buffer.
+Trois fois par jour (matin, midi, soir) : une vidéo de problème d'échecs est créée, déposée ici, puis envoyée
+sur TikTok par Buffer.
 
-1. `python -m chesstok.creer` prend le prochain problème de `problemes.json`, le vérifie et écrit
-   `publications/AAAA-MM-JJ/` (`video.mp4` et `publication.json`, qui contient la légende).
+1. `python -m chesstok.creer --creneau matin` (ou `midi`, `soir`) prend le prochain problème de `problemes.json`, le vérifie et écrit
+   `publications/AAAA-MM-JJ-matin/` (`video.mp4` et `publication.json`, qui contient la légende).
 2. Le commit sur `main` déclenche `.github/workflows/publier.yml`, qui lance `envoyer.py`.
 3. Le reçu `envoi.json` est ajouté au dossier. Il empêche de publier deux fois la même vidéo.
 

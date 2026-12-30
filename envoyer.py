@@ -1,6 +1,6 @@
 """Envoie une publication sur TikTok par Buffer. Bibliothèque standard uniquement.
 
-python envoyer.py publications/AAAA-MM-JJ
+python envoyer.py publications/AAAA-MM-JJ-matin
 Sans PUBLICATION_ACTIVE=oui, le script contrôle les fichiers et n'envoie rien.
 """
 import base64

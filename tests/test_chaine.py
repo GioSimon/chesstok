@@ -107,13 +107,13 @@ class Generation(unittest.TestCase):
             (t / "publications").mkdir()
             shutil.copy(RACINE / "problemes.json", t)
             (t / "problemes.json").write_text(json.dumps([OPERA]), "utf-8")
-            creer("2026-01-01", t)
-            self.assertEqual((t / "publications/2026-01-01/video.mp4").read_bytes()[4:8], b"ftyp")
+            creer("2026-01-01", "matin", t)
+            self.assertEqual((t / "publications/2026-01-01-matin/video.mp4").read_bytes()[4:8], b"ftyp")
             with self.assertRaises(SystemExit):
-                creer("2026-01-01", t)
+                creer("2026-01-01", "matin", t)
             with self.assertRaises(SystemExit):
-                creer("2026-01-02", t)
-            self.assertFalse((t / "publications/2026-01-02").exists())
+                creer("2026-01-01", "midi", t)
+            self.assertFalse((t / "publications/2026-01-01-midi").exists())
 
     def test_mauvaise_solution_refusee(self):
         with self.assertRaises(ValueError):
