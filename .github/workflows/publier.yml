@@ -1,0 +1,66 @@
+name: Publier sur TikTok
+
+on:
+  push:
+    branches: [main]
+    paths: ["publications/*/video.mp4"]
+
+permissions:
+  contents: write  # pour enregistrer le reçu d'envoi
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Trouver la vidéo ajoutée par ce commit
+        id: video
+        env:
+          AVANT: ${{ github.event.before }}
+          APRES: ${{ github.sha }}
+        run: |
+          if ! git cat-file -e "$AVANT^{commit}" 2>/dev/null; then
+            AVANT=$(git hash-object -t tree /dev/null)
+          fi
+          videos=$(git diff --name-only --diff-filter=A "$AVANT" "$APRES" -- 'publications/*/video.mp4')
+          nombre=$(printf '%s' "$videos" | grep -c . || true)
+          if [ "$nombre" -gt 1 ]; then
+            echo "::error::$nombre vidéos dans un seul envoi : une seule est autorisée."; exit 1
+          fi
+          if [ "$nombre" -eq 1 ]; then
+            dossier=$(dirname "$videos")
+            [[ "$dossier" =~ ^publications/[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::Dossier inattendu"; exit 1; }
+            echo "dossier=$dossier" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Envoyer à Buffer
+        if: steps.video.outputs.dossier
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_CANAL: ${{ vars.BUFFER_CANAL }}
+          PUBLICATION_ACTIVE: ${{ vars.PUBLICATION_ACTIVE }}
+          DOSSIER: ${{ steps.video.outputs.dossier }}
+        run: python3 envoyer.py "$DOSSIER"
+
+      - name: Enregistrer le reçu
+        if: always() && steps.video.outputs.dossier
+        env:
+          DOSSIER: ${{ steps.video.outputs.dossier }}
+        run: |
+          [ -f "$DOSSIER/envoi.json" ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DOSSIER/envoi.json"
+          git diff --cached --quiet && exit 0
+          git commit -m "Reçu d'envoi $(basename "$DOSSIER")"
+          git pull --rebase origin main
+          git push origin HEAD:main
