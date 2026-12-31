@@ -8,6 +8,10 @@ sur TikTok par Buffer.
 2. Le commit sur `main` déclenche `.github/workflows/publier.yml`, qui lance `envoyer.py`.
 3. Le reçu `envoi.json` est ajouté au dossier. Il empêche de publier deux fois la même vidéo.
 
+Chaque vidéo a un style différent (type de problème, accroche, couleurs, compte à rebours, sons, chute) tiré au hasard
+sans répéter les plus récents. `historique.csv` garde les paramètres de chaque vidéo. Le lien TikTok est dans `envoi.json`.
+Les textes se modifient dans `chesstok/textes.py`.
+
 ## Mise en service
 
 1. Relier le compte TikTok (public) à [Buffer](https://buffer.com).
@@ -26,7 +30,7 @@ Pour tout arrêter, supprimer `PUBLICATION_ACTIVE`.
 - Installation : `pip install -r requirements.txt`, plus `ffmpeg` et `libcairo2`.
 - Tests : `python -m unittest discover -s tests`
 - Réserve de problèmes : télécharger la [base Lichess](https://database.lichess.org/), `pip install zstandard`, puis
-  `python -m chesstok.reserve lichess_db_puzzle.csv.zst --nombre 400`.
+  `python -m chesstok.reserve lichess_db_puzzle.csv.zst --nombre 130`.
 - Si un envoi échoue en cours de route, regarder dans Buffer avant de le relancer.
 
 ## Crédits

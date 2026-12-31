@@ -1,4413 +1,523 @@
 [
- {
-  "id": "opera-1858",
-  "fen": "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16",
-  "solution": [
-   "b3b8",
-   "d7b8",
-   "d1d8"
-  ],
-  "mat_en": 2,
-  "source": "Paul Morphy, Paris, 1858"
- },
- {
-  "id": "006pe",
-  "fen": "r4r2/2q1Nb2/5Qpk/2n4p/pp5P/8/1PP2PP1/2KR3R w - - 0 29",
-  "solution": [
-   "e7f5",
-   "h6h7",
-   "f6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/006pe"
- },
- {
-  "id": "009BH",
-  "fen": "3r3k/6p1/4Q3/4B3/1p3P2/4PKP1/3q4/8 w - - 18 52",
-  "solution": [
-   "e6h6",
-   "h8g8",
-   "h6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/009BH"
- },
- {
-  "id": "00IUW",
-  "fen": "8/2p1r1kp/5pp1/3P3r/4P3/2N1QbPq/PPP2R1P/5RK1 b - - 4 23",
-  "solution": [
-   "h3g3",
-   "h2g3",
-   "h5h1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00IUW"
- },
- {
-  "id": "00KHR",
-  "fen": "8/6pk/1Q1p2n1/4p3/2P3P1/P2PPK1P/1B6/4q3 b - - 2 35",
-  "solution": [
-   "g6h4",
-   "f3e4",
-   "e1h1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00KHR"
- },
- {
-  "id": "00TRo",
-  "fen": "7k/2r3p1/1p2p2b/3p2NQ/1q1P4/1p6/5R2/6K1 w - - 2 39",
-  "solution": [
-   "h5e8",
-   "b4f8",
-   "f2f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00TRo"
- },
- {
-  "id": "00Ueq",
-  "fen": "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20",
-  "solution": [
-   "h1h8",
-   "g8h8",
-   "g6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00Ueq"
- },
- {
-  "id": "00WqT",
-  "fen": "r4r2/1ppb1p2/p2p2p1/5P1k/4P3/2PBB1R1/PKP2P1q/8 w - - 5 27",
-  "solution": [
-   "d3e2",
-   "h5h4",
-   "e3g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00WqT"
- },
- {
-  "id": "00Wyh",
-  "fen": "2r5/8/8/pNp1r2p/4NppP/1P1k4/2R2K2/8 w - - 0 43",
-  "solution": [
-   "c2d2",
-   "d3e4",
-   "b5d6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00Wyh"
- },
- {
-  "id": "00ZEc",
-  "fen": "1r3b2/5p1k/3P1qRP/r1n1p3/ppB5/P2Q1P2/1PP5/1K6 w - - 1 36",
-  "solution": [
-   "g6g7",
-   "h7h6",
-   "d3h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00ZEc"
- },
- {
-  "id": "00he6",
-  "fen": "2k5/pp3p2/5q2/2bNp1p1/4P1Pr/1n3BK1/PPP3P1/R2Q4 b - - 4 23",
-  "solution": [
-   "f6f4",
-   "d5f4",
-   "e5f4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00he6"
- },
- {
-  "id": "00k2Z",
-  "fen": "5rk1/8/8/p1pR4/P1Pb4/1P1p2P1/6P1/1R2K3 b - - 4 38",
-  "solution": [
-   "d4c3",
-   "e1d1",
-   "f8f1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00k2Z"
- },
- {
-  "id": "00mRr",
-  "fen": "8/2Q3pp/1p1pk1r1/1PnN4/2P1n3/6P1/1r3PK1/8 w - - 7 42",
-  "solution": [
-   "c7e7",
-   "e6f5",
-   "d5e3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00mRr"
- },
- {
-  "id": "00ouE",
-  "fen": "2r5/2r3k1/1p2Qp1p/p2p2p1/3P4/4P1P1/PPq2P1R/KR6 b - - 0 30",
-  "solution": [
-   "c2b1",
-   "a1b1",
-   "c7c1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00ouE"
- },
- {
-  "id": "00qk4",
-  "fen": "3r4/ppN1kppp/5n2/8/1n3Nb1/4P3/1B3PPP/2R1KB1R b K - 1 18",
-  "solution": [
-   "b4c2",
-   "c1c2",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00qk4"
- },
- {
-  "id": "00rNc",
-  "fen": "1q5r/p3kpp1/2Q1p2p/3pP2P/2n3P1/2N2P2/PrP1N3/K3R2R b - - 1 26",
-  "solution": [
-   "b2a2",
-   "c3a2",
-   "b8b2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00rNc"
- },
- {
-  "id": "00tgU",
-  "fen": "r4rk1/pbpp2p1/1p4Qp/3Nn3/3q1N2/3B4/PP3PPP/5RK1 w - - 6 21",
-  "solution": [
-   "d5e7",
-   "g8h8",
-   "g6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/00tgU"
- },
- {
-  "id": "015Di",
-  "fen": "r2k1bnr/p1pp1Bpp/1p6/4N1q1/3p4/2P5/PP2QPbP/RN2K2R w KQ - 0 11",
-  "solution": [
-   "e5c6",
-   "g2c6",
-   "e2e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/015Di"
- },
- {
-  "id": "01CQ7",
-  "fen": "1n3r1k/p5pp/8/7Q/4P3/2NPB3/PPP3qP/R2KRr2 b - - 4 21",
-  "solution": [
-   "f1e1",
-   "d1e1",
-   "f8f1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01CQ7"
- },
- {
-  "id": "01Qdr",
-  "fen": "6k1/pp4p1/7p/1PPp4/P2b2rq/5QN1/6PP/4R2K b - - 0 30",
-  "solution": [
-   "h4h2",
-   "h1h2",
-   "g4h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01Qdr"
- },
- {
-  "id": "01QgQ",
-  "fen": "r1qk4/pp4Q1/4p3/2p1Pp1B/7P/6P1/P5K1/8 w - - 0 42",
-  "solution": [
-   "g7f8",
-   "d8c7",
-   "f8d6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01QgQ"
- },
- {
-  "id": "01XlK",
-  "fen": "r3qr2/2pn3k/p2p1P1b/1p4pp/3PN3/P2Q4/1PP2P2/2K4R w - - 1 23",
-  "solution": [
-   "e4g5",
-   "h7h8",
-   "d3h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01XlK"
- },
- {
-  "id": "01YlD",
-  "fen": "8/P7/7p/1N1b4/5k2/7K/3r4/R7 b - - 0 48",
-  "solution": [
-   "d5e6",
-   "h3h4",
-   "d2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01YlD"
- },
- {
-  "id": "01c20",
-  "fen": "2kr3r/Qpp3pp/6n1/nq1Pp1p1/4B1P1/B1P4P/1P6/2KbR3 w - - 0 25",
-  "solution": [
-   "e4f5",
-   "d8d7",
-   "a7a8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01c20"
- },
- {
-  "id": "01cKS",
-  "fen": "k1r4r/3bbppp/1Qn1q3/1N1n4/5B2/5N2/PPP2PPP/R4RK1 w - - 5 18",
-  "solution": [
-   "b6a6",
-   "c6a7",
-   "a6a7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01cKS"
- },
- {
-  "id": "01ehq",
-  "fen": "2kr3r/1bpp1ppp/1b4q1/p3Pn2/PpN5/1BPP1P2/3BQ1PP/R4R1K b - - 0 18",
-  "solution": [
-   "f5g3",
-   "h2g3",
-   "g6h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01ehq"
- },
- {
-  "id": "01eqy",
-  "fen": "6r1/p1qk4/QbN5/3p1p2/8/4P1P1/P7/1R2R1K1 b - - 0 32",
-  "solution": [
-   "c7g3",
-   "g1f1",
-   "g3g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01eqy"
- },
- {
-  "id": "01f7r",
-  "fen": "3r3k/7p/6p1/4p3/4Bp2/q4P1Q/2R1K1PP/8 b - - 2 39",
-  "solution": [
-   "a3e3",
-   "e2f1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01f7r"
- },
- {
-  "id": "01hEk",
-  "fen": "4r2r/p1p2kp1/2p2p2/2Qb4/8/2B3Nq/PPP2R1P/5RK1 b - - 11 30",
-  "solution": [
-   "h3g3",
-   "h2g3",
-   "h8h1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01hEk"
- },
- {
-  "id": "01hRk",
-  "fen": "3k3r/ppNb4/3B1p2/6pp/2B1P1n1/3P2KP/PPn3P1/7R b - - 0 19",
-  "solution": [
-   "h5h4",
-   "g3f3",
-   "c2d4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01hRk"
- },
- {
-  "id": "01lcr",
-  "fen": "2r3k1/5p1p/4pQpP/Bb1p4/p2P4/q2BPP2/1rPK2P1/3R3R b - - 0 25",
-  "solution": [
-   "a3d3",
-   "d2e1",
-   "d3e3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01lcr"
- },
- {
-  "id": "01mLC",
-  "fen": "7k/p1q4p/5Pp1/1ppb4/3n1PQ1/2KP4/PP6/2R1R3 b - - 1 27",
-  "solution": [
-   "c7a5",
-   "b2b4",
-   "a5b4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01mLC"
- },
- {
-  "id": "01wIv",
-  "fen": "3r4/p5R1/8/2p2p1k/4rB2/1KP2bR1/PP3P2/8 b - - 4 40",
-  "solution": [
-   "f3d1",
-   "b3a3",
-   "e4a4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/01wIv"
- },
- {
-  "id": "021Dc",
-  "fen": "r2q1rk1/pbp2pb1/1p1pp1p1/n5n1/3BP3/P1NP3Q/BPP2PP1/R3K2R w KQ - 0 15",
-  "solution": [
-   "h3h8",
-   "g7h8",
-   "h1h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/021Dc"
- },
- {
-  "id": "022ib",
-  "fen": "2kr4/2p2pp1/8/1R2PP1p/6n1/8/1Q4PP/3q2BK b - - 2 28",
-  "solution": [
-   "d1g1",
-   "h1g1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/022ib"
- },
- {
-  "id": "024CM",
-  "fen": "r3r1k1/pp3pp1/5Q1p/2b1q3/8/4PP1P/P2PKP2/6RR w - - 1 20",
-  "solution": [
-   "g1g7",
-   "g8h8",
-   "f6h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/024CM"
- },
- {
-  "id": "0265C",
-  "fen": "6k1/2p1r3/1p1p2p1/p2P2N1/P1P3PQ/3bq2P/5R1K/8 w - - 1 41",
-  "solution": [
-   "f2f8",
-   "g8f8",
-   "h4h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0265C"
- },
- {
-  "id": "02Cq3",
-  "fen": "r1k4r/1p1nQ1p1/p4p2/1N3P1p/3P4/2P5/q5PP/4R2K w - - 0 26",
-  "solution": [
-   "e7e8",
-   "h8e8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02Cq3"
- },
- {
-  "id": "02D70",
-  "fen": "1r4k1/pr2Bpp1/2p3b1/3n4/N1B5/P4P2/KP5P/R5R1 b - - 0 24",
-  "solution": [
-   "b7b2",
-   "a4b2",
-   "d5c3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02D70"
- },
- {
-  "id": "02DwR",
-  "fen": "k7/P7/1K6/1N6/2n5/4p1p1/8/8 w - - 2 60",
-  "solution": [
-   "b6a6",
-   "e3e2",
-   "b5c7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02DwR"
- },
- {
-  "id": "02GG8",
-  "fen": "4r3/K1B4R/P1kP2p1/8/8/r5P1/7P/8 b - - 0 41",
-  "solution": [
-   "a3a6",
-   "a7a6",
-   "e8a8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02GG8"
- },
- {
-  "id": "02Jjx",
-  "fen": "2r2k2/p4p2/1p2p2P/6QP/2r1P3/2q5/P7/1K1R3R w - - 3 30",
-  "solution": [
-   "d1d8",
-   "c8d8",
-   "g5d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02Jjx"
- },
- {
-  "id": "02LXB",
-  "fen": "1br1r1k1/p1qb1ppp/5n2/1p1N4/1P1P3n/3QPN1P/3BBPP1/2R2RK1 b - - 0 20",
-  "solution": [
-   "h4f3",
-   "g2f3",
-   "c7h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02LXB"
- },
- {
-  "id": "02MvQ",
-  "fen": "2kr3r/pppn1ppp/8/8/3P2n1/5N1q/PPP1BN2/R1BQR1K1 b - - 0 20",
-  "solution": [
-   "h3g3",
-   "g1f1",
-   "g3f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02MvQ"
- },
- {
-  "id": "02a72",
-  "fen": "4R3/6Q1/2p5/7p/1P4nq/3P3P/2Pk1rP1/5RK1 b - - 2 35",
-  "solution": [
-   "f2f1",
-   "g1f1",
-   "h4f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02a72"
- },
- {
-  "id": "02gM8",
-  "fen": "4k1r1/8/p7/2pP2b1/P5p1/7p/2BNr1PP/R3R2K b - - 1 34",
-  "solution": [
-   "h3g2",
-   "h1g1",
-   "g5e3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02gM8"
- },
- {
-  "id": "02ljf",
-  "fen": "2kr2n1/pppnqp2/6p1/4p2r/3BNP1p/3P1Q1P/P1P3B1/R5K1 w - - 0 17",
-  "solution": [
-   "e4d6",
-   "c7d6",
-   "f3b7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02ljf"
- },
- {
-  "id": "02mvf",
-  "fen": "3r4/1Q3ppk/1p2q2p/1R6/2P1p3/1P2P1PP/5P2/3R3K b - - 0 34",
-  "solution": [
-   "e6h3",
-   "h1g1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02mvf"
- },
- {
-  "id": "02nli",
-  "fen": "r2q2rk/pp1n2np/2p5/3pPp2/3P1Q1N/8/PPP2PPP/R4RK1 w - f6 0 19",
-  "solution": [
-   "h4g6",
-   "h7g6",
-   "f4h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02nli"
- },
- {
-  "id": "02o2h",
-  "fen": "r5k1/pQp2ppp/5q2/2P5/7r/P3B3/1P2nPPP/R4R1K b - - 0 19",
-  "solution": [
-   "h4h2",
-   "h1h2",
-   "f6h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02o2h"
- },
- {
-  "id": "02pdf",
-  "fen": "r1b3k1/pp5p/2p3r1/3p4/2Pb3q/3P1R2/PP2Q1B1/R4K2 w - - 0 27",
-  "solution": [
-   "e2e8",
-   "g8g7",
-   "e8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02pdf"
- },
- {
-  "id": "02zWb",
-  "fen": "4r2r/ppp3pp/2b2k2/5pN1/5P2/4R3/PPP4P/2K1R3 w - - 8 24",
-  "solution": [
-   "e3e6",
-   "e8e6",
-   "e1e6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/02zWb"
- },
- {
-  "id": "036WH",
-  "fen": "6k1/p4ppp/2Q5/3p4/PP1P4/4r1qP/4r1P1/R5RK b - - 0 28",
-  "solution": [
-   "g3h3",
-   "g2h3",
-   "e3h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/036WH"
- },
- {
-  "id": "036i1",
-  "fen": "4B3/8/1p5p/2p2bp1/PPkp1p2/2P2P1P/3K2P1/8 w - - 1 41",
-  "solution": [
-   "e8f7",
-   "f5e6",
-   "f7e6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/036i1"
- },
- {
-  "id": "037GX",
-  "fen": "5Q2/7p/6p1/8/6Pk/P3q2P/1P5K/3q4 w - - 1 49",
-  "solution": [
-   "f8f6",
-   "e3g5",
-   "f6f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/037GX"
- },
- {
-  "id": "037Iw",
-  "fen": "3r2r1/1kpq1p1B/pp2b3/4P3/8/2B5/nPP2QPP/1K1RR3 b - - 1 22",
-  "solution": [
-   "d7d1",
-   "e1d1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/037Iw"
- },
- {
-  "id": "037lM",
-  "fen": "r4r1k/5p1p/2p2b1N/P7/4n3/8/6RP/6RK w - - 0 34",
-  "solution": [
-   "g2g8",
-   "f8g8",
-   "h6f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/037lM"
- },
- {
-  "id": "039ga",
-  "fen": "r2q2r1/4p2k/3p1bpB/p7/1P6/2N2P2/1PP3P1/2KR3R w - - 0 24",
-  "solution": [
-   "h6f8",
-   "f6h4",
-   "h1h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/039ga"
- },
- {
-  "id": "03L37",
-  "fen": "r4rn1/2pbq1k1/p1n1pN2/1p1pP1p1/3P2P1/2N5/PPP2P2/R3KB1R w KQ - 0 18",
-  "solution": [
-   "h1h7",
-   "g7g6",
-   "f1d3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03L37"
- },
- {
-  "id": "03VTn",
-  "fen": "r1bq1b1r/pppk2pp/2n2n2/4Q3/4P3/6P1/PPP2P1P/RNB1KB1R w KQ - 1 9",
-  "solution": [
-   "f1h3",
-   "f6g4",
-   "h3g4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03VTn"
- },
- {
-  "id": "03W5g",
-  "fen": "4r3/pp1n1r1k/6p1/2p5/2B2P2/1P2P1R1/PB1q3P/2R2K2 w - - 0 29",
-  "solution": [
-   "g3h3",
-   "h7g8",
-   "h3h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03W5g"
- },
- {
-  "id": "03etK",
-  "fen": "r4r2/pR6/3p4/2b3Bp/N1B1P1bP/kP4p1/P5P1/n6K w - - 1 27",
-  "solution": [
-   "g5c1",
-   "a3a2",
-   "a4c3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03etK"
- },
- {
-  "id": "03iZt",
-  "fen": "r4rk1/ppp3pR/2np1qQ1/8/8/2P2NB1/PP3KP1/1Bb5 w - - 1 19",
-  "solution": [
-   "h7h8",
-   "g8h8",
-   "g6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03iZt"
- },
- {
-  "id": "03lYP",
-  "fen": "3r1k1r/pp1Q1ppp/2n3q1/1B6/8/8/PP3PPP/4R1K1 w - - 4 20",
-  "solution": [
-   "d7d8",
-   "c6d8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03lYP"
- },
- {
-  "id": "03nXf",
-  "fen": "1r4k1/6p1/n2p4/p1pP2rp/2P1Q3/P4q1P/3P1P1K/1BR2R2 b - - 2 29",
-  "solution": [
-   "g5g2",
-   "h2h1",
-   "f3h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03nXf"
- },
- {
-  "id": "03ojQ",
-  "fen": "8/2k4P/2p5/1p1b4/5r2/2K3Q1/P1P2P2/2b5 b - - 0 43",
-  "solution": [
-   "b5b4",
-   "c3d3",
-   "d5c4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03ojQ"
- },
- {
-  "id": "03r58",
-  "fen": "r4r1k/pQ4pp/8/P7/1P4Nn/2P3Nb/4Bq1P/R3R2K b - - 2 24",
-  "solution": [
-   "h3g2",
-   "b7g2",
-   "f2g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03r58"
- },
- {
-  "id": "03tOG",
-  "fen": "3r2k1/1p2P2p/1b4pq/pP1P1r2/P7/3Q2P1/6PN/R3R2K b - - 0 32",
-  "solution": [
-   "h6h2",
-   "h1h2",
-   "f5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03tOG"
- },
- {
-  "id": "03wxG",
-  "fen": "5rk1/p4ppp/2p5/1p3b2/5P2/2P3P1/P2Q1q1P/RN2R2K b - - 0 25",
-  "solution": [
-   "f5e4",
-   "e1e4",
-   "f2f1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03wxG"
- },
- {
-  "id": "03x8Z",
-  "fen": "8/3R4/6R1/2k2p2/7P/1P1P2K1/1PPb2P1/5r2 b - - 0 36",
-  "solution": [
-   "d2f4",
-   "g3h3",
-   "f1h1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/03x8Z"
- },
- {
-  "id": "042G3",
-  "fen": "6rk/5prp/p4Q2/1p1bP1q1/7R/3B4/2P3PP/6RK b - - 4 29",
-  "solution": [
-   "d5g2",
-   "g1g2",
-   "g5g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/042G3"
- },
- {
-  "id": "047Iw",
-  "fen": "6k1/1bq2p1p/p1p2Bn1/1p3NP1/5n2/1BP4P/PP1r2P1/4R1K1 w - - 0 28",
-  "solution": [
-   "e1e8",
-   "g6f8",
-   "f5h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/047Iw"
- },
- {
-  "id": "04E5q",
-  "fen": "5r1k/p3q1pp/1p6/3pB3/3Pb3/2P3Q1/P5PP/5RK1 w - - 0 28",
-  "solution": [
-   "g3g7",
-   "e7g7",
-   "f1f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04E5q"
- },
- {
-  "id": "04JOd",
-  "fen": "4rr2/pp1b3p/5npk/q1p3N1/8/2N1Q3/PP3PPP/R3K2R w KQ - 8 20",
-  "solution": [
-   "g5e6",
-   "g6g5",
-   "e3g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04JOd"
- },
- {
-  "id": "04MM6",
-  "fen": "2K5/5r2/2kbR3/4B2p/6p1/6P1/3P1P1P/8 b - - 7 61",
-  "solution": [
-   "f7f8",
-   "e6e8",
-   "f8e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04MM6"
- },
- {
-  "id": "04Q6b",
-  "fen": "r7/7R/2p2k2/3p4/pp6/qP1Br3/P1P1N1R1/1K6 w - - 0 29",
-  "solution": [
-   "g2g6",
-   "f6e5",
-   "h7h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04Q6b"
- },
- {
-  "id": "04QLv",
-  "fen": "6rk/p5pp/5p2/4pPR1/7Q/3P4/Pqr3PP/5RK1 w - - 0 27",
-  "solution": [
-   "h4h7",
-   "h8h7",
-   "g5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04QLv"
- },
- {
-  "id": "04kFZ",
-  "fen": "r2qr1k1/ppp2p1p/5pPB/8/6Q1/2P5/P1p3PP/bN3K1R w - - 0 20",
-  "solution": [
-   "g6h7",
-   "g8h7",
-   "g4g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04kFZ"
- },
- {
-  "id": "04lQ7",
-  "fen": "3rr1kb/5p1p/2R3pB/3b4/6P1/3R2N1/1PP3BP/7K b - - 0 28",
-  "solution": [
-   "e8e1",
-   "g3f1",
-   "e1f1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04lQ7"
- },
- {
-  "id": "04lpm",
-  "fen": "6k1/1pr5/p3p1K1/7p/PPp3b1/4q3/1Q1N4/5R2 w - - 1 37",
-  "solution": [
-   "b2h8",
-   "g8h8",
-   "f1f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04lpm"
- },
- {
-  "id": "04mRD",
-  "fen": "6k1/Qppb2p1/6p1/6B1/4PR2/6q1/P1P5/5K2 b - - 3 27",
-  "solution": [
-   "d7b5",
-   "c2c4",
-   "b5c4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04mRD"
- },
- {
-  "id": "04p2W",
-  "fen": "5k2/1p3p1p/p2r1Nnp/8/3pR3/1P6/1PP4P/6K1 w - - 3 33",
-  "solution": [
-   "e4e8",
-   "f8g7",
-   "f6h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04p2W"
- },
- {
-  "id": "04qkq",
-  "fen": "1nr2b1k/2q2p2/4pNp1/3pP3/3P3P/2p3R1/1P2QPP1/6K1 w - - 0 28",
-  "solution": [
-   "e2h5",
-   "g6h5",
-   "g3g8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/04qkq"
- },
- {
-  "id": "052aq",
-  "fen": "r7/2k3p1/1np1p2p/1p2p3/1P2P3/1R1NN2P/1K1R1PP1/r7 b - - 8 32",
-  "solution": [
-   "a8a2",
-   "b2c3",
-   "b6a4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/052aq"
- },
- {
-  "id": "05AVd",
-  "fen": "5r1k/p3RQbp/2pq2pB/1p5n/8/2N4P/PP3PP1/6K1 w - - 3 24",
-  "solution": [
-   "h6g7",
-   "h5g7",
-   "f7f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05AVd"
- },
- {
-  "id": "05FhO",
-  "fen": "3r4/ppR5/6kp/8/5P1P/1N4K1/PP1pr3/3R4 b - - 2 41",
-  "solution": [
-   "d8d3",
-   "g3g4",
-   "h6h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05FhO"
- },
- {
-  "id": "05FzB",
-  "fen": "r2q1rk1/1pp2p2/p3Bp1B/8/Pb1n4/1Q6/5PPP/R5K1 w - - 0 21",
-  "solution": [
-   "b3g3",
-   "g8h7",
-   "g3g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05FzB"
- },
- {
-  "id": "05NFa",
-  "fen": "r2Nk2r/2p5/p2p1n2/1pb1p1Q1/3nP1b1/1B1P2p1/PPP2PPP/RN3RK1 b kq - 4 15",
-  "solution": [
-   "d4e2",
-   "g1h1",
-   "h8h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05NFa"
- },
- {
-  "id": "05bmj",
-  "fen": "R4bk1/5rP1/5pR1/8/2r5/p5P1/6K1/1q6 w - - 0 42",
-  "solution": [
-   "g7f8q",
-   "g8h7",
-   "f8f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05bmj"
- },
- {
-  "id": "05egf",
-  "fen": "2q3k1/p2bQppp/1p2p3/3pP3/3P4/5N2/P4PPP/4K2R b K - 0 22",
-  "solution": [
-   "c8c1",
-   "e1e2",
-   "d7b5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05egf"
- },
- {
-  "id": "05kGI",
-  "fen": "Qnkrr3/1pb1Rp1p/2p5/3p1q2/N6P/2P3P1/PP3P2/2KR4 w - - 5 24",
-  "solution": [
-   "a4b6",
-   "c7b6",
-   "a8b7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05kGI"
- },
- {
-  "id": "05mQm",
-  "fen": "7k/1Q4p1/p6p/8/8/5rqP/P4rP1/R5RK b - - 4 29",
-  "solution": [
-   "g3h3",
-   "g2h3",
-   "f3h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05mQm"
- },
- {
-  "id": "05pgH",
-  "fen": "5rk1/3P4/6p1/3Pp3/4P3/6bB/2Q2P1q/1R2RK2 b - - 0 35",
-  "solution": [
-   "f8f2",
-   "c2f2",
-   "h2f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05pgH"
- },
- {
-  "id": "05vBE",
-  "fen": "3r1bnr/kpp2ppp/8/8/6B1/1q6/3Q1PPP/2KR3R w - - 0 17",
-  "solution": [
-   "d2a5",
-   "a7b8",
-   "d1d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05vBE"
- },
- {
-  "id": "05xMB",
-  "fen": "8/4p2k/3p4/4b1Q1/8/2pq4/5PR1/7K b - - 1 47",
-  "solution": [
-   "d3f1",
-   "g2g1",
-   "f1h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/05xMB"
- },
- {
-  "id": "063T7",
-  "fen": "2kr4/pp1q4/8/4Q3/8/4B1p1/PPP5/2R2R1K b - - 0 31",
-  "solution": [
-   "d7h3",
-   "h1g1",
-   "h3h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/063T7"
- },
- {
-  "id": "064Uf",
-  "fen": "r1b2Q2/1p6/p1pBkb1p/P3Nqp1/3P4/2P5/5PPP/6K1 w - - 3 25",
-  "solution": [
-   "f8f7",
-   "e6d6",
-   "e5c4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/064Uf"
- },
- {
-  "id": "066Vi",
-  "fen": "4r1k1/pQ1R1p1p/6p1/2P2q2/PP1b4/8/5PPP/5RK1 b - - 0 26",
-  "solution": [
-   "f5f2",
-   "f1f2",
-   "e8e1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/066Vi"
- },
- {
-  "id": "069CB",
-  "fen": "r3kbr1/pp2pp1p/5n2/3pN3/1P1Pn3/1N1QP3/q7/2RKR3 w q - 0 24",
-  "solution": [
-   "d3b5",
-   "e8d8",
-   "e5f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/069CB"
- },
- {
-  "id": "06ATO",
-  "fen": "1r3r1k/1p4p1/p3Q2p/8/NP5P/P5q1/8/2R3RK b - - 2 32",
-  "solution": [
-   "g3h4",
-   "e6h3",
-   "h4h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06ATO"
- },
- {
-  "id": "06FKc",
-  "fen": "3k3r/2p1n1p1/p1Qbbq1p/8/4p3/4B3/PPP2PPP/2KR3R w - - 4 18",
-  "solution": [
-   "d1d6",
-   "c7d6",
-   "e3b6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06FKc"
- },
- {
-  "id": "06G5n",
-  "fen": "2r3k1/p6p/1p1pbppB/4b3/2P1P2K/3B1R1P/6q1/1R3Q2 b - - 1 25",
-  "solution": [
-   "g6g5",
-   "h6g5",
-   "g2g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06G5n"
- },
- {
-  "id": "06IxM",
-  "fen": "4r3/1R4Pk/8/3p4/2nq3P/p7/PP6/K3R3 w - - 1 38",
-  "solution": [
-   "g7g8q",
-   "h7g8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06IxM"
- },
- {
-  "id": "06KvP",
-  "fen": "2Q5/1R4pk/3pB1p1/4n3/1P1b4/1P6/5r2/6K1 b - - 4 52",
-  "solution": [
-   "e5f3",
-   "g1h1",
-   "f2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06KvP"
- },
- {
-  "id": "06Owt",
-  "fen": "r2B1rk1/1pp2pp1/3p3p/p1b1p3/2b1n3/P1N4P/1PP2PPN/R2QR1K1 b - - 0 14",
-  "solution": [
-   "c5f2",
-   "g1h1",
-   "e4g3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06Owt"
- },
- {
-  "id": "06PGy",
-  "fen": "r3rk2/1p3pp1/pPp1pq2/R1PpQ3/1P1P1Pn1/3B3R/6PP/6K1 w - - 3 30",
-  "solution": [
-   "h3h8",
-   "f8e7",
-   "e5c7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06PGy"
- },
- {
-  "id": "06PHz",
-  "fen": "8/P7/2p5/2P5/2P1Pk1p/7p/6p1/6K1 b - - 0 43",
-  "solution": [
-   "f4g3",
-   "e4e5",
-   "h3h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06PHz"
- },
- {
-  "id": "06Pap",
-  "fen": "6rk/5p1p/2p2p2/4pN2/4P1Q1/1P5P/2q2rP1/3R3K w - - 22 35",
-  "solution": [
-   "g4g8",
-   "h8g8",
-   "d1d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06Pap"
- },
- {
-  "id": "06RCv",
-  "fen": "2k1r3/R5p1/2pn3p/2N5/P4bPP/1PB2P2/1KP1q3/8 w - - 1 33",
-  "solution": [
-   "a7a8",
-   "c8c7",
-   "c3a5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06RCv"
- },
- {
-  "id": "06SuH",
-  "fen": "3R4/5pk1/1p2pN2/2b1P1pp/5P2/1P5P/1r3P2/6K1 w - - 0 39",
-  "solution": [
-   "d8g8",
-   "g7h6",
-   "f4g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06SuH"
- },
- {
-  "id": "06TSO",
-  "fen": "r4r2/1p2Nppk/p2pb3/2n5/2P1P3/5PP1/PPB2K2/R7 w - - 0 24",
-  "solution": [
-   "a1h1",
-   "e6h3",
-   "h1h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06TSO"
- },
- {
-  "id": "06Y7i",
-  "fen": "6k1/ppp4p/3p2p1/3q4/2PP2Pb/3Q4/P2BK2P/3R4 b - - 0 27",
-  "solution": [
-   "d5g2",
-   "e2e3",
-   "h4g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06Y7i"
- },
- {
-  "id": "06YVZ",
-  "fen": "r6r/1pqk1pp1/pbnN3p/3pP3/Q6B/5N2/PP3PPP/6K1 w - - 0 22",
-  "solution": [
-   "a4g4",
-   "f7f5",
-   "g4f5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06YVZ"
- },
- {
-  "id": "06Yag",
-  "fen": "2r5/p3n3/1p1RP3/4k3/7Q/4K3/Pq3r1P/6R1 w - - 7 33",
-  "solution": [
-   "h4g3",
-   "f2f4",
-   "g3f4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06Yag"
- },
- {
-  "id": "06gG3",
-  "fen": "3r1rk1/pp5p/2p1q3/8/4N3/1Q4Pn/PPP3KP/R6R b - - 3 25",
-  "solution": [
-   "d8d2",
-   "e4d2",
-   "f8f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06gG3"
- },
- {
-  "id": "06kDw",
-  "fen": "r6k/p1pp2R1/1p5P/3PPb2/5q2/8/PP4Q1/4K3 w - - 0 35",
-  "solution": [
-   "g7h7",
-   "f5h7",
-   "g2g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06kDw"
- },
- {
-  "id": "06oAC",
-  "fen": "rn1qk2r/p1b1np1p/1pp3p1/3N4/B2P4/8/PP3PQP/R1B1K3 w Qkq - 1 16",
-  "solution": [
-   "d5f6",
-   "e8f8",
-   "c1h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06oAC"
- },
- {
-  "id": "06qkY",
-  "fen": "8/6p1/p3bp1P/P7/2p2k1K/2B4P/1P6/8 b - - 0 45",
-  "solution": [
-   "g7g5",
-   "h4h5",
-   "e6f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06qkY"
- },
- {
-  "id": "06udd",
-  "fen": "R7/5pbk/4p2p/4P1p1/4p3/3B2P1/1r3P1P/6K1 w - - 0 34",
-  "solution": [
-   "d3e4",
-   "f7f5",
-   "e5f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06udd"
- },
- {
-  "id": "06wsY",
-  "fen": "6rk/1p2b1q1/p1n5/5Q2/2Pp1p2/3P1N1p/PP3PbK/4RBR1 b - - 0 33",
-  "solution": [
-   "g7g3",
-   "f2g3",
-   "f4g3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06wsY"
- },
- {
-  "id": "06zQg",
-  "fen": "r2r4/RR6/5k2/p5p1/P3Kp2/8/6PP/8 w - - 0 37",
-  "solution": [
-   "b7b6",
-   "d8d6",
-   "b6d6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/06zQg"
- },
- {
-  "id": "070h2",
-  "fen": "3r1rk1/ppp2ppp/1b6/2q5/N1B2Bn1/5P2/PP3P1P/R1Q1R1K1 b - - 0 21",
-  "solution": [
-   "c5f2",
-   "g1h1",
-   "f2f3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/070h2"
- },
- {
-  "id": "074AR",
-  "fen": "6k1/p1Q2p1p/bp2pbp1/4N2P/5q2/1B6/PK4P1/8 w - - 0 31",
-  "solution": [
-   "c7f7",
-   "g8h8",
-   "f7f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/074AR"
- },
- {
-  "id": "074Hj",
-  "fen": "5rk1/3npr1p/p2p2pQ/1b1P2P1/2pBPP2/5K2/qpP5/1R5R w - - 5 26",
-  "solution": [
-   "h6g6",
-   "h7g6",
-   "h1h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/074Hj"
- },
- {
-  "id": "07KFG",
-  "fen": "1k5r/ppp3p1/3bQ3/3pB2r/3P4/2P2RP1/P1P1q1B1/5RK1 b - - 1 22",
-  "solution": [
-   "h5h1",
-   "g2h1",
-   "e2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07KFG"
- },
- {
-  "id": "07KkQ",
-  "fen": "r1bBk2r/pppp1ppp/2n5/2b1p3/4n3/P2P2P1/1PP2P1P/RN1QKBNR b KQkq - 0 6",
-  "solution": [
-   "c5f2",
-   "e1e2",
-   "c6d4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07KkQ"
- },
- {
-  "id": "07LQz",
-  "fen": "r3N1nk/p2R3p/1p6/5Qp1/8/2q2BK1/6PP/8 b - - 0 35",
-  "solution": [
-   "c3e1",
-   "g3h3",
-   "e1h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07LQz"
- },
- {
-  "id": "07Wce",
-  "fen": "r2qr3/1p1b1pk1/p2p2pp/3n1P2/3N4/1PQ5/1P4PP/R3R1K1 w - - 0 28",
-  "solution": [
-   "d4e6",
-   "g7g8",
-   "c3g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07Wce"
- },
- {
-  "id": "07a2d",
-  "fen": "8/8/2p1k1p1/8/qP3Q2/2PKP3/8/8 b - - 8 55",
-  "solution": [
-   "a4d1",
-   "d3e4",
-   "d1d5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07a2d"
- },
- {
-  "id": "07bg6",
-  "fen": "6k1/pb3ppp/1q1p4/8/N7/PP1Q1P1n/6PP/1R3R1K b - - 0 28",
-  "solution": [
-   "b6g1",
-   "f1g1",
-   "h3f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07bg6"
- },
- {
-  "id": "07dgL",
-  "fen": "2r1r1k1/6pp/p4p2/3p4/Rq1N4/1P1b3P/1QB2PP1/2K4R b - - 4 28",
-  "solution": [
-   "e8e1",
-   "h1e1",
-   "b4e1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07dgL"
- },
- {
-  "id": "07ocJ",
-  "fen": "1k6/ppp2Rpp/8/3n1Q2/3Pr1BK/8/2P1q3/3R4 b - - 13 31",
-  "solution": [
-   "e2h2",
-   "h4g5",
-   "h2h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07ocJ"
- },
- {
-  "id": "07u8v",
-  "fen": "7k/3R3p/p4rpB/1p1Pp3/5p2/1P6/1q4PP/2r2RK1 w - - 0 27",
-  "solution": [
-   "d7d8",
-   "f6f8",
-   "d8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/07u8v"
- },
- {
-  "id": "085bc",
-  "fen": "6k1/R5p1/4p1N1/4P2P/4n1P1/3pr3/8/5K2 w - - 0 45",
-  "solution": [
-   "a7a8",
-   "g8f7",
-   "a8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/085bc"
- },
- {
-  "id": "087Vd",
-  "fen": "1R3bk1/3qpp1p/3p2p1/3P4/p7/1r1P2P1/1Q2PPKP/8 w - - 4 26",
-  "solution": [
-   "b8f8",
-   "g8f8",
-   "b2h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/087Vd"
- },
- {
-  "id": "088JO",
-  "fen": "1r4rk/n4p2/p2p4/1p4B1/1PP2PQK/P2q4/7P/8 w - - 2 36",
-  "solution": [
-   "g5f6",
-   "g8g7",
-   "g4g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/088JO"
- },
- {
-  "id": "08FHm",
-  "fen": "8/5Kpk/p1Q5/1p3P2/8/2p3q1/P7/8 w - - 4 47",
-  "solution": [
-   "c6h1",
-   "g3h2",
-   "h1h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/08FHm"
- },
- {
-  "id": "08HtP",
-  "fen": "8/6k1/1R5p/5pp1/2BP1P1n/4P1KP/5P2/r7 b - - 0 36",
-  "solution": [
-   "a1g1",
-   "g3h2",
-   "h4f3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/08HtP"
- },
- {
-  "id": "08LpV",
-  "fen": "4N3/4R3/p5kp/3p1b2/8/1P4P1/1PPq3P/1K2R3 b - - 4 34",
-  "solution": [
-   "f5c2",
-   "b1a1",
-   "d2a5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/08LpV"
- },
- {
-  "id": "08Nqv",
-  "fen": "5r2/5pk1/p6p/np6/3P1R2/P1P2Q1P/2B3PK/r3q3 w - - 2 32",
-  "solution": [
-   "f4g4",
-   "g7h8",
-   "f3f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/08Nqv"
- },
- {
-  "id": "08aNk",
-  "fen": "5rk1/4Qppp/p2p4/2rB1P2/2P5/2q5/5PPP/4R1K1 w - - 4 26",
-  "solution": [
-   "e7f7",
-   "f8f7",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/08aNk"
- },
- {
-  "id": "08ixO",
-  "fen": "4kb1r/p1Brnpp1/2p4p/5P1n/3p3q/2N1Q2B/P1P4P/1R3K2 w k - 0 24",
-  "solution": [
-   "b1b8",
-   "d7d8",
-   "b8d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/08ixO"
- },
- {
-  "id": "08wFc",
-  "fen": "6N1/1P6/p3kpr1/P2p4/3R4/2PnP1b1/7P/1R3NK1 b - - 0 40",
-  "solution": [
-   "g3f2",
-   "g1h1",
-   "g6g1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/08wFc"
- },
- {
-  "id": "091zO",
-  "fen": "6r1/1k2B2p/p3B3/1p6/P7/5b2/1P3PPP/5RK1 b - - 1 28",
-  "solution": [
-   "g8g2",
-   "g1h1",
-   "g2g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/091zO"
- },
- {
-  "id": "094WA",
-  "fen": "4RR2/1r6/5p1p/5kpP/8/5P1K/pr4P1/8 w - - 0 48",
-  "solution": [
-   "g2g4",
-   "f5f4",
-   "f8f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/094WA"
- },
- {
-  "id": "094z6",
-  "fen": "8/p5rk/2p1pR2/2P1P2p/3Pp1bQ/P3b3/1B5P/7K b - - 1 35",
-  "solution": [
-   "g4f3",
-   "f6f3",
-   "g7g1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/094z6"
- },
- {
-  "id": "098Gu",
-  "fen": "r6k/1p3QrP/2p2N2/4pqp1/p4b2/8/P4PK1/R6R w - - 1 34",
-  "solution": [
-   "f7g8",
-   "g7g8",
-   "h7g8q"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/098Gu"
- },
- {
-  "id": "09BPt",
-  "fen": "5r2/1b2k1p1/p2npp2/1p1pN1Pp/1q1P3P/8/PP2NP2/1KQ5 w - - 0 34",
-  "solution": [
-   "c1c7",
-   "e7e8",
-   "c7d7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09BPt"
- },
- {
-  "id": "09D7N",
-  "fen": "6k1/pbr3p1/1p4Np/2n2B2/2P5/5P2/P5KP/3R4 w - - 1 31",
-  "solution": [
-   "d1d8",
-   "g8f7",
-   "d8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09D7N"
- },
- {
-  "id": "09Ff3",
-  "fen": "3k3r/p1R4P/4p3/4P3/1b3P2/4p3/P2nq3/K1R5 w - - 3 41",
-  "solution": [
-   "c7c8",
-   "d8e7",
-   "c1c7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09Ff3"
- },
- {
-  "id": "09Qv5",
-  "fen": "5rk1/5ppp/p6b/1p1N1Q2/4P3/8/PPPr1q2/1K4R1 w - - 2 27",
-  "solution": [
-   "d5f6",
-   "g8h8",
-   "f5h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09Qv5"
- },
- {
-  "id": "09SS5",
-  "fen": "r5k1/4Qpp1/6P1/8/2qp4/p3R3/5P2/6K1 w - - 0 33",
-  "solution": [
-   "e7e8",
-   "a8e8",
-   "e3e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09SS5"
- },
- {
-  "id": "09UvK",
-  "fen": "rn2k2r/pp3pp1/2p4p/2bpPq2/4n3/2PB1P2/PP4PP/RNBQ1R1K b kq - 2 12",
-  "solution": [
-   "e4g3",
-   "h2g3",
-   "f5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09UvK"
- },
- {
-  "id": "09XDD",
-  "fen": "8/ppp5/4R2p/6pk/6r1/2qPQ3/P5P1/7K w - - 2 37",
-  "solution": [
-   "e3h3",
-   "g4h4",
-   "g2g4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09XDD"
- },
- {
-  "id": "09Xh7",
-  "fen": "B4rk1/p1p5/3bp3/5pq1/3P2n1/2P5/PPQ1Pp2/R1B2K1R b - - 1 20",
-  "solution": [
-   "g4h2",
-   "h1h2",
-   "g5g1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09Xh7"
- },
- {
-  "id": "09YY4",
-  "fen": "r4r1k/ppp3pp/2n5/3Q2N1/3b1P2/1B4P1/PPPBq2P/R4b1K w - - 0 20",
-  "solution": [
-   "d5g8",
-   "f8g8",
-   "g5f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09YY4"
- },
- {
-  "id": "09apn",
-  "fen": "6rk/2R3p1/8/p3B3/P3Q1nP/6Pq/5r2/4RNK1 b - - 2 39",
-  "solution": [
-   "f2f1",
-   "e1f1",
-   "h3h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09apn"
- },
- {
-  "id": "09bcr",
-  "fen": "8/pp3Qpk/2p4p/5P1B/2Pnq2P/6PK/8/8 w - - 0 38",
-  "solution": [
-   "h5g6",
-   "h7h8",
-   "f7f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09bcr"
- },
- {
-  "id": "09hAA",
-  "fen": "7R/7P/8/5pr1/8/5k2/7K/8 b - - 0 63",
-  "solution": [
-   "f3f2",
-   "h8a8",
-   "g5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09hAA"
- },
- {
-  "id": "09krd",
-  "fen": "2q2rk1/1p3p2/p1b2B1p/8/P1Q2R2/1P6/N4PP1/7K b - - 0 26",
-  "solution": [
-   "c8h3",
-   "h1g1",
-   "h3g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09krd"
- },
- {
-  "id": "09uWW",
-  "fen": "8/1pR5/p4k2/8/7r/2N3p1/PPP3P1/4rBK1 b - - 2 29",
-  "solution": [
-   "h4h1",
-   "g1h1",
-   "e1f1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09uWW"
- },
- {
-  "id": "09vpf",
-  "fen": "rn5r/pp1p1ppp/4pk2/2Q5/1P6/6B1/P3B1PP/qN2K2n w - - 3 16",
-  "solution": [
-   "g3h4",
-   "g7g5",
-   "c5g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09vpf"
- },
- {
-  "id": "09xRv",
-  "fen": "6k1/6pp/Q3pp2/3p4/2pP1P2/2P2qP1/Pr6/4R1K1 w - - 0 34",
-  "solution": [
-   "a6e6",
-   "g8h8",
-   "e6c8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09xRv"
- },
- {
-  "id": "09zax",
-  "fen": "2k1r3/Qpp2pp1/3b4/1Pn4q/2Pp3n/P5B1/3N1P1P/4R1K1 w - - 0 24",
-  "solution": [
-   "a7a8",
-   "c8d7",
-   "a8e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/09zax"
- },
- {
-  "id": "0A9Wa",
-  "fen": "2k1r3/pR4Rp/8/8/2r5/8/6PP/5K2 b - - 0 30",
-  "solution": [
-   "c4f4",
-   "f1g1",
-   "e8e1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0A9Wa"
- },
- {
-  "id": "0A9Zd",
-  "fen": "Qnk4r/3r3q/1B2bn1b/1P2p3/2P3p1/6P1/3NK1BP/R6R w - - 0 25",
-  "solution": [
-   "a8b8",
-   "c8b8",
-   "a1a8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0A9Zd"
- },
- {
-  "id": "0ACBx",
-  "fen": "r4r2/pb1q1pkP/1p6/3pnp2/3p4/2P2P2/P2QN1P1/R3K2R w KQ - 0 23",
-  "solution": [
-   "d2h6",
-   "g7h8",
-   "h6f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0ACBx"
- },
- {
-  "id": "0AHmy",
-  "fen": "r4k1r/1p3p2/p3b3/3p4/3Q4/P2B1pN1/1P3P1q/2RR1K2 b - - 5 26",
-  "solution": [
-   "h2h1",
-   "g3h1",
-   "h8h1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AHmy"
- },
- {
-  "id": "0AKWD",
-  "fen": "r4r1k/2p3p1/p1Q4p/1p2b3/4B3/2P5/Pq5P/R3RN1K b - - 0 21",
-  "solution": [
-   "f8f1",
-   "e1f1",
-   "b2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AKWD"
- },
- {
-  "id": "0ANEk",
-  "fen": "2k5/2p2pp1/1pQp3p/pPb2P2/P1P4B/5P1P/6PK/q7 w - - 10 35",
-  "solution": [
-   "c6a8",
-   "c8d7",
-   "a8d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0ANEk"
- },
- {
-  "id": "0AasD",
-  "fen": "r1bq2kr/pppnb1p1/5n1p/4p1N1/4P3/2P5/PP1P2PP/RNBQ1RK1 w - - 0 10",
-  "solution": [
-   "d1b3",
-   "f6d5",
-   "b3d5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AasD"
- },
- {
-  "id": "0AgtT",
-  "fen": "2N4r/1p1k1ppp/1b6/4n3/6b1/4P3/PP3PPP/R3KB1R b KQ - 0 17",
-  "solution": [
-   "b6a5",
-   "b2b4",
-   "a5b4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AgtT"
- },
- {
-  "id": "0An5Y",
-  "fen": "2r3r1/2p5/kpQ1R3/pN1pPP2/6Pq/2P2K2/PP6/8 w - - 1 39",
-  "solution": [
-   "b5c7",
-   "c8c7",
-   "c6b6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0An5Y"
- },
- {
-  "id": "0AnkR",
-  "fen": "5rk1/3Q1ppp/2p5/pp4P1/5P2/1BP3n1/PP3qPK/3R4 w - - 4 27",
-  "solution": [
-   "d7f7",
-   "f8f7",
-   "d1d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AnkR"
- },
- {
-  "id": "0Aqjg",
-  "fen": "4Q3/p1p3k1/1p1p1qpp/2nP4/1PP5/K5P1/P1B4P/8 b - - 4 30",
-  "solution": [
-   "f6c3",
-   "c2b3",
-   "c3c1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Aqjg"
- },
- {
-  "id": "0ArJV",
-  "fen": "1r3k1r/p1b3p1/3qBB2/1p6/8/5Q2/PP3PP1/RN2R1K1 b - - 0 21",
-  "solution": [
-   "h8h1",
-   "g1h1",
-   "d6h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0ArJV"
- },
- {
-  "id": "0Av3a",
-  "fen": "r1b2r1k/pp2Np2/2p2bpp/6N1/2n5/6P1/PPP2PP1/4KB1R w K - 0 17",
-  "solution": [
-   "h1h6",
-   "h8g7",
-   "h6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Av3a"
- },
- {
-  "id": "0AwGs",
-  "fen": "6r1/1ppk4/p7/3p3p/3Pr2N/2RQ2PK/PP1N1q2/8 b - - 0 28",
-  "solution": [
-   "e4h4",
-   "g3h4",
-   "f2g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AwGs"
- },
- {
-  "id": "0AyJv",
-  "fen": "2k4r/q4pp1/p1P1r1p1/7n/3p1B2/1Q4P1/P5PP/1R5K w - - 5 31",
-  "solution": [
-   "b3b8",
-   "a7b8",
-   "b1b8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AyJv"
- },
- {
-  "id": "0AzsQ",
-  "fen": "8/2q3pk/7p/3p1p2/Q2B3K/2p2P1P/4N1P1/8 b - - 1 35",
-  "solution": [
-   "g7g5",
-   "h4h5",
-   "c7f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0AzsQ"
- },
- {
-  "id": "0B0Ch",
-  "fen": "1k2r3/1p2bp2/pP4p1/n6p/4nP1P/P2BP3/KN3P2/3RR3 b - - 0 27",
-  "solution": [
-   "e4c3",
-   "a2a1",
-   "a5b3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0B0Ch"
- },
- {
-  "id": "0B0R4",
-  "fen": "7k/1p5p/6p1/1P3q2/2Q5/3nr2P/6PB/5RK1 b - - 3 37",
-  "solution": [
-   "f5f1",
-   "g1f1",
-   "e3e1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0B0R4"
- },
- {
-  "id": "0B4BP",
-  "fen": "4r1k1/p4pp1/2Q4p/3p2q1/8/2PBNb2/PP3P1K/R7 b - - 4 23",
-  "solution": [
-   "g5h4",
-   "h2g1",
-   "h4h1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0B4BP"
- },
- {
-  "id": "0B7vX",
-  "fen": "r1q2rk1/2p2pp1/p1bb3p/1p2P3/3Q4/1BN4P/PPP3P1/3R1RBK b - - 0 18",
-  "solution": [
-   "c8h3",
-   "g1h2",
-   "h3g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0B7vX"
- },
- {
-  "id": "0B9Q5",
-  "fen": "5r2/1p1k4/2p5/3p4/2nPp2P/1BP3B1/6rR/KR6 b - - 6 38",
-  "solution": [
-   "f8a8",
-   "b3a2",
-   "a8a2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0B9Q5"
- },
- {
-  "id": "0BGs9",
-  "fen": "6k1/3R2p1/4p1Np/7P/8/1b6/1P1K4/7r w - - 4 35",
-  "solution": [
-   "d7d8",
-   "g8f7",
-   "d8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BGs9"
- },
- {
-  "id": "0BIxv",
-  "fen": "4r2k/1p4p1/p5b1/7p/1P1Bp3/2PqQ2P/5PPK/8 w - - 2 39",
-  "solution": [
-   "e3h6",
-   "h8g8",
-   "h6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BIxv"
- },
- {
-  "id": "0BK43",
-  "fen": "r1bq1rk1/pp4p1/2pp1Ppp/2bNp1N1/2B1P3/3P4/PPn1K1PP/R1B4n w - - 0 15",
-  "solution": [
-   "d5e7",
-   "g8h8",
-   "e7g6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BK43"
- },
- {
-  "id": "0BLYf",
-  "fen": "r6k/pR4b1/8/3p4/4n3/6Pp/PP5N/R6K b - - 0 34",
-  "solution": [
-   "e4g3",
-   "h1g1",
-   "g7d4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BLYf"
- },
- {
-  "id": "0BM2T",
-  "fen": "4r2k/1p2q2n/p1p2rQ1/8/PP6/3B3R/K1P5/8 w - - 5 42",
-  "solution": [
-   "h3h7",
-   "e7h7",
-   "g6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BM2T"
- },
- {
-  "id": "0BSo9",
-  "fen": "7k/p4pp1/1p2p2p/2b5/2q3P1/2B4P/P2Q1PK1/8 w - - 0 33",
-  "solution": [
-   "d2h6",
-   "h8g8",
-   "h6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BSo9"
- },
- {
-  "id": "0BTcc",
-  "fen": "5rk1/pp2b1p1/3p4/2p1pq2/2P2nQ1/1P1P3P/P5BK/2B3R1 w - - 0 30",
-  "solution": [
-   "g2d5",
-   "f4d5",
-   "g4g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BTcc"
- },
- {
-  "id": "0BThj",
-  "fen": "7r/7p/4Qp1k/3p4/8/1P5P/P1Pq2P1/7K w - - 0 29",
-  "solution": [
-   "e6f6",
-   "h6h5",
-   "g2g4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BThj"
- },
- {
-  "id": "0BTl3",
-  "fen": "3rk2r/1Bq2p2/p3pQ2/Pp2n3/8/1NN1b3/1PP2BP1/R4RK1 b k - 0 30",
-  "solution": [
-   "e5f3",
-   "g2f3",
-   "c7h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BTl3"
- },
- {
-  "id": "0BU4u",
-  "fen": "4kN2/pp3p1P/4pBp1/1b1pP3/5q2/6P1/P3nP1K/3Q3R b - - 0 26",
-  "solution": [
-   "f4f2",
-   "h2h3",
-   "f2g3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BU4u"
- },
- {
-  "id": "0BV7I",
-  "fen": "3r2k1/5R1p/1Q2p1p1/4P3/4pP2/B2b2P1/1P4rP/3K4 b - - 0 40",
-  "solution": [
-   "d3c2",
-   "d1c1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BV7I"
- },
- {
-  "id": "0BZUm",
-  "fen": "r7/2pb1r1k/1p1p1B2/2nPp1Q1/2P1Pn2/pPq4P/P2N1P2/1K4RR w - - 2 31",
-  "solution": [
-   "g5h4",
-   "f4h5",
-   "h4h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BZUm"
- },
- {
-  "id": "0BccL",
-  "fen": "r7/p1p1kp2/2P2N2/3PP3/P4q2/6p1/2Q2p2/5K2 w - - 2 38",
-  "solution": [
-   "c2c5",
-   "e7d8",
-   "c5f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BccL"
- },
- {
-  "id": "0Bd0K",
-  "fen": "Qqkr4/4bp1p/1p6/2nP2r1/8/4PP2/3N3P/RR5K w - - 7 30",
-  "solution": [
-   "a8c6",
-   "b8c7",
-   "a1a8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Bd0K"
- },
- {
-  "id": "0Bk9P",
-  "fen": "2n3k1/5pp1/4b2p/1pQp4/1P4q1/5r2/2B5/3KR3 w - - 0 38",
-  "solution": [
-   "c5c8",
-   "e6c8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Bk9P"
- },
- {
-  "id": "0Bl4Z",
-  "fen": "5bk1/1bN1pp2/6p1/4QnP1/2BB4/1P6/P2K4/7q w - - 6 43",
-  "solution": [
-   "c4f7",
-   "g8f7",
-   "e5e6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Bl4Z"
- },
- {
-  "id": "0BmRF",
-  "fen": "5r1k/2r4p/1q3p2/5P1b/p1p1P2P/3n2Q1/PP2B1RK/6R1 w - - 0 39",
-  "solution": [
-   "g3g8",
-   "f8g8",
-   "g2g8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BmRF"
- },
- {
-  "id": "0BoDL",
-  "fen": "r2q1bkr/3pn1pp/p2P2n1/1p6/8/5Q2/PP3PPP/R1BR2K1 w - - 1 16",
-  "solution": [
-   "f3b3",
-   "e7d5",
-   "b3d5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0BoDL"
- },
- {
-  "id": "0Boe4",
-  "fen": "7k/1p2N1p1/1p1p3p/1Q6/4Pp2/5q1P/rPPKR1r1/4R3 b - - 3 31",
-  "solution": [
-   "f3e3",
-   "d2d1",
-   "a2a1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Boe4"
- },
- {
-  "id": "0By39",
-  "fen": "8/1r3R2/1pkPp1p1/2n1P1P1/2PK2B1/8/p7/8 w - - 1 47",
-  "solution": [
-   "g4f3",
-   "c5e4",
-   "f3e4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0By39"
- },
- {
-  "id": "0C9Je",
-  "fen": "RQ6/7p/6bk/3B4/3b3P/5KP1/1r6/8 b - - 0 43",
-  "solution": [
-   "b2f2",
-   "f3g4",
-   "g6f5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0C9Je"
- },
- {
-  "id": "0CB3o",
-  "fen": "rn3rk1/pp3ppp/3p4/2pQ2B1/2B5/5b2/P1q3PP/R3RK2 w - - 0 16",
-  "solution": [
-   "d5f7",
-   "f8f7",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CB3o"
- },
- {
-  "id": "0CFPo",
-  "fen": "r3kb1r/5ppp/2b1pn2/1N6/8/4B3/PPP2PPP/3RK2R w Kkq - 0 13",
-  "solution": [
-   "b5c7",
-   "e8e7",
-   "e3c5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CFPo"
- },
- {
-  "id": "0CJ5Y",
-  "fen": "r3kb1r/1bq2ppp/p2p4/1p3P2/3nN3/1PP5/1P2Q1PP/R4RK1 w kq - 0 19",
-  "solution": [
-   "e4f6",
-   "e8d8",
-   "e2e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CJ5Y"
- },
- {
-  "id": "0CJhN",
-  "fen": "k7/1p4Q1/p7/7P/8/P4qP1/1Prr4/KR5R b - - 0 33",
-  "solution": [
-   "f3a3",
-   "b2a3",
-   "c2a2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CJhN"
- },
- {
-  "id": "0COtI",
-  "fen": "2k5/2b2rp1/p1p3pp/P7/R2PP1P1/3P3n/6K1/B4B2 b - - 1 40",
-  "solution": [
-   "f7f2",
-   "g2h3",
-   "f2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0COtI"
- },
- {
-  "id": "0CSpP",
-  "fen": "1r4k1/2qnppb1/n2p2p1/p1pP4/b1P1PNP1/PrBQ1P2/1P5R/2K2B1R w - - 8 23",
-  "solution": [
-   "h2h8",
-   "g7h8",
-   "h1h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CSpP"
- },
- {
-  "id": "0CXtC",
-  "fen": "8/pR6/2R5/k3p3/2P2p2/8/P2r1r2/4K3 w - - 5 43",
-  "solution": [
-   "b7b5",
-   "a5a4",
-   "c6a6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CXtC"
- },
- {
-  "id": "0CZyH",
-  "fen": "4B3/8/5kp1/4p2P/4PpK1/3n1P2/8/8 b - - 0 51",
-  "solution": [
-   "d3f2",
-   "g4h4",
-   "g6g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CZyH"
- },
- {
-  "id": "0CkFP",
-  "fen": "rnb2r1k/ppp1qppB/3p4/7Q/3N4/2n5/PPP2PPP/R3K2R w KQ - 0 11",
-  "solution": [
-   "h7e4",
-   "h8g8",
-   "h5h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CkFP"
- },
- {
-  "id": "0CmVT",
-  "fen": "8/3Qnk2/2pb1p2/1p6/1P1RPq2/7P/2P2PP1/6K1 b - - 0 37",
-  "solution": [
-   "f4c1",
-   "d4d1",
-   "c1d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CmVT"
- },
- {
-  "id": "0CtzN",
-  "fen": "3r2rk/pp4p1/2p2PPp/4q1PQ/8/3p4/P1P3KR/8 w - - 0 34",
-  "solution": [
-   "h5h6",
-   "g7h6",
-   "h2h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0CtzN"
- },
- {
-  "id": "0Cu8T",
-  "fen": "4R2r/kp6/p6q/P5p1/8/2P1P1P1/1P1Q4/R5K1 b - - 0 32",
-  "solution": [
-   "h6h1",
-   "g1f2",
-   "h8h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Cu8T"
- },
- {
-  "id": "0Cuyr",
-  "fen": "1k1r3r/ppp1Qp1p/2b5/6PP/3n4/7B/PP2PP2/R1B1K1R1 b Q - 0 20",
-  "solution": [
-   "d4c2",
-   "e1f1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Cuyr"
- },
- {
-  "id": "0Cvzc",
-  "fen": "r5k1/1b1q2b1/p1np1rQ1/1p4N1/3P1p2/2P5/PP3PP1/R3K2R w KQ - 0 18",
-  "solution": [
-   "h1h8",
-   "g8h8",
-   "g6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Cvzc"
- },
- {
-  "id": "0D5rw",
-  "fen": "6k1/Q4pbp/6p1/4q3/1PB5/P7/K7/8 w - - 1 45",
-  "solution": [
-   "a7f7",
-   "g8h8",
-   "f7g8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0D5rw"
- },
- {
-  "id": "0DILU",
-  "fen": "5r1k/2R3Rp/8/8/5N2/1B2K1P1/7r/5q2 w - - 0 59",
-  "solution": [
-   "g7h7",
-   "h2h7",
-   "f4g6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DILU"
- },
- {
-  "id": "0DLs5",
-  "fen": "1k1r4/pp1qbppp/2p1P3/5P1b/2B5/P1B4P/1PP2Q2/2K2R2 b - - 0 23",
-  "solution": [
-   "d7d1",
-   "f1d1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DLs5"
- },
- {
-  "id": "0DMB1",
-  "fen": "5k1r/3Rbpp1/8/1Bp4p/8/5K1P/1r6/4R3 w - - 0 32",
-  "solution": [
-   "d7d8",
-   "e7d8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DMB1"
- },
- {
-  "id": "0DOAq",
-  "fen": "r2q1rk1/1b2b3/pp2p2P/4PppQ/3P4/1P5R/PBPp3P/R5K1 w - - 0 20",
-  "solution": [
-   "h5g6",
-   "g8h8",
-   "g6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DOAq"
- },
- {
-  "id": "0DR8r",
-  "fen": "r4k2/1p4pQ/1P1p1b2/4p1N1/1p6/7P/3q1PP1/2R3K1 w - - 9 34",
-  "solution": [
-   "h7h8",
-   "f8e7",
-   "c1c7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DR8r"
- },
- {
-  "id": "0DTS7",
-  "fen": "r6N/ppp2Q1p/3k4/4p3/3nB1bq/8/PPPP2PP/RNB3KR b - - 0 16",
-  "solution": [
-   "h4e1",
-   "f7f1",
-   "d4e2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DTS7"
- },
- {
-  "id": "0DZXq",
-  "fen": "Q7/6R1/2Bp4/2n5/5k2/2P1p3/1r6/3K4 b - - 1 50",
-  "solution": [
-   "e3e2",
-   "d1c1",
-   "c5d3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DZXq"
- },
- {
-  "id": "0DduM",
-  "fen": "1q2r1rk/5p1p/3p1PpQ/3Pn3/1p1BPR2/7P/1P6/4R1K1 w - - 7 38",
-  "solution": [
-   "h6h7",
-   "h8h7",
-   "f4h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DduM"
- },
- {
-  "id": "0Dg0b",
-  "fen": "rn3rk1/ppp2ppp/8/3P1b2/2B2Bn1/3N2P1/PPPN1P1q/R2QRK2 b - - 8 15",
-  "solution": [
-   "f5d3",
-   "c2d3",
-   "h2f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Dg0b"
- },
- {
-  "id": "0Di6g",
-  "fen": "2rqkbQ1/1p1bn2N/2n5/1pp2r2/3p4/3P4/PPP2PPP/R3R1K1 w - - 2 18",
-  "solution": [
-   "g8g6",
-   "f5f7",
-   "h7f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Di6g"
- },
- {
-  "id": "0DslH",
-  "fen": "r7/8/8/5p1p/p5kP/R5P1/5KP1/8 w - - 0 55",
-  "solution": [
-   "a3f3",
-   "a4a3",
-   "f3f4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DslH"
- },
- {
-  "id": "0Dxl8",
-  "fen": "5r2/pp1r3k/5pRp/q2n4/3Q4/2PP1P2/P1PK1P1P/6R1 w - - 6 24",
-  "solution": [
-   "g6h6",
-   "h7h6",
-   "d4h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Dxl8"
- },
- {
-  "id": "0Dyg6",
-  "fen": "b3r1kr/2p4p/p5p1/2b4Q/2P3R1/1P6/PB2q1PP/5R1K w - - 2 24",
-  "solution": [
-   "g4g6",
-   "h7g6",
-   "h5h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Dyg6"
- },
- {
-  "id": "0DzMw",
-  "fen": "4rr1k/pp3qp1/2p4p/6p1/4bP1Q/2B4R/PP5P/5RK1 w - - 0 27",
-  "solution": [
-   "h4h6",
-   "h8g8",
-   "h6h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0DzMw"
- },
- {
-  "id": "0E0Sr",
-  "fen": "r1b3k1/4pr1p/2pp4/4b3/2B5/pPqQ4/P1P2PP1/2KR3R w - - 0 18",
-  "solution": [
-   "d3h7",
-   "g8f8",
-   "h7f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0E0Sr"
- },
- {
-  "id": "0E5BE",
-  "fen": "4r1k1/p4pb1/6p1/1pB5/1P6/P2K2Pp/2Q2PqP/1R2R3 b - - 0 27",
-  "solution": [
-   "g2d5",
-   "c5d4",
-   "d5d4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0E5BE"
- },
- {
-  "id": "0EDHN",
-  "fen": "8/5pkp/p2P1bp1/8/P1P2P1P/3RQ1K1/8/7q b - - 1 42",
-  "solution": [
-   "f6h4",
-   "g3g4",
-   "h7h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EDHN"
- },
- {
-  "id": "0EFOe",
-  "fen": "rn2N1k1/1b6/1p1pN2p/p1bp4/2P2PP1/1B6/PP5P/R1B2R1K b - - 0 24",
-  "solution": [
-   "d5c4",
-   "f1f3",
-   "b7f3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EFOe"
- },
- {
-  "id": "0EIMu",
-  "fen": "7Q/p1k2p2/8/3pP3/6q1/3BK2p/PP1NR3/2r5 b - - 2 35",
-  "solution": [
-   "d5d4",
-   "e3f2",
-   "g4g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EIMu"
- },
- {
-  "id": "0EV7I",
-  "fen": "6k1/5ppp/p2p4/1p2p3/4Pb1P/P1rRqP2/2Q1B1P1/3K3R b - - 1 26",
-  "solution": [
-   "e3c1",
-   "c2c1",
-   "c3c1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EV7I"
- },
- {
-  "id": "0EVg0",
-  "fen": "r1bqk2r/ppp1n2p/2np2p1/4N2Q/2BP4/N7/P4PPP/R3K2R w KQkq - 0 13",
-  "solution": [
-   "c4f7",
-   "e8f8",
-   "h5h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EVg0"
- },
- {
-  "id": "0EVtf",
-  "fen": "r3q2k/ppp1N3/4Q2p/3p4/4b3/8/PP4P1/K7 w - - 0 26",
-  "solution": [
-   "e6h6",
-   "e4h7",
-   "h6f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EVtf"
- },
- {
-  "id": "0EYL8",
-  "fen": "rn3rk1/ppp1nppp/4p3/4N3/2PPNq2/5b2/PPQ5/1K2R2R w - - 4 17",
-  "solution": [
-   "e4f6",
-   "g7f6",
-   "c2h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EYL8"
- },
- {
-  "id": "0EYrM",
-  "fen": "5rk1/1pp1Qpp1/6P1/3p2n1/1PnP1qP1/2P2P2/4R1K1/4R3 w - - 1 28",
-  "solution": [
-   "e7f8",
-   "g8f8",
-   "e2e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EYrM"
- },
- {
-  "id": "0Ejxh",
-  "fen": "8/2k5/7R/p1P2BB1/2b2P1P/P3b3/7r/1K6 b - - 6 42",
-  "solution": [
-   "c4a2",
-   "b1a1",
-   "e3d4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Ejxh"
- },
- {
-  "id": "0ElbW",
-  "fen": "8/pp2Q3/2p2Pp1/6r1/3p2k1/3P4/PPP1r2P/5RK1 b - - 2 34",
-  "solution": [
-   "g4h3",
-   "g1h1",
-   "e2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0ElbW"
- },
- {
-  "id": "0ErkL",
-  "fen": "2r2r2/2p2kpp/1p1pR3/3qpPQ1/6P1/7P/8/2R3K1 w - - 0 38",
-  "solution": [
-   "e6e7",
-   "f7g8",
-   "g5g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0ErkL"
- },
- {
-  "id": "0EtoC",
-  "fen": "8/7P/5k2/6p1/6Q1/5p1K/5P2/4q3 b - - 0 49",
-  "solution": [
-   "e1h1",
-   "h3g3",
-   "h1g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0EtoC"
- },
- {
-  "id": "0Ex7l",
-  "fen": "r1b2k2/2p4Q/p1n1p1B1/1p1pP1q1/3P2P1/5r2/PP3P2/RN2K2R b KQ - 2 18",
-  "solution": [
-   "g5c1",
-   "e1e2",
-   "c6d4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Ex7l"
- },
- {
-  "id": "0Eytw",
-  "fen": "6B1/R7/1n5k/6pp/4pK1P/2n1P1P1/pr2P3/8 w - - 0 59",
-  "solution": [
-   "h4g5",
-   "h6g6",
-   "g8h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Eytw"
- },
- {
-  "id": "0F2ke",
-  "fen": "r6k/1p1b1r1P/1q1p4/1Npnn1QP/2P5/pP1p4/P3B3/2K3R1 w - - 4 29",
-  "solution": [
-   "g5g8",
-   "a8g8",
-   "h7g8q"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0F2ke"
- },
- {
-  "id": "0F355",
-  "fen": "r1b2r2/1pqnb1pp/p2pk3/8/N3PP2/8/PPPQ2PP/2KR3R w - - 0 16",
-  "solution": [
-   "d2d5",
-   "e6f6",
-   "d5f5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0F355"
- },
- {
-  "id": "0F5TR",
-  "fen": "r4rk1/ppp2ppp/1b1p4/8/2BnPn1P/2N2P1b/PB1N3P/2RQ1R1K b - - 0 20",
-  "solution": [
-   "h3g2",
-   "h1g1",
-   "d4e2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0F5TR"
- },
- {
-  "id": "0FAoW",
-  "fen": "3r3k/4n2p/2b1B1p1/2Q1p3/2P1PP1q/3P4/7P/5RK1 w - - 0 31",
-  "solution": [
-   "c5e5",
-   "h4f6",
-   "e5f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FAoW"
- },
- {
-  "id": "0FBUL",
-  "fen": "r2q1rk1/ppp2pp1/3b4/7p/2B2n2/1QPP3P/PP1N1P2/R1B1R1K1 b - - 0 15",
-  "solution": [
-   "d8g5",
-   "g1f1",
-   "g5g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FBUL"
- },
- {
-  "id": "0FExD",
-  "fen": "3r1r1k/pp3p1B/5p1R/q1p5/8/4P1P1/PpQ2PP1/1K6 w - - 1 23",
-  "solution": [
-   "h7g8",
-   "h8g7",
-   "c2h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FExD"
- },
- {
-  "id": "0FFRu",
-  "fen": "3Q4/7p/2B5/5p1k/8/P1K2P2/6n1/7q w - - 3 58",
-  "solution": [
-   "c6e8",
-   "h5h6",
-   "d8f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FFRu"
- },
- {
-  "id": "0FHYg",
-  "fen": "7k/p5pp/2p5/2p5/2B1P3/2B1b1Pb/PP3r1P/4R2K b - - 5 26",
-  "solution": [
-   "h3g2",
-   "h1g1",
-   "f2e2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FHYg"
- },
- {
-  "id": "0FILw",
-  "fen": "r5k1/p2p1ppp/1p6/2rbP3/1K3P2/P5P1/1P4BP/R5R1 b - - 6 21",
-  "solution": [
-   "a7a5",
-   "b4a4",
-   "b6b5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FILw"
- },
- {
-  "id": "0FL7K",
-  "fen": "8/5R2/4pPpk/3pP3/3K2P1/6R1/1rp1r3/8 w - - 0 40",
-  "solution": [
-   "g4g5",
-   "h6h5",
-   "f7h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FL7K"
- },
- {
-  "id": "0FMBJ",
-  "fen": "2k3rr/Qb4q1/R2p1p2/5P2/1pP1n3/5NP1/1P5P/2BB1RK1 b - - 0 26",
-  "solution": [
-   "g7g3",
-   "h2g3",
-   "g8g3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FMBJ"
- },
- {
-  "id": "0FOuA",
-  "fen": "2k1r3/1pp2Q2/p4B2/1b6/8/5q2/PP3P2/3R2K1 w - - 0 26",
-  "solution": [
-   "f7e8",
-   "b5e8",
-   "d1d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FOuA"
- },
- {
-  "id": "0FPPK",
-  "fen": "1r5k/3R3n/1p1Q2p1/1Pp1p3/2P1P3/3P1nqp/8/5B1K w - - 5 48",
-  "solution": [
-   "d6b8",
-   "h7f8",
-   "b8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FPPK"
- },
- {
-  "id": "0FXwj",
-  "fen": "5rk1/4Q1p1/q5Bp/3p4/8/5pPb/5P2/4R1K1 w - - 4 35",
-  "solution": [
-   "e7f8",
-   "g8f8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FXwj"
- },
- {
-  "id": "0Facz",
-  "fen": "r1b1r1k1/pppp1p1p/5bp1/6BP/8/P7/1PP1Q2P/1R2KBq1 w - - 0 18",
-  "solution": [
-   "e2e8",
-   "g8g7",
-   "h5h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Facz"
- },
- {
-  "id": "0FgOs",
-  "fen": "r6r/p1p1n1p1/bp2Pk1p/3p1Pnq/5b2/2P1BN1P/PPQ3P1/RN4K1 w - - 0 23",
-  "solution": [
-   "e3d4",
-   "f4e5",
-   "d4e5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FgOs"
- },
- {
-  "id": "0Fjbt",
-  "fen": "8/2N2kp1/5p2/5p1p/P1n2K2/5PP1/7P/8 b - - 0 41",
-  "solution": [
-   "g7g5",
-   "f4f5",
-   "c4d6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Fjbt"
- },
- {
-  "id": "0FqnO",
-  "fen": "2rk1b1r/pQpB2pp/3p4/5P2/6nq/8/PPP2PPP/RNB1R1K1 b - - 0 14",
-  "solution": [
-   "h4f2",
-   "g1h1",
-   "f2e1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FqnO"
- },
- {
-  "id": "0FqyT",
-  "fen": "r4kbQ/p1p4R/1pq3p1/4r3/5PP1/8/PKP5/8 w - - 0 29",
-  "solution": [
-   "h8g7",
-   "f8e8",
-   "g7g8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FqyT"
- },
- {
-  "id": "0FrWm",
-  "fen": "5r2/1n2k3/3pp3/7Q/1P6/2PP2q1/P3K3/2R1R3 b - - 3 36",
-  "solution": [
-   "f8f2",
-   "e2d1",
-   "g3d3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FrWm"
- },
- {
-  "id": "0Ft0y",
-  "fen": "r2q1rk1/1bp1bppp/p2p2P1/2p2N1P/4P3/2N1n3/PPP2PQ1/2KR3R w - - 0 18",
-  "solution": [
-   "g6h7",
-   "g8h7",
-   "g2g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Ft0y"
- },
- {
-  "id": "0Ftc5",
-  "fen": "r1b2qk1/pp3ppp/8/8/2B5/5Q2/P1P2PPP/b3R1K1 w - - 0 16",
-  "solution": [
-   "f3f7",
-   "f8f7",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Ftc5"
- },
- {
-  "id": "0FuZh",
-  "fen": "6rk/pb6/1p5B/4n1N1/3p4/2P4Q/P4PPK/1q6 w - - 0 34",
-  "solution": [
-   "h6f8",
-   "b1h7",
-   "h3h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FuZh"
- },
- {
-  "id": "0Fvam",
-  "fen": "1k6/1p2NR2/p7/6rp/3p4/b2b1K1P/8/4R3 w - - 0 36",
-  "solution": [
-   "e7c6",
-   "b7c6",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Fvam"
- },
- {
-  "id": "0FxBz",
-  "fen": "r5nr/1p4pp/p3np2/8/1kP2B2/1P6/1K1N1bPP/R7 w - - 0 22",
-  "solution": [
-   "f4d6",
-   "e6c5",
-   "a1a4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0FxBz"
- },
- {
-  "id": "0Fyrm",
-  "fen": "5rk1/2p2pPp/p1n5/1p1p4/3P1Bb1/P1PB2P1/1PKN2QP/4r3 b - - 0 20",
-  "solution": [
-   "g4d1",
-   "c2b1",
-   "d1b3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Fyrm"
- },
- {
-  "id": "0G4T9",
-  "fen": "r7/2R4r/p1pN2pk/4Pb1p/7P/2N1q3/PPP3P1/1K1R4 w - - 11 26",
-  "solution": [
-   "d6f5",
-   "g6f5",
-   "d1d6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0G4T9"
- },
- {
-  "id": "0GAKS",
-  "fen": "3r4/p1q2prk/b4P1p/2p5/2pP3Q/2b5/P1PB2PP/3R2K1 w - - 0 26",
-  "solution": [
-   "h4h6",
-   "h7g8",
-   "h6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GAKS"
- },
- {
-  "id": "0GDxP",
-  "fen": "2k3r1/2B1bp2/1pqPp3/1N5p/2P3rP/1P4P1/5P1K/2RQ1R2 b - - 2 26",
-  "solution": [
-   "g4h4",
-   "g3h4",
-   "c6g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GDxP"
- },
- {
-  "id": "0GGxh",
-  "fen": "6k1/p5p1/1pbN2Qp/6r1/1P5q/2P1p2P/P5P1/5RK1 w - - 2 27",
-  "solution": [
-   "f1f8",
-   "g8f8",
-   "g6f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GGxh"
- },
- {
-  "id": "0GQuy",
-  "fen": "6k1/pR4p1/5p2/PP2b1p1/4P3/5PB1/2r3rP/6RK b - - 2 32",
-  "solution": [
-   "g2h2",
-   "g3h2",
-   "c2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GQuy"
- },
- {
-  "id": "0GRrt",
-  "fen": "rnbq3k/ppp2Qrp/8/4N1P1/2pb4/8/P4PP1/RN2K2R w KQ - 1 18",
-  "solution": [
-   "e5g6",
-   "g7g6",
-   "h1h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GRrt"
- },
- {
-  "id": "0GU1x",
-  "fen": "8/6pk/4p2p/3q4/3P1K2/2Q1PP1P/8/8 b - - 0 49",
-  "solution": [
-   "d5g5",
-   "f4e4",
-   "g5f5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GU1x"
- },
- {
-  "id": "0GY2R",
-  "fen": "8/kpp5/p4P2/4Q3/2P3P1/1P2RK2/P2q2P1/6r1 b - - 0 42",
-  "solution": [
-   "d2g2",
-   "f3f4",
-   "g2g4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GY2R"
- },
- {
-  "id": "0GY5k",
-  "fen": "2r1r3/1p2n2k/p2p1Qp1/8/P1q1PP2/3R4/1P4PP/6K1 w - - 0 25",
-  "solution": [
-   "d3h3",
-   "h7g8",
-   "h3h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GY5k"
- },
- {
-  "id": "0GaIB",
-  "fen": "3q2k1/1R3p1p/7K/p4R2/P1pP2P1/2P1P2P/8/8 b - - 0 36",
-  "solution": [
-   "d8h4",
-   "f5h5",
-   "h4f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GaIB"
- },
- {
-  "id": "0Ge5o",
-  "fen": "4Qr1k/pp4p1/3b4/3n1pN1/8/3P4/Pq1r1PPP/4R1K1 w - - 0 28",
-  "solution": [
-   "e8h5",
-   "h8g8",
-   "h5h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Ge5o"
- },
- {
-  "id": "0Glbb",
-  "fen": "r5k1/pp5p/1b2r1pB/2qb4/5QP1/3B2KP/1P6/3R1R2 w - - 6 28",
-  "solution": [
-   "f4f7",
-   "g8h8",
-   "h6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Glbb"
- },
- {
-  "id": "0GuWu",
-  "fen": "r2q1r1k/p3Nppp/8/2p1R3/4Q3/1Pb5/P1P3PP/R5K1 w - - 4 19",
-  "solution": [
-   "e4h7",
-   "h8h7",
-   "e5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GuWu"
- },
- {
-  "id": "0GwXU",
-  "fen": "8/pp4kp/2p2p2/3pnP1Q/4qB2/7K/P6P/8 w - - 2 34",
-  "solution": [
-   "f4h6",
-   "g7h8",
-   "h5e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GwXU"
- },
- {
-  "id": "0GzwQ",
-  "fen": "6k1/1R6/6P1/6K1/8/8/6pr/8 w - - 0 65",
-  "solution": [
-   "g5f6",
-   "g2g1q",
-   "b7b8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0GzwQ"
- },
- {
-  "id": "0H09a",
-  "fen": "rn2k3/pp4p1/3bp1p1/2pp2P1/3P3r/4BK2/PPP1P1Bq/RN2Q2R b q - 0 17",
-  "solution": [
-   "h4f4",
-   "e3f4",
-   "h2f4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0H09a"
- },
- {
-  "id": "0H5VI",
-  "fen": "3k4/R4pp1/B6p/2BPp3/4PnK1/5P2/1r4PP/8 b - - 13 37",
-  "solution": [
-   "b2g2",
-   "g4f5",
-   "g2g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0H5VI"
- },
- {
-  "id": "0H6cl",
-  "fen": "r4bkr/1b1pq1p1/p3P2p/np2P2Q/8/2n5/PPB3PP/R1B2RK1 w - - 1 17",
-  "solution": [
-   "h5f7",
-   "e7f7",
-   "e6f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0H6cl"
- },
- {
-  "id": "0H77I",
-  "fen": "2r3k1/1p4p1/4prQ1/p2p4/3q4/PP1B1P2/2P2P2/1K5R w - - 1 28",
-  "solution": [
-   "h1h8",
-   "g8h8",
-   "g6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0H77I"
- },
- {
-  "id": "0H9CV",
-  "fen": "3Q4/5qkp/2p5/2Pp2B1/p2P2PK/P2b4/8/8 w - - 16 50",
-  "solution": [
-   "g5h6",
-   "g7h6",
-   "d8g5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0H9CV"
- },
- {
-  "id": "0HJoc",
-  "fen": "r4k1r/pN1n1pp1/4p3/7q/3P1Q2/1P4P1/PB3PBn/R4RK1 b - - 4 19",
-  "solution": [
-   "h2f3",
-   "g2f3",
-   "h5h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HJoc"
- },
- {
-  "id": "0HNXV",
-  "fen": "6k1/6p1/p2N3p/2P5/3P1p2/1P1b1qP1/P4P1K/6Q1 b - - 0 40",
-  "solution": [
-   "f3h5",
-   "h2g2",
-   "f4f3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HNXV"
- },
- {
-  "id": "0HPUj",
-  "fen": "r5rk/5p1p/p6Q/2p3R1/1p1pp2P/8/PPP2q2/1K4R1 w - - 8 27",
-  "solution": [
-   "h6h7",
-   "h8h7",
-   "g5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HPUj"
- },
- {
-  "id": "0HV7e",
-  "fen": "5rk1/2pQ1ppp/p7/1p4q1/5b2/1BP2b1P/PP4P1/4RNK1 w - - 0 22",
-  "solution": [
-   "d7f7",
-   "f8f7",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HV7e"
- },
- {
-  "id": "0HWKA",
-  "fen": "5rk1/p4ppp/1p3q2/8/8/Q3R2P/PP1r1PP1/4R1K1 w - - 4 22",
-  "solution": [
-   "a3f8",
-   "g8f8",
-   "e3e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HWKA"
- },
- {
-  "id": "0HZWS",
-  "fen": "6n1/4k3/1p1p1qP1/1PpPpQ1K/2P3B1/3P4/8/8 b - - 4 49",
-  "solution": [
-   "f6h8",
-   "h5g5",
-   "h8h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HZWS"
- },
- {
-  "id": "0HZut",
-  "fen": "2k2b1r/1p1b2pp/1B1RQp2/8/q7/5p2/1PP2PPP/1NK5 w - - 1 25",
-  "solution": [
-   "e6e8",
-   "d7e8",
-   "d6d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HZut"
- },
- {
-  "id": "0HdAB",
-  "fen": "4Q3/k1p1P3/1p6/p2P1q2/7p/2P3rP/1P4P1/6RK b - - 0 42",
-  "solution": [
-   "g3h3",
-   "g2h3",
-   "f5h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HdAB"
- },
- {
-  "id": "0Hgmt",
-  "fen": "2r1k2r/1p3ppp/1q3b2/3P3Q/4B3/1N2P2P/K1P3P1/3R1R2 b k - 0 22",
-  "solution": [
-   "c8a8",
-   "a2b1",
-   "a8a1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Hgmt"
- },
- {
-  "id": "0HhNt",
-  "fen": "3r4/3r4/8/3pp3/2p1k3/Q6P/5KP1/8 w - - 0 46",
-  "solution": [
-   "a3f3",
-   "e4d4",
-   "f3e3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HhNt"
- },
- {
-  "id": "0HjnR",
-  "fen": "2k5/1ppr2p1/p3pB1r/2Pq2Q1/8/2P2P2/PPKn2PP/3R3R b - - 4 24",
-  "solution": [
-   "d5d3",
-   "c2c1",
-   "d3b1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HjnR"
- },
- {
-  "id": "0HoXP",
-  "fen": "r1b2rk1/ppQ4R/4p1B1/8/3q1P2/1P2p1P1/P4P2/2R1K3 b - - 0 22",
-  "solution": [
-   "d4d2",
-   "e1f1",
-   "d2f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0HoXP"
- },
- {
-  "id": "0I79d",
-  "fen": "r4kr1/1bpB3p/4pq2/8/1b2N3/5NP1/1BP1QP1P/2KR3R b - - 2 18",
-  "solution": [
-   "a8a1",
-   "b2a1",
-   "f6a1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0I79d"
- },
- {
-  "id": "0I7zw",
-  "fen": "4q2r/p4R1p/1b4pk/2ppP3/6P1/B1P5/P1P1K2P/5R2 w - - 1 22",
-  "solution": [
-   "a3c1",
-   "g6g5",
-   "f1f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0I7zw"
- },
- {
-  "id": "0I9II",
-  "fen": "r3k2r/p1Q4p/b1p1p3/6p1/4P3/2N1b3/PPP1B1qP/R2K4 w kq - 0 19",
-  "solution": [
-   "e2h5",
-   "e8f8",
-   "c7f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0I9II"
- },
- {
-  "id": "0IBAF",
-  "fen": "r1r2nk1/1p4q1/p2bpQB1/3p2P1/3P4/8/PPPB1P2/2K4R w - - 5 25",
-  "solution": [
-   "g6f7",
-   "g7f7",
-   "f6h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IBAF"
- },
- {
-  "id": "0IDAn",
-  "fen": "2r3k1/1p2Rpp1/p6p/3Q1p2/P7/3P2P1/2r1R1KP/1q6 w - - 0 33",
-  "solution": [
-   "d5f7",
-   "g8h8",
-   "f7g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IDAn"
- },
- {
-  "id": "0IEi0",
-  "fen": "1k3b1r/p6q/1p3p2/5np1/4b3/1P4P1/P2QNP1P/2R2RK1 w - - 4 26",
-  "solution": [
-   "d2d8",
-   "b8b7",
-   "d8c8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IEi0"
- },
- {
-  "id": "0IGru",
-  "fen": "5rk1/4R1pp/8/1p6/1Pnn4/P5RN/6PP/2K5 b - - 2 30",
-  "solution": [
-   "f8f1",
-   "e7e1",
-   "f1e1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IGru"
- },
- {
-  "id": "0IKff",
-  "fen": "2R5/3k1r1p/p2p1n2/3Pp1Q1/8/1P3P2/P3q3/6K1 w - - 7 38",
-  "solution": [
-   "g5f5",
-   "d7e7",
-   "f5e6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IKff"
- },
- {
-  "id": "0ILUa",
-  "fen": "r1bq1rk1/1p3ppp/p1n5/3p1N1Q/8/3Bb3/PPP2PPP/R3R1K1 w - - 0 14",
-  "solution": [
-   "f5e7",
-   "c6e7",
-   "h5h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0ILUa"
- },
- {
-  "id": "0IPiK",
-  "fen": "rn1q1r2/pb5k/1p4p1/2bp2P1/3B4/2PB4/PP3PP1/R2QK3 w Q - 0 18",
-  "solution": [
-   "d1h5",
-   "h7g8",
-   "h5g6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IPiK"
- },
- {
-  "id": "0IZxy",
-  "fen": "r3r1k1/3b2p1/p1n1pq2/1p4N1/4QP2/2p4R/PP4PP/R5K1 w - - 0 23",
-  "solution": [
-   "h3h8",
-   "g8h8",
-   "e4h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IZxy"
- },
- {
-  "id": "0IorI",
-  "fen": "7k/5pbp/1Q2p1p1/pN2P3/PpB1b1P1/1P5P/5P1K/3r4 b - - 1 31",
-  "solution": [
-   "g7e5",
-   "f2f4",
-   "e5f4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IorI"
- },
- {
-  "id": "0IpRi",
-  "fen": "5R2/1b5k/p1q3pp/1p2B3/3Q2PP/1B4K1/P7/8 b - - 0 52",
-  "solution": [
-   "c6g2",
-   "g3f4",
-   "g2f3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IpRi"
- },
- {
-  "id": "0IqlA",
-  "fen": "r2r4/p4ppp/1p1Rpn2/2k5/P3pB2/2P5/2P2PPP/1R4K1 w - - 1 18",
-  "solution": [
-   "b1b5",
-   "c5c4",
-   "d6c6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0IqlA"
- },
- {
-  "id": "0J6XL",
-  "fen": "r5k1/bp1N1rp1/p1p1Bp2/6qp/1PP5/1Q1P1pPP/P4P2/R3R1K1 b - - 0 26",
-  "solution": [
-   "g5g3",
-   "g1h1",
-   "g3g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0J6XL"
- },
- {
-  "id": "0JMFA",
-  "fen": "r2q3r/pp6/2np4/4p2k/1PB1P3/P4PQb/2P2KP1/b7 w - - 4 29",
-  "solution": [
-   "c4f7",
-   "h5h6",
-   "g3g6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JMFA"
- },
- {
-  "id": "0JNWs",
-  "fen": "5r2/4p1kp/p5b1/1ppP2P1/2P5/8/Pq2B2Q/5RK1 w - - 0 32",
-  "solution": [
-   "h2h6",
-   "g7h8",
-   "h6f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JNWs"
- },
- {
-  "id": "0JOGA",
-  "fen": "r1b3k1/1p3ppp/7q/PB1pr3/5p2/P2P4/2PQ2PN/R5RK b - - 0 26",
-  "solution": [
-   "h6h2",
-   "h1h2",
-   "e5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JOGA"
- },
- {
-  "id": "0JOzi",
-  "fen": "r6k/3R3p/8/4p3/1pP1Pp2/rP1B1P2/6P1/1K1Q4 b - - 0 33",
-  "solution": [
-   "a3a1",
-   "b1c2",
-   "a8a2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JOzi"
- },
- {
-  "id": "0JUV3",
-  "fen": "4rn1k/pbq2p1p/1pp1r1p1/4N1n1/2P5/1P4P1/PB1RPPBP/3R2K1 w - - 0 24",
-  "solution": [
-   "e5f7",
-   "h8g8",
-   "f7h6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JUV3"
- },
- {
-  "id": "0JUat",
-  "fen": "4Q3/pp3p1p/5Ppk/5p2/5P1K/1P3NP1/P1r3qP/4R3 b - - 4 29",
-  "solution": [
-   "g2h2",
-   "f3h2",
-   "c2h2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JUat"
- },
- {
-  "id": "0JW5z",
-  "fen": "6k1/p6p/2p3p1/3P2q1/1b6/1P6/PB2Q2P/3K4 w - - 1 33",
-  "solution": [
-   "e2e8",
-   "b4f8",
-   "e8e6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JW5z"
- },
- {
-  "id": "0JYKH",
-  "fen": "7k/5p2/5qp1/p7/2r5/P7/1P1Q4/K3R3 w - - 0 34",
-  "solution": [
-   "d2h6",
-   "h8g8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JYKH"
- },
- {
-  "id": "0JdzY",
-  "fen": "3r1r2/pp6/4qpk1/2pN3p/1nP2P1P/3R4/PPQ5/2K5 w - - 0 25",
-  "solution": [
-   "d3g3",
-   "g6h6",
-   "c2g6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JdzY"
- },
- {
-  "id": "0JikR",
-  "fen": "7k/p3p2p/3pQrp1/3P3N/4P3/1p5P/6K1/2B1q3 w - - 0 37",
-  "solution": [
-   "e6c8",
-   "f6f8",
-   "c8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JikR"
- },
- {
-  "id": "0JoRU",
-  "fen": "rn6/5Rrk/2p3q1/pp3Q2/3P4/2P5/PP3P2/1K1R4 w - - 9 29",
-  "solution": [
-   "d1h1",
-   "h7g8",
-   "f7f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0JoRU"
- },
- {
-  "id": "0K2Wk",
-  "fen": "r3q3/p3b1rk/2bpNp1p/2pN1P2/5Q2/8/PPP4P/R1B4K w - - 0 25",
-  "solution": [
-   "f4h6",
-   "h7g8",
-   "h6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0K2Wk"
- },
- {
-  "id": "0KHDS",
-  "fen": "4rr1k/5pRp/p7/2Q5/3p3P/6R1/PPP1pqPK/8 w - - 0 33",
-  "solution": [
-   "g7h7",
-   "h8h7",
-   "c5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KHDS"
- },
- {
-  "id": "0KJVT",
-  "fen": "2r1r1k1/5p1p/p2Q2pB/4p3/P7/1q6/5PPP/5bK1 w - - 0 29",
-  "solution": [
-   "d6f6",
-   "e5e4",
-   "f6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KJVT"
- },
- {
-  "id": "0KQZa",
-  "fen": "5rk1/p1p1p1b1/3p1pp1/2n5/6q1/1PN1Pn2/PBPPKP2/R4Q1R b - - 9 18",
-  "solution": [
-   "f3d4",
-   "e2e1",
-   "d4c2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KQZa"
- },
- {
-  "id": "0KT8a",
-  "fen": "rnb1k2r/ppp2ppp/8/2qP4/3Pp1n1/2N3N1/PPP3PP/R1BQ1BKR b kq d3 0 10",
-  "solution": [
-   "e4d3",
-   "c1e3",
-   "c5e3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KT8a"
- },
- {
-  "id": "0KZ4G",
-  "fen": "2kr2r1/pp2Pp1Q/1np5/3bq3/8/2NB2P1/PPP4P/R4RK1 b - - 0 20",
-  "solution": [
-   "g8g3",
-   "h2g3",
-   "e5g3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KZ4G"
- },
- {
-  "id": "0KgDr",
-  "fen": "6k1/3R1p1p/3p2p1/3b1PP1/NP1r4/7P/5K2/8 w - - 0 32",
-  "solution": [
-   "d7d8",
-   "g8g7",
-   "f5f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KgDr"
- },
- {
-  "id": "0KlZJ",
-  "fen": "8/5p1k/p2R3p/1p3Np1/4P3/1P3nPK/P1r4P/8 b - - 1 33",
-  "solution": [
-   "c2h2",
-   "h3g4",
-   "f3e5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KlZJ"
- },
- {
-  "id": "0KoND",
-  "fen": "r1b2rk1/p4ppp/2p5/6q1/4p1n1/2B3K1/PPBQNPP1/R4R2 b - - 4 16",
-  "solution": [
-   "g4e3",
-   "g3h2",
-   "g5g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KoND"
- },
- {
-  "id": "0KoQW",
-  "fen": "6k1/pp3r1p/2p1Q3/7q/3Pp2p/P1P3P1/1P4K1/3R3R b - - 0 29",
-  "solution": [
-   "h5f3",
-   "g2h3",
-   "f3g3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KoQW"
- },
- {
-  "id": "0Kohr",
-  "fen": "r6k/ppqb3r/2p1np2/3p3Q/3P4/2P3R1/PP1N1P1P/6RK w - - 0 22",
-  "solution": [
-   "h5h7",
-   "h8h7",
-   "g3h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Kohr"
- },
- {
-  "id": "0KpNK",
-  "fen": "2r1n2R/4k3/1p1p1np1/p2Pp1Q1/4q3/4P3/PP3P2/K6R w - - 4 38",
-  "solution": [
-   "h1h7",
-   "e7d8",
-   "g5f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KpNK"
- },
- {
-  "id": "0KpjT",
-  "fen": "r5rk/pp2RRb1/2p3Qp/1q2n1p1/8/8/PPP3PP/7K w - - 1 25",
-  "solution": [
-   "g6h6",
-   "g7h6",
-   "f7h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0KpjT"
- },
- {
-  "id": "0Kqji",
-  "fen": "6k1/1b1R4/p3qpPQ/1p5p/8/P1P5/1P4P1/5R1K b - - 0 36",
-  "solution": [
-   "e6h3",
-   "h1g1",
-   "h3g2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Kqji"
- },
- {
-  "id": "0L8hJ",
-  "fen": "5r1k/6pp/2p1Q3/8/3PN1n1/4P1P1/PP3P1q/R2R1K2 b - - 0 25",
-  "solution": [
-   "f8f2",
-   "e4f2",
-   "h2f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0L8hJ"
- },
- {
-  "id": "0LJIP",
-  "fen": "3r1b2/p4p1p/BpR1pNpk/1P2P3/1q3PQ1/4r3/P4KP1/8 w - - 0 38",
-  "solution": [
-   "g4h4",
-   "h6g7",
-   "h4h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LJIP"
- },
- {
-  "id": "0LXdB",
-  "fen": "r2q1b2/3n2kp/b2N1p2/4p3/P2pQ3/7P/1P3PP1/R4RK1 w - - 6 27",
-  "solution": [
-   "e4g4",
-   "g7h8",
-   "d6f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LXdB"
- },
- {
-  "id": "0LZrP",
-  "fen": "4B2k/rb5p/3pQ1p1/p1p5/1p1b4/P2PN3/1PP2qPP/5R1K b - - 5 29",
-  "solution": [
-   "b7g2",
-   "e3g2",
-   "f2f1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LZrP"
- },
- {
-  "id": "0Lb5P",
-  "fen": "2Q5/8/2P3pk/5pbp/B3p3/6P1/5q1P/3R3K b - - 0 39",
-  "solution": [
-   "f2f3",
-   "h1g1",
-   "g5e3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Lb5P"
- },
- {
-  "id": "0LboL",
-  "fen": "1r6/1p3kbp/pP2N1p1/3B1p2/2P5/4R1PP/3q1PK1/8 w - - 4 39",
-  "solution": [
-   "e6g5",
-   "f7f8",
-   "g5h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LboL"
- },
- {
-  "id": "0LcKj",
-  "fen": "3r3k/2Q3p1/P4q1p/4p3/2p5/2P1P1R1/1r4PP/5RK1 b - - 5 40",
-  "solution": [
-   "f6f1",
-   "g1f1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LcKj"
- },
- {
-  "id": "0LcRa",
-  "fen": "4r1rk/R5Rp/1p1nqn2/3pN3/1P1P4/1P1BP3/4K1PP/2B5 w - - 3 25",
-  "solution": [
-   "g7h7",
-   "f6h7",
-   "a7h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LcRa"
- },
- {
-  "id": "0Llk5",
-  "fen": "r6r/6k1/p3P3/1p1N2Pp/1b1n3K/8/8/5R2 w - - 0 40",
-  "solution": [
-   "f1f7",
-   "g7g8",
-   "d5f6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Llk5"
- },
- {
-  "id": "0LrcM",
-  "fen": "8/8/2p2Qpk/3p1q2/p2P1p2/5P1P/6PK/8 w - - 4 46",
-  "solution": [
-   "f6h8",
-   "h6g5",
-   "h3h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LrcM"
- },
- {
-  "id": "0Lt8m",
-  "fen": "2r2rk1/5p2/1Q4p1/p3p1Np/Pp1p2nP/1B6/1PP1KPq1/4R3 w - - 0 34",
-  "solution": [
-   "b6g6",
-   "g8h8",
-   "g6h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Lt8m"
- },
- {
-  "id": "0Luc5",
-  "fen": "3N3k/5Q1p/p5pb/1p1pP3/1P6/P3q2P/6P1/2r2R1K w - - 7 32",
-  "solution": [
-   "f7e8",
-   "h6f8",
-   "e8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Luc5"
- },
- {
-  "id": "0Lv73",
-  "fen": "4r3/4qpk1/p2p1n1p/1ppP2P1/2P1r3/6QP/1P1Bb1K1/4R1N1 w - - 0 30",
-  "solution": [
-   "g5h6",
-   "g7h8",
-   "g3g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Lv73"
- },
- {
-  "id": "0LyoB",
-  "fen": "2r4k/pp6/8/5p2/4q3/6R1/PP3r2/K5R1 w - - 0 35",
-  "solution": [
-   "g3h3",
-   "e4h4",
-   "h3h4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0LyoB"
- },
- {
-  "id": "0M2KR",
-  "fen": "1k5r/p7/1pQP4/2p1Pn2/8/1N4Pq/PP6/3RR1K1 b - - 0 29",
-  "solution": [
-   "h3h2",
-   "g1f1",
-   "f5g3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0M2KR"
- },
- {
-  "id": "0M2rf",
-  "fen": "6k1/p4r1p/1p4nQ/1Pp4P/2q1p3/P5R1/1B4K1/8 w - - 0 39",
-  "solution": [
-   "g3g6",
-   "h7g6",
-   "h6h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0M2rf"
- },
- {
-  "id": "0M2sr",
-  "fen": "4r1k1/pp1b1ppp/8/2P5/2p1q1n1/5N1P/PP3PP1/R1Q2K1R b - - 0 21",
-  "solution": [
-   "e4e2",
-   "f1g1",
-   "e2f2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0M2sr"
- },
- {
-  "id": "0M4sz",
-  "fen": "2r4r/3R1Qbk/p3P1p1/1p3pBp/2q1b2P/PN6/1PP3P1/1K2R3 b - - 4 26",
-  "solution": [
-   "c4c2",
-   "b1a1",
-   "c2b2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0M4sz"
- },
- {
-  "id": "0M90o",
-  "fen": "r2qkb1r/ppp2ppp/3p1n2/4N1B1/4P3/1BN5/PPP2PPP/R2bK2R w KQkq - 0 10",
-  "solution": [
-   "b3f7",
-   "e8e7",
-   "c3d5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0M90o"
- },
- {
-  "id": "0MCvc",
-  "fen": "r1b2r2/1p2N1pk/p2p2p1/4p3/4n3/5N2/PPP3P1/2K2R2 w - - 2 21",
-  "solution": [
-   "f1h1",
-   "c8h3",
-   "h1h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MCvc"
- },
- {
-  "id": "0MDcp",
-  "fen": "4Nk2/3qppr1/7Q/2p1p2p/3r4/8/5P2/5K2 w - - 0 32",
-  "solution": [
-   "h6g7",
-   "f8e8",
-   "g7g8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MDcp"
- },
- {
-  "id": "0MENd",
-  "fen": "3k4/pRpn1pp1/5b2/1B1p1P2/7r/5P2/r1PB4/4R1K1 w - - 0 26",
-  "solution": [
-   "b7b8",
-   "d7b8",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MENd"
- },
- {
-  "id": "0MEVb",
-  "fen": "r7/2n2b1p/4N1pk/3P1p2/1RP5/p1QKP2P/5qP1/8 w - - 2 38",
-  "solution": [
-   "c3g7",
-   "h6h5",
-   "g7h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MEVb"
- },
- {
-  "id": "0MExp",
-  "fen": "r1b1k1nr/pppp1pqp/6p1/3N4/3bP2Q/8/PPP2PPP/R3KB1R w KQkq - 0 11",
-  "solution": [
-   "d5c7",
-   "e8f8",
-   "h4d8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MExp"
- },
- {
-  "id": "0MHZF",
-  "fen": "1k6/pp2bp2/3q2p1/6Pr/2R1Q2P/PP2P3/KB1r1P2/2R5 b - - 2 29",
-  "solution": [
-   "d6a3",
-   "a2b1",
-   "d2b2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MHZF"
- },
- {
-  "id": "0MKJK",
-  "fen": "3r3k/8/1Q4np/p3b3/P3P1p1/4BpPq/1P3P1P/5RKB b - - 2 29",
-  "solution": [
-   "h3f1",
-   "g1f1",
-   "d8d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MKJK"
- },
- {
-  "id": "0MPdL",
-  "fen": "r1b1nrk1/p1p2ppp/2p5/8/2B5/5Q2/PP1q1PPP/R3R1K1 w - - 0 15",
-  "solution": [
-   "f3f7",
-   "f8f7",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MPdL"
- },
- {
-  "id": "0MUpp",
-  "fen": "8/6Rp/3N3k/3p1p2/8/4PKP1/r4P1P/5r2 w - - 5 40",
-  "solution": [
-   "d6f5",
-   "h6h5",
-   "g3g4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MUpp"
- },
- {
-  "id": "0MXFn",
-  "fen": "r2q1rk1/bp3pp1/p1bpp3/6p1/2PPN3/3QPn2/PP2B3/2K3RR w - - 0 20",
-  "solution": [
-   "e4f6",
-   "d8f6",
-   "d3h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MXFn"
- },
- {
-  "id": "0MajH",
-  "fen": "1r4r1/1p2Rp1k/p4Pp1/3q4/3p1R2/P2B4/1PP3bP/6K1 w - - 0 30",
-  "solution": [
-   "f4h4",
-   "d5h5",
-   "h4h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MajH"
- },
- {
-  "id": "0MdLF",
-  "fen": "r3kb1r/pppn1ppp/3p2P1/8/3NP1nq/2N4P/PPP1K3/R1BQ1B1R b kq - 0 11",
-  "solution": [
-   "h4f2",
-   "e2d3",
-   "g4e5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MdLF"
- },
- {
-  "id": "0MkVj",
-  "fen": "6Q1/5p1B/p3bk1p/1pq5/3n4/2N3P1/PP4P1/5RK1 b - - 8 34",
-  "solution": [
-   "d4f3",
-   "g1h1",
-   "c5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MkVj"
- },
- {
-  "id": "0MkjN",
-  "fen": "6k1/5p2/4p1p1/1P2P3/2P2PK1/6RQ/6rq/8 b - - 22 68",
-  "solution": [
-   "g2g3",
-   "h3g3",
-   "h2h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0MkjN"
- },
- {
-  "id": "0N3Y5",
-  "fen": "8/3N1p2/p3p1p1/3pQqkp/P1bP4/4P2P/6PK/8 w - - 7 43",
-  "solution": [
-   "h3h4",
-   "g5h6",
-   "e5h8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0N3Y5"
- },
- {
-  "id": "0N71u",
-  "fen": "6rk/5Qpp/2q5/3pB3/1p1Pn1P1/7P/1P6/5RK1 w - - 8 36",
-  "solution": [
-   "f7g7",
-   "g8g7",
-   "f1f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0N71u"
- },
- {
-  "id": "0N7NT",
-  "fen": "5rk1/5ppp/p7/3Np3/4Qb2/7P/PPP2q2/1K4R1 w - - 0 23",
-  "solution": [
-   "d5f6",
-   "g8h8",
-   "e4h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0N7NT"
- },
- {
-  "id": "0N9bF",
-  "fen": "1k1r4/pp3ppp/2p5/2b5/4Q3/1PB4P/P1Pr1PP1/2K2B1R b - - 0 20",
-  "solution": [
-   "c5a3",
-   "c3b2",
-   "d2d1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0N9bF"
- },
- {
-  "id": "0NBu9",
-  "fen": "3k4/pp2q3/4p3/2b1Qp2/2N3pp/P7/1PP2PPP/6K1 w - - 0 22",
-  "solution": [
-   "e5b8",
-   "d8d7",
-   "c4e5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NBu9"
- },
- {
-  "id": "0NGVN",
-  "fen": "3Q4/1p4kp/p4pp1/3p1P2/3B2P1/1P5P/P2p4/3qrNK1 w - - 0 38",
-  "solution": [
-   "d8f6",
-   "g7g8",
-   "f6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NGVN"
- },
- {
-  "id": "0NS4x",
-  "fen": "6k1/p6p/1qp3p1/4Q3/8/1P5P/r4RP1/6K1 w - - 3 25",
-  "solution": [
-   "e5e8",
-   "g8g7",
-   "e8f8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NS4x"
- },
- {
-  "id": "0NYdn",
-  "fen": "4NQ2/1R3p1k/4p1p1/3p3p/P1p5/4P1Pn/7K/5q2 b - - 3 45",
-  "solution": [
-   "f1g1",
-   "h2h3",
-   "g1h1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NYdn"
- },
- {
-  "id": "0NYfv",
-  "fen": "r1b2qk1/ppp2ppp/8/8/2B5/5Q2/P1P2PPP/b3R1K1 w - - 0 15",
-  "solution": [
-   "f3f7",
-   "f8f7",
-   "e1e8"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NYfv"
- },
- {
-  "id": "0Ne1X",
-  "fen": "5rk1/5pp1/2R1p2p/q2nN3/3PQ3/4P2P/5PPB/r1R3K1 b - - 2 25",
-  "solution": [
-   "a5e1",
-   "c1e1",
-   "a1e1"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Ne1X"
- },
- {
-  "id": "0NfkH",
-  "fen": "6Q1/2kq4/p1p2p2/4p2p/4Pn1N/7P/PP3P1K/2R5 b - - 0 33",
-  "solution": [
-   "d7h3",
-   "h2g1",
-   "f4e2"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NfkH"
- },
- {
-  "id": "0NifZ",
-  "fen": "r4r1k/pp3ppB/2n5/8/8/P4P1Q/1q1K3P/R6R w - - 0 20",
-  "solution": [
-   "h7c2",
-   "h8g8",
-   "h3h7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NifZ"
- },
- {
-  "id": "0Nj1h",
-  "fen": "3q2rk/pp2r3/4p1Qp/3pN3/3Pn3/2P5/PP4PP/4R2K w - - 0 28",
-  "solution": [
-   "g6h6",
-   "e7h7",
-   "e5f7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Nj1h"
- },
- {
-  "id": "0NoBr",
-  "fen": "8/RP4p1/5pk1/5n1p/1R2pK1P/P7/6P1/7r b - - 1 37",
-  "solution": [
-   "h1h4",
-   "g2g4",
-   "h4g4"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NoBr"
- },
- {
-  "id": "0Nt7j",
-  "fen": "r1b2r1k/bpp3p1/p2p3p/6nQ/1Pq5/P6P/RB3PK1/1B3R2 w - - 0 25",
-  "solution": [
-   "h5h6",
-   "h8g8",
-   "h6g7"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0Nt7j"
- },
- {
-  "id": "0NxUD",
-  "fen": "4k3/R7/4r2p/5r2/P7/2BP4/1P4KP/8 b - - 0 36",
-  "solution": [
-   "e6g6",
-   "g2h3",
-   "f5h5"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0NxUD"
- },
- {
-  "id": "0O3ce",
-  "fen": "r3k2r/ppp2pp1/3p3p/1P2p3/P3P1b1/2KP1n1P/1B2Nq2/RN1Q1B1R b kq - 0 16",
-  "solution": [
-   "f2c5",
-   "c3b3",
-   "g4e6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0O3ce"
- },
- {
-  "id": "0O4Q2",
-  "fen": "3r4/3P3p/p1b1kp2/qp4p1/3Q4/P7/6PP/5RK1 w - - 6 41",
-  "solution": [
-   "f1f6",
-   "e6e7",
-   "d4d6"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0O4Q2"
- },
- {
-  "id": "0O9Tw",
-  "fen": "7k/p2q3p/1p6/8/3p2QP/4r3/PPP2r2/R5RK b - - 5 27",
-  "solution": [
-   "e3h3",
-   "g4h3",
-   "d7h3"
-  ],
-  "mat_en": 2,
-  "source": "Problème lichess.org/training/0O9Tw"
- }
+{"id": "opera-1858", "type": "mat2", "niveau": "", "fen": "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16", "solution": ["b3b8", "d7b8", "d1d8"], "source": "Paul Morphy, Paris, 1858"},
+{"id": "001cr", "type": "mat1", "niveau": 1559, "fen": "8/3B2pp/p5k1/6P1/1ppp1K2/8/1P6/8 w - - 0 39", "solution": ["d7e8"], "source": "lichess.org/training/001cr · niveau 1559"},
+{"id": "002KJ", "type": "gain", "niveau": 1575, "fen": "r3k2r/ppq1bppp/4pn2/2Ppn3/1P4bP/2P2N2/P3BPP1/RNBQ1RK1 w kq - 3 11", "solution": ["f3e5", "c7e5", "e2g4"], "source": "lichess.org/training/002KJ · niveau 1575"},
+{"id": "003S3", "type": "gain", "niveau": 1319, "fen": "1r3k1r/pNqnppb1/6pn/2p3Np/7P/2P2Q2/PP3PP1/R1B1K2R w KQ - 3 16", "solution": ["g5e6", "f8g8", "e6c7"], "source": "lichess.org/training/003S3 · niveau 1319"},
+{"id": "004JD", "type": "mat1", "niveau": 1306, "fen": "3r4/R7/2p5/p1P2p2/1p4k1/nP2K3/P3NP2/8 b - - 4 41", "solution": ["a3c2"], "source": "lichess.org/training/004JD · niveau 1306"},
+{"id": "004mT", "type": "gain", "niveau": 1354, "fen": "5Q2/8/1bk1p1p1/5p2/3p4/5qPK/7P/8 w - - 2 52", "solution": ["f8a8", "c6d6", "a8f3"], "source": "lichess.org/training/004mT · niveau 1354"},
+{"id": "006pe", "type": "mat2", "niveau": 1612, "fen": "r4r2/2q1Nb2/5Qpk/2n4p/pp5P/8/1PP2PP1/2KR3R w - - 0 29", "solution": ["e7f5", "h6h7", "f6g7"], "source": "lichess.org/training/006pe · niveau 1612"},
+{"id": "007en", "type": "mat3", "niveau": 1862, "fen": "rn3rk1/4pp1p/3p2pB/2q4P/3QP1b1/Pp6/1P2B3/1K1R2NR b - - 0 20", "solution": ["c5c2", "b1a1", "a8a3", "b2a3", "c2a2"], "source": "lichess.org/training/007en · niveau 1862"},
+{"id": "009BH", "type": "mat2", "niveau": 1400, "fen": "3r3k/6p1/4Q3/4B3/1p3P2/4PKP1/3q4/8 w - - 18 52", "solution": ["e6h6", "h8g8", "h6g7"], "source": "lichess.org/training/009BH · niveau 1400"},
+{"id": "009J1", "type": "mat1", "niveau": 1216, "fen": "rn3k1r/pp2bp1p/2p1pNp1/6B1/5P2/7P/PPP4P/2K1RR2 w - - 4 18", "solution": ["g5h6"], "source": "lichess.org/training/009J1 · niveau 1216"},
+{"id": "00AFG", "type": "gain", "niveau": 1560, "fen": "r4rk1/5ppp/p3bp2/2q2N1Q/Ppp5/8/1PP2PPP/R2R2K1 w - - 0 22", "solution": ["f5h6", "g7h6", "h5c5"], "source": "lichess.org/training/00AFG · niveau 1560"},
+{"id": "00CWE", "type": "mat1", "niveau": 1496, "fen": "3r4/1p4p1/2pB1bBp/p1Pk4/3rp3/P7/1PK2P2/4R3 w - - 2 32", "solution": ["g6f7"], "source": "lichess.org/training/00CWE · niveau 1496"},
+{"id": "00GY4", "type": "mat1", "niveau": 1156, "fen": "3k2r1/pR5R/3r4/4p3/7q/3Pn1PP/PP5K/8 w - - 0 28", "solution": ["b7b8"], "source": "lichess.org/training/00GY4 · niveau 1156"},
+{"id": "00H1C", "type": "mat1", "niveau": 1258, "fen": "r3r3/1kpR1qpp/p1n2p2/Qp2P2P/1N6/4Pb2/PPP3P1/2K2R2 w - - 1 23", "solution": ["a5c7"], "source": "lichess.org/training/00H1C · niveau 1258"},
+{"id": "00HXr", "type": "mat1", "niveau": 1465, "fen": "2k4r/Q1p2pp1/5n2/3rNq2/4p3/6pb/PPP1BP1P/R3R1K1 w - - 0 23", "solution": ["a7a8"], "source": "lichess.org/training/00HXr · niveau 1465"},
+{"id": "00Hut", "type": "mat1", "niveau": 1179, "fen": "r4rk1/4p1bp/3p2p1/q1pP1P2/4QP2/4B3/1pK4P/1B1R3R b - - 1 22", "solution": ["a5c3"], "source": "lichess.org/training/00Hut · niveau 1179"},
+{"id": "00HzX", "type": "gain", "niveau": 1607, "fen": "4r1k1/5pp1/7R/1p6/8/1PP3QP/2q2PP1/6K1 b - - 0 29", "solution": ["c2c1", "g1h2", "c1h6"], "source": "lichess.org/training/00HzX · niveau 1607"},
+{"id": "00IPp", "type": "mat1", "niveau": 1480, "fen": "4Q3/6pk/p3p2p/5P2/1p1P4/4q2P/2B1n2B/7K b - - 0 35", "solution": ["e3f3"], "source": "lichess.org/training/00IPp · niveau 1480"},
+{"id": "00IUW", "type": "mat2", "niveau": 1708, "fen": "8/2p1r1kp/5pp1/3P3r/4P3/2N1QbPq/PPP2R1P/5RK1 b - - 4 23", "solution": ["h3g3", "h2g3", "h5h1"], "source": "lichess.org/training/00IUW · niveau 1708"},
+{"id": "00JR7", "type": "mat3", "niveau": 1452, "fen": "r5k1/pp2q1p1/2p1p2p/3nP1pP/3P2P1/2PQ1r2/PPB5/R5K1 w - - 0 24", "solution": ["d3h7", "g8f7", "c2g6", "f7f8", "h7h8"], "source": "lichess.org/training/00JR7 · niveau 1452"},
+{"id": "00KHR", "type": "mat2", "niveau": 1447, "fen": "8/6pk/1Q1p2n1/4p3/2P3P1/P2PPK1P/1B6/4q3 b - - 2 35", "solution": ["g6h4", "f3e4", "e1h1"], "source": "lichess.org/training/00KHR · niveau 1447"},
+{"id": "00LNH", "type": "gain", "niveau": 1663, "fen": "1k2r3/pp2r2p/2pqbpp1/3n4/3P1p2/1B3N1P/PPQB1PP1/1K1RR3 b - - 3 22", "solution": ["e6f5", "c2f5", "g6f5"], "source": "lichess.org/training/00LNH · niveau 1663"},
+{"id": "00LPw", "type": "mat1", "niveau": 1202, "fen": "1rb4r/pp1nb1pp/6k1/3np3/2q1P3/2N2Q2/PPP2PPP/R1B1K2R w KQ - 0 13", "solution": ["f3f5"], "source": "lichess.org/training/00LPw · niveau 1202"},
+{"id": "00Mbv", "type": "mat1", "niveau": 1463, "fen": "2k2b1r/pp3ppp/8/BN2p1P1/2n1Nn1P/8/PP3P2/2KR4 w - - 0 25", "solution": ["d1d8"], "source": "lichess.org/training/00Mbv · niveau 1463"},
+{"id": "00Myw", "type": "gain", "niveau": 1405, "fen": "r1b3rk/2q2p2/1n2p2n/p2pP1NP/P1pP1QP1/1pP5/1P3PB1/R3R1K1 w - - 5 27", "solution": ["f4f6", "g8g7", "f6h6"], "source": "lichess.org/training/00Myw · niveau 1405"},
+{"id": "00NHK", "type": "mat3", "niveau": 1675, "fen": "r1b2rk1/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK2R w KQ - 0 18", "solution": ["h1h8", "g8h8", "d1h5", "h8g8", "h5h7"], "source": "lichess.org/training/00NHK · niveau 1675"},
+{"id": "00QnO", "type": "gain", "niveau": 1538, "fen": "1k1r1r2/pp4p1/6q1/2Qp4/5NP1/2P4p/PPN4P/R4R1K b - - 0 30", "solution": ["g6e4", "h1g1", "f8f4"], "source": "lichess.org/training/00QnO · niveau 1538"},
+{"id": "00Qqp", "type": "mat1", "niveau": 1673, "fen": "6k1/4P3/p5p1/8/8/2P3PP/1r5r/R3RK2 b - - 0 46", "solution": ["h2h1"], "source": "lichess.org/training/00Qqp · niveau 1673"},
+{"id": "00TRo", "type": "mat2", "niveau": 1724, "fen": "7k/2r3p1/1p2p2b/3p2NQ/1q1P4/1p6/5R2/6K1 w - - 2 39", "solution": ["h5e8", "b4f8", "f2f8"], "source": "lichess.org/training/00TRo · niveau 1724"},
+{"id": "00Tll", "type": "gain", "niveau": 1467, "fen": "5r1k/1pN3p1/7p/pP6/P3P3/2PP3P/3BnbPK/R7 b - - 0 27", "solution": ["f2g3", "h2h1", "g3c7"], "source": "lichess.org/training/00Tll · niveau 1467"},
+{"id": "00Ueq", "type": "mat2", "niveau": 1778, "fen": "r1b3k1/pp4b1/n1pqprQ1/4p3/2P2PP1/P2B4/1P6/R1B1K2R w KQ - 2 20", "solution": ["h1h8", "g8h8", "g6h7"], "source": "lichess.org/training/00Ueq · niveau 1778"},
+{"id": "00Uwn", "type": "gain", "niveau": 1655, "fen": "3r1rk1/p1p2pbp/1p4p1/7n/4P2q/1P2BP2/P1B3QP/3R1R1K w - - 7 24", "solution": ["e3g5", "h5g3", "g2g3"], "source": "lichess.org/training/00Uwn · niveau 1655"},
+{"id": "00WqT", "type": "mat2", "niveau": 1655, "fen": "r4r2/1ppb1p2/p2p2p1/5P1k/4P3/2PBB1R1/PKP2P1q/8 w - - 5 27", "solution": ["d3e2", "h5h4", "e3g5"], "source": "lichess.org/training/00WqT · niveau 1655"},
+{"id": "00Wyh", "type": "mat2", "niveau": 1713, "fen": "2r5/8/8/pNp1r2p/4NppP/1P1k4/2R2K2/8 w - - 0 43", "solution": ["c2d2", "d3e4", "b5d6"], "source": "lichess.org/training/00Wyh · niveau 1713"},
+{"id": "00ZEc", "type": "mat2", "niveau": 1691, "fen": "1r3b2/5p1k/3P1qRP/r1n1p3/ppB5/P2Q1P2/1PP5/1K6 w - - 1 36", "solution": ["g6g7", "h7h6", "d3h7"], "source": "lichess.org/training/00ZEc · niveau 1691"},
+{"id": "00coU", "type": "gain", "niveau": 1459, "fen": "6k1/R3K3/8/1r6/5r2/p4N2/8/5R2 b - - 4 50", "solution": ["f4f7", "e7d6", "f7a7"], "source": "lichess.org/training/00coU · niveau 1459"},
+{"id": "00dnp", "type": "gain", "niveau": 1347, "fen": "8/Q7/7r/8/6K1/1r4p1/4k1P1/8 w - - 3 65", "solution": ["a7a2", "e2e3", "a2b3"], "source": "lichess.org/training/00dnp · niveau 1347"},
+{"id": "00fXd", "type": "mat1", "niveau": 1346, "fen": "8/Q5b1/p3p3/1p1kqpN1/1P6/P7/4nPP1/5K2 w - - 6 47", "solution": ["a7c5"], "source": "lichess.org/training/00fXd · niveau 1346"},
+{"id": "00he6", "type": "mat2", "niveau": 1740, "fen": "2k5/pp3p2/5q2/2bNp1p1/4P1Pr/1n3BK1/PPP3P1/R2Q4 b - - 4 23", "solution": ["f6f4", "d5f4", "e5f4"], "source": "lichess.org/training/00he6 · niveau 1740"},
+{"id": "00isY", "type": "gain", "niveau": 1463, "fen": "rnbqk2r/ppp3pp/5n2/3P1p2/1b2pB2/2N5/PP3PPP/R2QKBNR w KQkq - 1 8", "solution": ["d1a4", "c7c6", "a4b4"], "source": "lichess.org/training/00isY · niveau 1463"},
+{"id": "00j3i", "type": "mat3", "niveau": 1456, "fen": "5rk1/R5p1/5q1p/8/3p2Q1/1P6/P3rPPP/5RK1 b - - 3 38", "solution": ["f6f2", "f1f2", "e2e1", "f2f1", "e1f1"], "source": "lichess.org/training/00j3i · niveau 1456"},
+{"id": "00jCD", "type": "gain", "niveau": 1331, "fen": "r4r1k/ppp1b1pp/3q1n2/6B1/8/1QN5/PPP2PPP/R4RK1 b - - 4 14", "solution": ["f6g4", "g2g3", "e7g5"], "source": "lichess.org/training/00jCD · niveau 1331"},
+{"id": "00jPH", "type": "gain", "niveau": 1367, "fen": "1k1r3r/1b1p1p2/p3p3/1p2PB2/3n2Np/P1Q5/1P3PPP/4NRK1 b - - 0 26", "solution": ["d4e2", "g1h1", "e2c3"], "source": "lichess.org/training/00jPH · niveau 1367"},
+{"id": "00jPw", "type": "mat1", "niveau": 1130, "fen": "r3r1k1/ppp2R2/1b5Q/3PP2n/2B3bq/2N5/PP4PP/R6K b - - 0 18", "solution": ["h5g3"], "source": "lichess.org/training/00jPw · niveau 1130"},
+{"id": "00k2Z", "type": "mat2", "niveau": 1618, "fen": "5rk1/8/8/p1pR4/P1Pb4/1P1p2P1/6P1/1R2K3 b - - 4 38", "solution": ["d4c3", "e1d1", "f8f1"], "source": "lichess.org/training/00k2Z · niveau 1618"},
+{"id": "00kZF", "type": "gain", "niveau": 1325, "fen": "r3r3/1p1n2pk/2p1p2p/2P5/1p2R3/P2Q1N1P/5PP1/q5K1 w - - 0 25", "solution": ["e4e1", "h7h8", "e1a1"], "source": "lichess.org/training/00kZF · niveau 1325"},
+{"id": "00lIV", "type": "gain", "niveau": 1712, "fen": "r2qr1k1/pb2bppp/2p2n2/3pN1B1/2P5/4P3/PPQ1BPPP/3RK2R b K - 4 13", "solution": ["e7b4", "e1f1", "e8e5"], "source": "lichess.org/training/00lIV · niveau 1712"},
+{"id": "00mRr", "type": "mat2", "niveau": 1686, "fen": "8/2Q3pp/1p1pk1r1/1PnN4/2P1n3/6P1/1r3PK1/8 w - - 7 42", "solution": ["c7e7", "e6f5", "d5e3"], "source": "lichess.org/training/00mRr · niveau 1686"},
+{"id": "00oQO", "type": "gain", "niveau": 1512, "fen": "5rk1/1p4pp/p7/5N2/3Rrn2/6KP/PPR2PP1/8 b - - 2 34", "solution": ["f4e2", "c2e2", "e4e2"], "source": "lichess.org/training/00oQO · niveau 1512"},
+{"id": "00oXF", "type": "gain", "niveau": 1597, "fen": "3r1rk1/1p3p1p/p1q3p1/4Pb1P/2p2P2/P5R1/2Q1B1P1/3R2K1 w - - 2 26", "solution": ["c2f5", "d8d1", "e2d1"], "source": "lichess.org/training/00oXF · niveau 1597"},
+{"id": "00ouE", "type": "mat2", "niveau": 1403, "fen": "2r5/2r3k1/1p2Qp1p/p2p2p1/3P4/4P1P1/PPq2P1R/KR6 b - - 0 30", "solution": ["c2b1", "a1b1", "c7c1"], "source": "lichess.org/training/00ouE · niveau 1403"},
+{"id": "00pVS", "type": "gain", "niveau": 1320, "fen": "r3kbnN/ppp3pp/3p4/8/8/2NP3b/PPP4P/R2QKBq1 w Qq - 4 16", "solution": ["d1h5", "g7g6", "h5h3"], "source": "lichess.org/training/00pVS · niveau 1320"},
+{"id": "00qk4", "type": "mat2", "niveau": 1602, "fen": "3r4/ppN1kppp/5n2/8/1n3Nb1/4P3/1B3PPP/2R1KB1R b K - 1 18", "solution": ["b4c2", "c1c2", "d8d1"], "source": "lichess.org/training/00qk4 · niveau 1602"},
+{"id": "00qoE", "type": "mat1", "niveau": 1277, "fen": "1n1q2rk/p3b3/1pr1p1Rp/2p1P3/4N3/2PP1N1P/P3B2K/6R1 w - - 0 29", "solution": ["g6h6"], "source": "lichess.org/training/00qoE · niveau 1277"},
+{"id": "00rNc", "type": "mat2", "niveau": 1463, "fen": "1q5r/p3kpp1/2Q1p2p/3pP2P/2n3P1/2N2P2/PrP1N3/K3R2R b - - 1 26", "solution": ["b2a2", "c3a2", "b8b2"], "source": "lichess.org/training/00rNc · niveau 1463"},
+{"id": "00rw0", "type": "mat3", "niveau": 1767, "fen": "r2q3k/5P2/2n3Bp/3p2pP/pp1b2Q1/6B1/1PP5/6K1 w - - 0 40", "solution": ["g4d4", "c6d4", "g3e5", "d8f6", "e5f6"], "source": "lichess.org/training/00rw0 · niveau 1767"},
+{"id": "00rx9", "type": "gain", "niveau": 1371, "fen": "3k2q1/pp3pN1/2b2b2/2pp2Q1/6n1/3P1N2/P1P2PPP/5K2 w - - 4 27", "solution": ["g7e6", "d8e7", "g5g8"], "source": "lichess.org/training/00rx9 · niveau 1371"},
+{"id": "00tgU", "type": "mat2", "niveau": 1524, "fen": "r4rk1/pbpp2p1/1p4Qp/3Nn3/3q1N2/3B4/PP3PPP/5RK1 w - - 6 21", "solution": ["d5e7", "g8h8", "g6h7"], "source": "lichess.org/training/00tgU · niveau 1524"},
+{"id": "00u3h", "type": "mat1", "niveau": 1178, "fen": "8/2p2r1p/1p4pk/p2PQ3/2P3P1/1P1q1B1P/P1n3K1/8 w - - 8 42", "solution": ["g4g5"], "source": "lichess.org/training/00u3h · niveau 1178"},
+{"id": "00uJL", "type": "mat1", "niveau": 1544, "fen": "7Q/5p2/6p1/R3pk1p/P2q2PK/7P/5P2/7r b - - 0 41", "solution": ["d4g4"], "source": "lichess.org/training/00uJL · niveau 1544"},
+{"id": "00ueM", "type": "mat3", "niveau": 1704, "fen": "2kr4/2pR4/2P1K1P1/8/8/4n3/p7/8 w - - 0 50", "solution": ["d7d8", "c8d8", "g6g7", "a2a1q", "g7g8q"], "source": "lichess.org/training/00ueM · niveau 1704"},
+{"id": "00umX", "type": "gain", "niveau": 1800, "fen": "2k3rr/ppp2p2/3B1p2/2pP1q1p/2P5/2N2B1b/PP1Q1PP1/R3R1K1 b - - 0 19", "solution": ["f5f3", "e1e8", "c8d7"], "source": "lichess.org/training/00umX · niveau 1800"},
+{"id": "00wUm", "type": "mat3", "niveau": 1510, "fen": "5rk1/pR1Q1ppp/4N3/3p1n2/8/7P/q4rP1/4R1K1 w - - 0 29", "solution": ["d7f7", "f8f7", "b7b8", "f7f8", "b8f8"], "source": "lichess.org/training/00wUm · niveau 1510"},
+{"id": "00y2j", "type": "mat1", "niveau": 1562, "fen": "3B4/1p4kp/2b1Pp2/1pN2RpK/1P6/7P/6r1/8 b - - 0 34", "solution": ["c6e8"], "source": "lichess.org/training/00y2j · niveau 1562"},
+{"id": "00ySR", "type": "mat1", "niveau": 1482, "fen": "4rk2/pprR3p/1b4p1/6B1/4p2P/1B6/PP3PP1/6K1 w - - 1 32", "solution": ["g5h6"], "source": "lichess.org/training/00ySR · niveau 1482"},
+{"id": "011J1", "type": "gain", "niveau": 1366, "fen": "4R3/5ppk/7p/2p2q2/1B6/3r2P1/5P1P/1Q4K1 b - - 0 35", "solution": ["d3g3", "f2g3", "f5b1"], "source": "lichess.org/training/011J1 · niveau 1366"},
+{"id": "01243", "type": "gain", "niveau": 1556, "fen": "r7/pp1Qp1B1/3b4/3k4/4q3/8/PP3PP1/5K2 w - - 5 35", "solution": ["d7b7", "d5e6", "b7e4"], "source": "lichess.org/training/01243 · niveau 1556"},
+{"id": "0156a", "type": "mat3", "niveau": 1556, "fen": "2k4r/ppp1q1p1/3b2p1/3Q4/1P2NPn1/P1P5/6P1/R1B2RKN b - - 0 21", "solution": ["h8h1", "g1h1", "e7h4", "h1g1", "h4h2"], "source": "lichess.org/training/0156a · niveau 1556"},
+{"id": "015Di", "type": "mat2", "niveau": 1629, "fen": "r2k1bnr/p1pp1Bpp/1p6/4N1q1/3p4/2P5/PP2QPbP/RN2K2R w KQ - 0 11", "solution": ["e5c6", "g2c6", "e2e8"], "source": "lichess.org/training/015Di · niveau 1629"},
+{"id": "015mX", "type": "mat1", "niveau": 1258, "fen": "r3k2r/1ppqb2p/p1b1N3/3pPp2/3P2Q1/2P5/PP4PP/RNB3K1 w kq - 0 15", "solution": ["g4h5"], "source": "lichess.org/training/015mX · niveau 1258"},
+{"id": "016I9", "type": "mat1", "niveau": 1254, "fen": "8/1b2R2p/p5k1/3p2P1/PP1n2KP/2r5/3N4/8 w - - 6 47", "solution": ["h4h5"], "source": "lichess.org/training/016I9 · niveau 1254"},
+{"id": "016fz", "type": "mat1", "niveau": 1688, "fen": "8/8/3R4/1P3k2/2Bb2p1/6K1/7r/8 b - - 2 63", "solution": ["d4e5"], "source": "lichess.org/training/016fz · niveau 1688"},
+{"id": "016rF", "type": "mat3", "niveau": 1803, "fen": "r5k1/pppb2p1/1bnp1q2/6N1/8/2NQ2B1/PP4PP/7K w - - 0 20", "solution": ["d3h7", "g8f8", "h7h8", "f8e7", "c3d5"], "source": "lichess.org/training/016rF · niveau 1803"},
+{"id": "0184P", "type": "mat1", "niveau": 1208, "fen": "1r6/3R2p1/p5kp/4p2N/2pn2K1/1P6/P5PP/8 w - - 0 31", "solution": ["d7g7"], "source": "lichess.org/training/0184P · niveau 1208"},
+{"id": "019Oa", "type": "gain", "niveau": 1604, "fen": "3q4/5kpQ/p1p5/1p1n4/2p3P1/P6P/1PPB4/1K6 b - - 0 33", "solution": ["d5f6", "h7f5", "d8d2"], "source": "lichess.org/training/019Oa · niveau 1604"},
+{"id": "019cy", "type": "gain", "niveau": 1401, "fen": "5b1r/1Q3p2/p3pk1p/1p1p2p1/3q4/1P3PPP/P3K1P1/2R2B1R b - - 1 22", "solution": ["d4b2", "e2d3", "b2c1"], "source": "lichess.org/training/019cy · niveau 1401"},
+{"id": "01BeL", "type": "mat3", "niveau": 1680, "fen": "8/6QR/pr5p/6p1/5p1k/q6P/2P2PPK/8 b - - 7 39", "solution": ["a3g3", "f2g3", "f4g3", "h2g1", "b6b1"], "source": "lichess.org/training/01BeL · niveau 1680"},
+{"id": "01Btz", "type": "gain", "niveau": 1458, "fen": "2r1k2r/1p2bppp/1q1p4/p2Pp1P1/P4n1P/1N3P2/1PPQ4/2KR1B1R b k - 0 17", "solution": ["b6b3", "f1b5", "e8f8"], "source": "lichess.org/training/01Btz · niveau 1458"},
+{"id": "01CKc", "type": "gain", "niveau": 1351, "fen": "2r2rk1/1b3ppp/p2pp3/bp1n4/3PQ1Nq/PP1B4/1BP2PPP/R4RK1 w - - 4 18", "solution": ["g4f6", "d5f6", "e4h4"], "source": "lichess.org/training/01CKc · niveau 1351"},
+{"id": "01CQ7", "type": "mat2", "niveau": 1520, "fen": "1n3r1k/p5pp/8/7Q/4P3/2NPB3/PPP3qP/R2KRr2 b - - 4 21", "solution": ["f1e1", "d1e1", "f8f1"], "source": "lichess.org/training/01CQ7 · niveau 1520"},
+{"id": "01FmQ", "type": "mat3", "niveau": 1718, "fen": "3r2k1/2B1P1pp/1Q3p2/2b5/P3n3/5N2/2q2PPP/5RK1 b - - 0 32", "solution": ["c2f2", "f1f2", "d8d1", "f3e1", "d1e1"], "source": "lichess.org/training/01FmQ · niveau 1718"},
+{"id": "01Gjl", "type": "mat3", "niveau": 1651, "fen": "rn3k1N/p1pn3p/8/3b2B1/3p4/N7/PP4PP/4R1K1 w - - 4 22", "solution": ["g5h6", "f8g8", "e1e8", "d7f8", "e8f8"], "source": "lichess.org/training/01Gjl · niveau 1651"},
+{"id": "01HI3", "type": "mat1", "niveau": 1173, "fen": "Q3R3/5Rpk/7p/8/2p5/2P5/1Pr4r/4K3 b - - 0 54", "solution": ["c2c1"], "source": "lichess.org/training/01HI3 · niveau 1173"},
+{"id": "01JzG", "type": "gain", "niveau": 1352, "fen": "8/2k5/8/1r2p1R1/6p1/3K4/1p4PP/1N6 b - - 1 41", "solution": ["e5e4", "d3c2", "b5g5"], "source": "lichess.org/training/01JzG · niveau 1352"},
+{"id": "01L59", "type": "mat1", "niveau": 1138, "fen": "rnb2rk1/pp1p1ppp/4p3/4P3/3b1Pnq/2N3P1/PPPNB2P/R1BQ1R1K b - - 0 12", "solution": ["h4h2"], "source": "lichess.org/training/01L59 · niveau 1138"},
+{"id": "01LaG", "type": "mat3", "niveau": 1664, "fen": "6rk/5R2/3p1q1p/3P2pQ/1P2P3/3P1p1P/P1r3PB/1R5K b - - 1 28", "solution": ["f3g2", "h1g1", "f6d4", "f7f2", "d4f2"], "source": "lichess.org/training/01LaG · niveau 1664"},
+{"id": "01N7F", "type": "mat1", "niveau": 1369, "fen": "6k1/8/6p1/2Q4p/P6P/1P3qPK/2P5/8 b - - 0 46", "solution": ["f3h1"], "source": "lichess.org/training/01N7F · niveau 1369"},
+{"id": "01PBg", "type": "gain", "niveau": 1348, "fen": "5r2/2p2pbk/4p1p1/7p/1q3P1n/pP3Q2/P5P1/1BBR3K w - - 0 29", "solution": ["f3h5", "h7g8", "h5h4"], "source": "lichess.org/training/01PBg · niveau 1348"},
+{"id": "01QId", "type": "mat1", "niveau": 1118, "fen": "8/2Q2pk1/1Pq3p1/8/4RKP1/4RP1P/P7/6r1 b - - 10 43", "solution": ["c6f6"], "source": "lichess.org/training/01QId · niveau 1118"},
+{"id": "01Qdr", "type": "mat2", "niveau": 1583, "fen": "6k1/pp4p1/7p/1PPp4/P2b2rq/5QN1/6PP/4R2K b - - 0 30", "solution": ["h4h2", "h1h2", "g4h4"], "source": "lichess.org/training/01Qdr · niveau 1583"},
+{"id": "01QgQ", "type": "mat2", "niveau": 1698, "fen": "r1qk4/pp4Q1/4p3/2p1Pp1B/7P/6P1/P5K1/8 w - - 0 42", "solution": ["g7f8", "d8c7", "f8d6"], "source": "lichess.org/training/01QgQ · niveau 1698"},
+{"id": "01Sr1", "type": "mat3", "niveau": 1707, "fen": "1r4k1/Q5pp/4p3/1BR2p2/3q4/B3nP1P/P5P1/6K1 b - - 1 35", "solution": ["e3g4", "g1h1", "d4d1", "b5f1", "d1f1"], "source": "lichess.org/training/01Sr1 · niveau 1707"},
+{"id": "01V7x", "type": "mat1", "niveau": 1361, "fen": "4kr2/1R6/p1pKP3/P4r2/8/8/8/8 w - - 0 50", "solution": ["b7b8"], "source": "lichess.org/training/01V7x · niveau 1361"},
+{"id": "01Vky", "type": "mat1", "niveau": 1258, "fen": "1r2k1nr/3b1ppp/1q1Qp3/8/8/B3P1P1/5P1P/5RK1 w k - 1 25", "solution": ["d6f8"], "source": "lichess.org/training/01Vky · niveau 1258"},
+{"id": "01X4v", "type": "gain", "niveau": 1404, "fen": "r2q1Bk1/pppb1pp1/2n4p/3nP3/8/2P2N2/P3QPPP/R2R2K1 b - - 0 14", "solution": ["d5c3", "e2c2", "c3d1"], "source": "lichess.org/training/01X4v · niveau 1404"},
+{"id": "01Xg6", "type": "mat1", "niveau": 1196, "fen": "B2Qnk1r/p1p2pp1/6q1/2b5/1P3B2/2P2Np1/P3P2P/R4R1K b - - 0 19", "solution": ["g3g2"], "source": "lichess.org/training/01Xg6 · niveau 1196"},
+{"id": "01XlK", "type": "mat2", "niveau": 1561, "fen": "r3qr2/2pn3k/p2p1P1b/1p4pp/3PN3/P2Q4/1PP2P2/2K4R w - - 1 23", "solution": ["e4g5", "h7h8", "d3h7"], "source": "lichess.org/training/01XlK · niveau 1561"},
+{"id": "01Xyq", "type": "gain", "niveau": 1370, "fen": "8/6pp/1B1p1k2/P2P4/6PP/5p2/5P1K/r7 w - - 1 42", "solution": ["b6d4", "f6e7", "d4a1"], "source": "lichess.org/training/01Xyq · niveau 1370"},
+{"id": "01YV3", "type": "mat3", "niveau": 1572, "fen": "1r4k1/p3R2p/3p2pQ/3q4/3b4/3p4/PP3rPP/1RB4K w - - 0 23", "solution": ["h6h7", "g8f8", "c1h6", "d4g7", "h7g7"], "source": "lichess.org/training/01YV3 · niveau 1572"},
+{"id": "01YlD", "type": "mat2", "niveau": 1626, "fen": "8/P7/7p/1N1b4/5k2/7K/3r4/R7 b - - 0 48", "solution": ["d5e6", "h3h4", "d2h2"], "source": "lichess.org/training/01YlD · niveau 1626"},
+{"id": "01bwq", "type": "mat1", "niveau": 1181, "fen": "r1b2k1r/ppp2ppp/1n1q4/1B1PQ1B1/8/2P5/P4PPP/R3K2R w KQ - 3 16", "solution": ["e5e8"], "source": "lichess.org/training/01bwq · niveau 1181"},
+{"id": "01c20", "type": "mat2", "niveau": 1473, "fen": "2kr3r/Qpp3pp/6n1/nq1Pp1p1/4B1P1/B1P4P/1P6/2KbR3 w - - 0 25", "solution": ["e4f5", "d8d7", "a7a8"], "source": "lichess.org/training/01c20 · niveau 1473"},
+{"id": "01cKS", "type": "mat2", "niveau": 1473, "fen": "k1r4r/3bbppp/1Qn1q3/1N1n4/5B2/5N2/PPP2PPP/R4RK1 w - - 5 18", "solution": ["b6a6", "c6a7", "a6a7"], "source": "lichess.org/training/01cKS · niveau 1473"},
+{"id": "01dGR", "type": "gain", "niveau": 1442, "fen": "6k1/1p3p2/2p1bQPq/p3Pp2/2P5/1P6/5PK1/8 w - - 1 54", "solution": ["g6f7", "e6f7", "f6h6"], "source": "lichess.org/training/01dGR · niveau 1442"},
+{"id": "01dKr", "type": "mat3", "niveau": 1420, "fen": "1Qrk3r/5p2/4p3/3pP2q/6p1/3B2P1/2P4n/5R1K w - - 3 36", "solution": ["b8d6", "d8e8", "d3b5", "c8c6", "b5c6"], "source": "lichess.org/training/01dKr · niveau 1420"},
+{"id": "01eLD", "type": "gain", "niveau": 1323, "fen": "7k/p5q1/1pP5/5Q1p/8/P5P1/6KP/3r4 w - - 8 54", "solution": ["f5h5", "h8g8", "h5d1"], "source": "lichess.org/training/01eLD · niveau 1323"},
+{"id": "01ehq", "type": "mat2", "niveau": 1437, "fen": "2kr3r/1bpp1ppp/1b4q1/p3Pn2/PpN5/1BPP1P2/3BQ1PP/R4R1K b - - 0 18", "solution": ["f5g3", "h2g3", "g6h5"], "source": "lichess.org/training/01ehq · niveau 1437"},
+{"id": "01eqy", "type": "mat2", "niveau": 1444, "fen": "6r1/p1qk4/QbN5/3p1p2/8/4P1P1/P7/1R2R1K1 b - - 0 32", "solution": ["c7g3", "g1f1", "g3g2"], "source": "lichess.org/training/01eqy · niveau 1444"},
+{"id": "01f7r", "type": "mat2", "niveau": 1450, "fen": "3r3k/7p/6p1/4p3/4Bp2/q4P1Q/2R1K1PP/8 b - - 2 39", "solution": ["a3e3", "e2f1", "d8d1"], "source": "lichess.org/training/01f7r · niveau 1450"},
+{"id": "01h56", "type": "mat3", "niveau": 1745, "fen": "r3n2k/2q1b2p/3p2p1/2n2N2/2B1P3/8/1Pp2B2/1NKR3R w - - 2 30", "solution": ["h1h7", "h8h7", "d1h1", "e7h4", "h1h4"], "source": "lichess.org/training/01h56 · niveau 1745"},
+{"id": "01hEk", "type": "mat2", "niveau": 1529, "fen": "4r2r/p1p2kp1/2p2p2/2Qb4/8/2B3Nq/PPP2R1P/5RK1 b - - 11 30", "solution": ["h3g3", "h2g3", "h8h1"], "source": "lichess.org/training/01hEk · niveau 1529"},
+{"id": "01hL1", "type": "gain", "niveau": 1795, "fen": "3qr1k1/1b3pp1/p2p1b2/1p6/1P2PB2/P1pP1PQ1/B5PP/4R1K1 b - - 1 21", "solution": ["f6h4", "g3g4", "h4e1"], "source": "lichess.org/training/01hL1 · niveau 1795"},
+{"id": "01hRk", "type": "mat2", "niveau": 1451, "fen": "3k3r/ppNb4/3B1p2/6pp/2B1P1n1/3P2KP/PPn3P1/7R b - - 0 19", "solution": ["h5h4", "g3f3", "c2d4"], "source": "lichess.org/training/01hRk · niveau 1451"},
+{"id": "01iWy", "type": "mat1", "niveau": 1444, "fen": "r1b5/ppp3pp/3k4/4p2Q/1q5P/3BK3/P3R3/4R3 b - - 10 30", "solution": ["b4f4"], "source": "lichess.org/training/01iWy · niveau 1444"},
+{"id": "01kWj", "type": "gain", "niveau": 1533, "fen": "1k6/8/1pq2Q1p/2r1p1p1/6P1/8/5PPK/1R6 w - - 1 39", "solution": ["b1b6", "b8c7", "b6c6"], "source": "lichess.org/training/01kWj · niveau 1533"},
+{"id": "01lcr", "type": "mat2", "niveau": 1701, "fen": "2r3k1/5p1p/4pQpP/Bb1p4/p2P4/q2BPP2/1rPK2P1/3R3R b - - 0 25", "solution": ["a3d3", "d2e1", "d3e3"], "source": "lichess.org/training/01lcr · niveau 1701"},
+{"id": "01mLC", "type": "mat2", "niveau": 1772, "fen": "7k/p1q4p/5Pp1/1ppb4/3n1PQ1/2KP4/PP6/2R1R3 b - - 1 27", "solution": ["c7a5", "b2b4", "a5b4"], "source": "lichess.org/training/01mLC · niveau 1772"},
+{"id": "01mgz", "type": "gain", "niveau": 1393, "fen": "2r2rk1/1b3ppp/p2p1qn1/1p3N2/4P3/3Qp3/PPP3PP/R4R1K w - - 0 21", "solution": ["f5h6", "g7h6", "f1f6"], "source": "lichess.org/training/01mgz · niveau 1393"},
+{"id": "01p5M", "type": "mat1", "niveau": 1139, "fen": "1r6/p1p2n2/1pk2Pp1/6r1/8/2N5/PPP4K/3R2R1 b - - 3 24", "solution": ["b8h8"], "source": "lichess.org/training/01p5M · niveau 1139"},
+{"id": "01qBb", "type": "gain", "niveau": 1761, "fen": "4rk2/1p2nb2/1N6/pN2b1pB/P1P1pp2/8/1P3PP1/3RK3 w - - 4 35", "solution": ["b6d7", "f8g7", "h5f7"], "source": "lichess.org/training/01qBb · niveau 1761"},
+{"id": "01qI9", "type": "gain", "niveau": 1362, "fen": "1r6/1n4p1/1P1p1kp1/4p3/2K1P3/5P1P/5BP1/2R5 b - - 12 46", "solution": ["b8c8", "c4b5", "c8c1"], "source": "lichess.org/training/01qI9 · niveau 1362"},
+{"id": "01riG", "type": "mat3", "niveau": 1494, "fen": "8/8/4P1kp/2R2Np1/2P5/1P4K1/r7/4n3 b - - 0 35", "solution": ["a2g2", "g3h3", "g5g4", "h3h4", "e1f3"], "source": "lichess.org/training/01riG · niveau 1494"},
+{"id": "01vf9", "type": "gain", "niveau": 1714, "fen": "8/1pp2Rpk/3p1b1p/1q1P4/4P3/3P4/5Q1P/1r3B1K w - - 2 33", "solution": ["f2f6", "b1f1", "f6f1"], "source": "lichess.org/training/01vf9 · niveau 1714"},
+{"id": "01wIv", "type": "mat2", "niveau": 1702, "fen": "3r4/p5R1/8/2p2p1k/4rB2/1KP2bR1/PP3P2/8 b - - 4 40", "solution": ["f3d1", "b3a3", "e4a4"], "source": "lichess.org/training/01wIv · niveau 1702"},
+{"id": "021Dc", "type": "mat2", "niveau": 1562, "fen": "r2q1rk1/pbp2pb1/1p1pp1p1/n5n1/3BP3/P1NP3Q/BPP2PP1/R3K2R w KQ - 0 15", "solution": ["h3h8", "g7h8", "h1h8"], "source": "lichess.org/training/021Dc · niveau 1562"},
+{"id": "021U1", "type": "mat1", "niveau": 1601, "fen": "r7/bp6/4kNQ1/1b2Pp1p/p2R1P1N/P1q5/5KPP/7R b - - 6 31", "solution": ["a7d4"], "source": "lichess.org/training/021U1 · niveau 1601"},
+{"id": "022Dh", "type": "mat1", "niveau": 1184, "fen": "5r2/p3p1kp/1p4p1/4rp2/2P5/3P1Q1P/R4KP1/2q2BNR b - - 8 32", "solution": ["c1e1"], "source": "lichess.org/training/022Dh · niveau 1184"},
+{"id": "022HT", "type": "gain", "niveau": 1451, "fen": "r3k2r/ppp1qppp/3p4/2b1p3/2PnP1b1/3P1N2/PP2BPPP/R1BQK2R w KQkq - 3 9", "solution": ["f3d4", "c5d4", "e2g4"], "source": "lichess.org/training/022HT · niveau 1451"},
+{"id": "022JP", "type": "mat1", "niveau": 1361, "fen": "1r6/6b1/4R3/2p3pp/3k1p2/P1N5/2K2PPP/8 w - - 2 44", "solution": ["e6e4"], "source": "lichess.org/training/022JP · niveau 1361"},
+{"id": "022Uz", "type": "gain", "niveau": 1637, "fen": "8/p7/5kpp/b1R2p2/8/1B4P1/P2r1P1P/4K3 b - - 7 36", "solution": ["d2d5", "c5a5", "d5a5"], "source": "lichess.org/training/022Uz · niveau 1637"},
+{"id": "022ib", "type": "mat2", "niveau": 1574, "fen": "2kr4/2p2pp1/8/1R2PP1p/6n1/8/1Q4PP/3q2BK b - - 2 28", "solution": ["d1g1", "h1g1", "d8d1"], "source": "lichess.org/training/022ib · niveau 1574"},
+{"id": "023qj", "type": "mat1", "niveau": 1252, "fen": "r1b1Q2r/pp1p1p1k/5Bnp/1q4p1/5p2/8/PPP3PP/2KR3R w - - 2 21", "solution": ["e8f7"], "source": "lichess.org/training/023qj · niveau 1252"},
+{"id": "024CM", "type": "mat2", "niveau": 1577, "fen": "r3r1k1/pp3pp1/5Q1p/2b1q3/8/4PP1P/P2PKP2/6RR w - - 1 20", "solution": ["g1g7", "g8h8", "f6h6"], "source": "lichess.org/training/024CM · niveau 1577"},
+{"id": "0252h", "type": "mat1", "niveau": 1313, "fen": "r2qkb1r/p5pp/2p1p3/3p4/3P3n/2P2Q1P/PP4P1/RNB2RK1 w kq - 4 17", "solution": ["f3f7"], "source": "lichess.org/training/0252h · niveau 1313"},
+{"id": "0257T", "type": "mat1", "niveau": 1399, "fen": "r2qnr1k/pppb2pp/2n4B/3Nb3/8/P5QP/1PP1B1P1/R4RK1 w - - 0 19", "solution": ["f1f8"], "source": "lichess.org/training/0257T · niveau 1399"},
+{"id": "0265C", "type": "mat2", "niveau": 1454, "fen": "6k1/2p1r3/1p1p2p1/p2P2N1/P1P3PQ/3bq2P/5R1K/8 w - - 1 41", "solution": ["f2f8", "g8f8", "h4h8"], "source": "lichess.org/training/0265C · niveau 1454"},
+{"id": "029k3", "type": "gain", "niveau": 1678, "fen": "r5k1/1p2b1pp/1qpp4/p3p3/2P1P1b1/P1N2N2/QP4PP/5RK1 w - - 5 24", "solution": ["c4c5", "g8h8", "c5b6"], "source": "lichess.org/training/029k3 · niveau 1678"},
+{"id": "029kN", "type": "gain", "niveau": 1450, "fen": "r5k1/3rnpb1/BB1pq1pp/4p3/8/7P/4QPP1/R2R2K1 w - - 7 33", "solution": ["a6c4", "d6d5", "a1a8"], "source": "lichess.org/training/029kN · niveau 1450"},
+{"id": "02AXB", "type": "mat3", "niveau": 1558, "fen": "7k/2pr4/4N1p1/1p5p/8/2P1Q1K1/2q3PP/8 w - - 11 42", "solution": ["e3h6", "h8g8", "h6f8", "g8h7", "e6g5"], "source": "lichess.org/training/02AXB · niveau 1558"},
+{"id": "02Am1", "type": "mat1", "niveau": 1692, "fen": "2Q5/4R3/5k2/1B1p4/N2Ppn2/4K3/2r5/8 b - - 0 54", "solution": ["f4g2"], "source": "lichess.org/training/02Am1 · niveau 1692"},
+{"id": "02Bcd", "type": "gain", "niveau": 1514, "fen": "5rk1/p4pp1/4p1p1/3p4/8/1NP1P1Q1/PP1K1Pqn/R4R2 b - - 1 25", "solution": ["h2f1", "a1f1", "g2f1"], "source": "lichess.org/training/02Bcd · niveau 1514"},
+{"id": "02Cq3", "type": "mat2", "niveau": 1646, "fen": "r1k4r/1p1nQ1p1/p4p2/1N3P1p/3P4/2P5/q5PP/4R2K w - - 0 26", "solution": ["e7e8", "h8e8", "e1e8"], "source": "lichess.org/training/02Cq3 · niveau 1646"},
+{"id": "02D70", "type": "mat2", "niveau": 1788, "fen": "1r4k1/pr2Bpp1/2p3b1/3n4/N1B5/P4P2/KP5P/R5R1 b - - 0 24", "solution": ["b7b2", "a4b2", "d5c3"], "source": "lichess.org/training/02D70 · niveau 1788"},
+{"id": "02Dnf", "type": "gain", "niveau": 1575, "fen": "rnbq1rk1/p3b1pp/4pP2/1Pp3B1/8/5N2/Pp3PPP/R2QKB1R w KQ - 0 12", "solution": ["f6e7", "d8d1", "a1d1"], "source": "lichess.org/training/02Dnf · niveau 1575"},
+{"id": "02DwR", "type": "mat2", "niveau": 1460, "fen": "k7/P7/1K6/1N6/2n5/4p1p1/8/8 w - - 2 60", "solution": ["b6a6", "e3e2", "b5c7"], "source": "lichess.org/training/02DwR · niveau 1460"},
+{"id": "02GG8", "type": "mat2", "niveau": 1590, "fen": "4r3/K1B4R/P1kP2p1/8/8/r5P1/7P/8 b - - 0 41", "solution": ["a3a6", "a7a6", "e8a8"], "source": "lichess.org/training/02GG8 · niveau 1590"},
+{"id": "02GVg", "type": "gain", "niveau": 1586, "fen": "5r2/3n4/1p3qkp/8/1PP3P1/4Q2P/8/4R1K1 w - - 1 37", "solution": ["e3d3", "g6g7", "d3d7"], "source": "lichess.org/training/02GVg · niveau 1586"},
+{"id": "02I6H", "type": "mat3", "niveau": 1875, "fen": "2kr2nr/pp1b1ppp/2nB4/1B1N4/Q2P4/7P/Pq1NKP2/8 w - - 2 16", "solution": ["d5b6", "a7b6", "a4a8", "c6b8", "a8b8"], "source": "lichess.org/training/02I6H · niveau 1875"},
+{"id": "02Jb3", "type": "gain", "niveau": 1373, "fen": "5k2/ppp3p1/3pR3/4b2Q/8/3q2P1/P4PK1/8 b - - 1 37", "solution": ["d3d5", "g2g1", "d5e6"], "source": "lichess.org/training/02Jb3 · niveau 1373"},
+{"id": "02Jjx", "type": "mat2", "niveau": 1713, "fen": "2r2k2/p4p2/1p2p2P/6QP/2r1P3/2q5/P7/1K1R3R w - - 3 30", "solution": ["d1d8", "c8d8", "g5d8"], "source": "lichess.org/training/02Jjx · niveau 1713"},
+{"id": "02LXB", "type": "mat2", "niveau": 1555, "fen": "1br1r1k1/p1qb1ppp/5n2/1p1N4/1P1P3n/3QPN1P/3BBPP1/2R2RK1 b - - 0 20", "solution": ["h4f3", "g2f3", "c7h2"], "source": "lichess.org/training/02LXB · niveau 1555"},
+{"id": "02LtX", "type": "mat3", "niveau": 1715, "fen": "r3k2r/ppQ1n1p1/1p1R4/6p1/8/P3qP2/BPP4P/5b1K w kq - 0 23", "solution": ["c7d7", "e8f8", "d7d8", "a8d8", "d6d8"], "source": "lichess.org/training/02LtX · niveau 1715"},
+{"id": "02MOC", "type": "gain", "niveau": 1463, "fen": "r5k1/ppp3pp/8/1BQq1r2/8/8/PP1P1P1P/n1B3K1 w - - 0 20", "solution": ["b5c4", "d5c4", "c5c4"], "source": "lichess.org/training/02MOC · niveau 1463"},
+{"id": "02MvQ", "type": "mat2", "niveau": 1557, "fen": "2kr3r/pppn1ppp/8/8/3P2n1/5N1q/PPP1BN2/R1BQR1K1 b - - 0 20", "solution": ["h3g3", "g1f1", "g3f2"], "source": "lichess.org/training/02MvQ · niveau 1557"},
+{"id": "02P4S", "type": "mat1", "niveau": 1107, "fen": "r1bq1rk1/ppp3p1/7p/4Pp1Q/2P1p3/P3P1P1/1PnNKPP1/3R1B1R b - - 0 15", "solution": ["d8d3"], "source": "lichess.org/training/02P4S · niveau 1107"},
+{"id": "02SWp", "type": "mat1", "niveau": 1293, "fen": "Q7/6pk/7p/6PP/8/1q6/p4PK1/8 w - - 0 40", "solution": ["g5g6"], "source": "lichess.org/training/02SWp · niveau 1293"},
+{"id": "02Uju", "type": "mat3", "niveau": 1788, "fen": "8/1pp2pk1/p4Np1/4P1K1/1Pr5/2r4R/8/8 w - - 0 42", "solution": ["h3h7", "g7f8", "h7h8", "f8e7", "h8e8"], "source": "lichess.org/training/02Uju · niveau 1788"},
+{"id": "02YTz", "type": "gain", "niveau": 1349, "fen": "1k5b/pp2n1q1/n1pN4/4Pb2/5B2/1BN2Q2/PPP3P1/3K4 b - - 0 21", "solution": ["f5g4", "d1c1", "g4f3"], "source": "lichess.org/training/02YTz · niveau 1349"},
+{"id": "02ZFk", "type": "gain", "niveau": 1788, "fen": "3Q4/6k1/8/2P5/1n5P/5q2/5P2/6K1 w - - 3 52", "solution": ["d8d4", "g7f7", "d4b4"], "source": "lichess.org/training/02ZFk · niveau 1788"},
+{"id": "02Zr8", "type": "mat1", "niveau": 1165, "fen": "2k5/p1p2ppp/2R5/8/8/6Pb/PPQ1qb1P/R6K b - - 1 22", "solution": ["e2f3"], "source": "lichess.org/training/02Zr8 · niveau 1165"},
+{"id": "02a72", "type": "mat2", "niveau": 1704, "fen": "4R3/6Q1/2p5/7p/1P4nq/3P3P/2Pk1rP1/5RK1 b - - 2 35", "solution": ["f2f1", "g1f1", "h4f2"], "source": "lichess.org/training/02a72 · niveau 1704"},
+{"id": "02b0F", "type": "mat1", "niveau": 1134, "fen": "2kr1br1/3q4/p1p1pp2/N2n1bp1/3P3p/1QP4P/PP3PPB/R4RK1 w - - 0 21", "solution": ["b3b8"], "source": "lichess.org/training/02b0F · niveau 1134"},
+{"id": "02btz", "type": "mat1", "niveau": 1581, "fen": "r6k/1pq3pp/p1n5/4Np2/7Q/1B6/PP3PPP/3b2K1 w - - 0 24", "solution": ["e5g6"], "source": "lichess.org/training/02btz · niveau 1581"},
+{"id": "02cv1", "type": "gain", "niveau": 1493, "fen": "r1q1kb1r/5pp1/1N1p3p/3Ppb2/7P/1nP2N2/1P2QPP1/R1B1K2R b KQkq - 4 20", "solution": ["a8a1", "e2b5", "f5d7"], "source": "lichess.org/training/02cv1 · niveau 1493"},
+{"id": "02dIS", "type": "gain", "niveau": 1405, "fen": "rn2kb1r/pBp2p1p/4pp2/8/2qP2P1/7P/PPP2P2/R1BQK2R b KQkq - 0 13", "solution": ["c4b4", "c2c3", "b4b7"], "source": "lichess.org/training/02dIS · niveau 1405"},
+{"id": "02dUE", "type": "gain", "niveau": 1590, "fen": "2k1r2r/ppq2p2/2pb4/2p2P1p/4P2P/1PQ2RP1/P1P2P2/R1B3K1 b - - 0 23", "solution": ["d6e5", "c3e1", "e5a1"], "source": "lichess.org/training/02dUE · niveau 1590"},
+{"id": "02fsg", "type": "gain", "niveau": 1640, "fen": "6r1/1p1k3p/8/1p4p1/3b4/1P2N1B1/2P3PP/1b2R1K1 w - - 6 23", "solution": ["e1d1", "d7e6", "d1d4"], "source": "lichess.org/training/02fsg · niveau 1640"},
+{"id": "02gM8", "type": "mat2", "niveau": 1535, "fen": "4k1r1/8/p7/2pP2b1/P5p1/7p/2BNr1PP/R3R2K b - - 1 34", "solution": ["h3g2", "h1g1", "g5e3"], "source": "lichess.org/training/02gM8 · niveau 1535"},
+{"id": "02hO3", "type": "mat1", "niveau": 1294, "fen": "8/1b6/pk2p3/1p1pb3/1P2PP2/P1PBK1P1/3R2rr/1N1R4 b - - 0 35", "solution": ["g2g3"], "source": "lichess.org/training/02hO3 · niveau 1294"},
+{"id": "02kn2", "type": "gain", "niveau": 1771, "fen": "rn1qk2r/pp1b1pp1/3bpn1p/1B1pN3/3Q1B2/4P3/PPP2PPP/RN2K2R w KQkq - 3 9", "solution": ["e5d7", "b8d7", "f4d6"], "source": "lichess.org/training/02kn2 · niveau 1771"},
+{"id": "02lbK", "type": "gain", "niveau": 1594, "fen": "3k4/5p2/Q1p1p1p1/2P5/1r6/1P2q3/K1R5/8 w - - 1 42", "solution": ["a6a5", "d8e7", "a5b4"], "source": "lichess.org/training/02lbK · niveau 1594"},
+{"id": "02ljf", "type": "mat2", "niveau": 1526, "fen": "2kr2n1/pppnqp2/6p1/4p2r/3BNP1p/3P1Q1P/P1P3B1/R5K1 w - - 0 17", "solution": ["e4d6", "c7d6", "f3b7"], "source": "lichess.org/training/02ljf · niveau 1526"},
+{"id": "02m0s", "type": "mat1", "niveau": 1163, "fen": "8/p3kpp1/8/3R1r2/8/4P1Q1/PPr4n/6KR b - - 9 32", "solution": ["f5f1"], "source": "lichess.org/training/02m0s · niveau 1163"},
+{"id": "02mvf", "type": "mat2", "niveau": 1439, "fen": "3r4/1Q3ppk/1p2q2p/1R6/2P1p3/1P2P1PP/5P2/3R3K b - - 0 34", "solution": ["e6h3", "h1g1", "d8d1"], "source": "lichess.org/training/02mvf · niveau 1439"},
+{"id": "02nli", "type": "mat2", "niveau": 1626, "fen": "r2q2rk/pp1n2np/2p5/3pPp2/3P1Q1N/8/PPP2PPP/R4RK1 w - f6 0 19", "solution": ["h4g6", "h7g6", "f4h6"], "source": "lichess.org/training/02nli · niveau 1626"},
+{"id": "02o2h", "type": "mat2", "niveau": 1626, "fen": "r5k1/pQp2ppp/5q2/2P5/7r/P3B3/1P2nPPP/R4R1K b - - 0 19", "solution": ["h4h2", "h1h2", "f6h4"], "source": "lichess.org/training/02o2h · niveau 1626"},
+{"id": "02pdf", "type": "mat2", "niveau": 1777, "fen": "r1b3k1/pp5p/2p3r1/3p4/2Pb3q/3P1R2/PP2Q1B1/R4K2 w - - 0 27", "solution": ["e2e8", "g8g7", "e8f8"], "source": "lichess.org/training/02pdf · niveau 1777"},
+{"id": "02tIz", "type": "mat1", "niveau": 1219, "fen": "4r1k1/p7/1p2r2p/3Q2p1/8/2P1q2P/P5P1/2RK1R2 b - - 1 30", "solution": ["e3e2"], "source": "lichess.org/training/02tIz · niveau 1219"},
+{"id": "02tfs", "type": "gain", "niveau": 1397, "fen": "8/3Q4/6p1/3pk1P1/3qpp1p/1P5P/P4PK1/8 w - - 6 44", "solution": ["d7g7", "e5f5", "g7d4"], "source": "lichess.org/training/02tfs · niveau 1397"},
+{"id": "02uJi", "type": "gain", "niveau": 1478, "fen": "2k2n2/1p4r1/p2p3p/2pPp3/2Pn3R/2N5/PP2N1PP/6K1 b - - 1 25", "solution": ["d4f3", "g1h1", "f3h4"], "source": "lichess.org/training/02uJi · niveau 1478"},
+{"id": "02uft", "type": "mat1", "niveau": 1121, "fen": "r1b1k1r1/ppp2p1p/2q2B2/2b1Pn2/1PP2K1N/8/P5PP/R2Q1B1R b q - 2 17", "solution": ["c5e3"], "source": "lichess.org/training/02uft · niveau 1121"},
+{"id": "02vbv", "type": "gain", "niveau": 1440, "fen": "r2qk2r/1Np3p1/4p2p/3pn3/P7/2P5/1P3nPP/R1BQ2K1 w kq - 0 17", "solution": ["d1h5", "e5f7", "b7d8"], "source": "lichess.org/training/02vbv · niveau 1440"},
+{"id": "02w5A", "type": "mat1", "niveau": 1394, "fen": "8/p5kp/1p6/3P2P1/3RK1bP/5r2/PP3P1R/3r4 b - - 0 31", "solution": ["d1e1"], "source": "lichess.org/training/02w5A · niveau 1394"},
+{"id": "02z15", "type": "gain", "niveau": 1544, "fen": "r6k/qb3Q1p/p4p2/2p5/1P6/2P2N2/P4PKP/R3R3 b - - 0 21", "solution": ["b7f3", "g2f3", "a7f7"], "source": "lichess.org/training/02z15 · niveau 1544"},
+{"id": "02zWb", "type": "mat2", "niveau": 1592, "fen": "4r2r/ppp3pp/2b2k2/5pN1/5P2/4R3/PPP4P/2K1R3 w - - 8 24", "solution": ["e3e6", "e8e6", "e1e6"], "source": "lichess.org/training/02zWb · niveau 1592"},
+{"id": "030I0", "type": "mat1", "niveau": 1321, "fen": "5r2/4r1k1/3p1pbp/1Pp5/2P5/P2PqR2/4P1Bp/1R2QK2 b - - 1 32", "solution": ["e3g1"], "source": "lichess.org/training/030I0 · niveau 1321"},
+{"id": "033Gi", "type": "gain", "niveau": 1377, "fen": "7k/4b3/3p3p/1Q2prpn/6R1/PP2BP1q/5P1P/3R3K b - - 0 30", "solution": ["h3f3", "g4g2", "f3d1"], "source": "lichess.org/training/033Gi · niveau 1377"},
+{"id": "033eV", "type": "mat3", "niveau": 1680, "fen": "r6r/2p3bk/1p2Q2p/p2p4/8/2P2PP1/PPK1bqP1/R6R w - - 2 27", "solution": ["h1h6", "g7h6", "e6f7", "h6g7", "a1h1"], "source": "lichess.org/training/033eV · niveau 1680"},
+{"id": "034pK", "type": "gain", "niveau": 1758, "fen": "3R4/1q3p1k/p1B1r1pp/5Q2/1P3P2/8/P5PP/6K1 b - - 0 30", "solution": ["b7b6", "f5c5", "b6d8"], "source": "lichess.org/training/034pK · niveau 1758"},
+{"id": "035Lb", "type": "gain", "niveau": 1376, "fen": "8/4R3/5p2/K3k2r/P6p/1P6/5P2/8 b - - 2 40", "solution": ["e5d6", "a5b4", "d6e7"], "source": "lichess.org/training/035Lb · niveau 1376"},
+{"id": "036O1", "type": "gain", "niveau": 1481, "fen": "r4rk1/p1p1b1p1/2pq1n2/3p2Bp/3P4/2P5/PPN1QPPP/R4RK1 b - - 1 16", "solution": ["f6g4", "g2g3", "e7g5"], "source": "lichess.org/training/036O1 · niveau 1481"},
+{"id": "036WH", "type": "mat2", "niveau": 1517, "fen": "6k1/p4ppp/2Q5/3p4/PP1P4/4r1qP/4r1P1/R5RK b - - 0 28", "solution": ["g3h3", "g2h3", "e3h3"], "source": "lichess.org/training/036WH · niveau 1517"},
+{"id": "036i1", "type": "mat2", "niveau": 1634, "fen": "4B3/8/1p5p/2p2bp1/PPkp1p2/2P2P1P/3K2P1/8 w - - 1 41", "solution": ["e8f7", "f5e6", "f7e6"], "source": "lichess.org/training/036i1 · niveau 1634"},
+{"id": "037GX", "type": "mat2", "niveau": 1574, "fen": "5Q2/7p/6p1/8/6Pk/P3q2P/1P5K/3q4 w - - 1 49", "solution": ["f8f6", "e3g5", "f6f2"], "source": "lichess.org/training/037GX · niveau 1574"},
+{"id": "037Iw", "type": "mat2", "niveau": 1745, "fen": "3r2r1/1kpq1p1B/pp2b3/4P3/8/2B5/nPP2QPP/1K1RR3 b - - 1 22", "solution": ["d7d1", "e1d1", "d8d1"], "source": "lichess.org/training/037Iw · niveau 1745"},
+{"id": "037lM", "type": "mat2", "niveau": 1583, "fen": "r4r1k/5p1p/2p2b1N/P7/4n3/8/6RP/6RK w - - 0 34", "solution": ["g2g8", "f8g8", "h6f7"], "source": "lichess.org/training/037lM · niveau 1583"},
+{"id": "038wV", "type": "gain", "niveau": 1775, "fen": "8/pkp4p/1p6/8/5nPP/4R3/P2r4/2R3K1 b - - 0 26", "solution": ["f4e2", "e3e2", "d2e2"], "source": "lichess.org/training/038wV · niveau 1775"},
+{"id": "039ga", "type": "mat2", "niveau": 1464, "fen": "r2q2r1/4p2k/3p1bpB/p7/1P6/2N2P2/1PP3P1/2KR3R w - - 0 24", "solution": ["h6f8", "f6h4", "h1h4"], "source": "lichess.org/training/039ga · niveau 1464"},
+{"id": "039lE", "type": "gain", "niveau": 1445, "fen": "r5rk/p4b1p/1p1R4/2n3q1/1n2pN1p/4P3/PPQ1BPPP/2R4K w - - 6 29", "solution": ["c2c3", "g5g7", "c3b4"], "source": "lichess.org/training/039lE · niveau 1445"},
+{"id": "03BHm", "type": "gain", "niveau": 1544, "fen": "r2q1rk1/pp3ppp/2p1b3/2R5/2P5/3P1Q1P/P1P2PP1/R1B3K1 b - - 2 15", "solution": ["d8d4", "a1b1", "d4c5"], "source": "lichess.org/training/03BHm · niveau 1544"},
+{"id": "03C7W", "type": "gain", "niveau": 1712, "fen": "6k1/5pp1/5b1p/2R5/P7/2p1KP1P/3r4/1R6 b - - 3 31", "solution": ["f6d4", "e3e4", "d4c5"], "source": "lichess.org/training/03C7W · niveau 1712"},
+{"id": "03COV", "type": "gain", "niveau": 1553, "fen": "r4rk1/p2b1pp1/3bp2p/3pq3/2pN4/P1P1B1P1/1P1Q1P1P/R4RK1 w - - 0 21", "solution": ["e3f4", "e5f6", "f4d6"], "source": "lichess.org/training/03COV · niveau 1553"},
+{"id": "03Drl", "type": "gain", "niveau": 1471, "fen": "r4rk1/1p1n2pp/5p2/p4b2/5N2/P3PBq1/1P1Q2P1/R4RK1 w - - 2 25", "solution": ["d2d5", "g8h8", "d5f5"], "source": "lichess.org/training/03Drl · niveau 1471"},
+{"id": "03ELV", "type": "gain", "niveau": 1659, "fen": "r3r3/pp3p1k/2p3pb/3b4/8/2qB2QP/P1P3P1/3R1R1K w - - 0 23", "solution": ["d3g6", "f7g6", "g3c3"], "source": "lichess.org/training/03ELV · niveau 1659"},
+{"id": "03FGq", "type": "gain", "niveau": 1741, "fen": "3rr1k1/4qppp/p4n2/8/1N6/1P1R1QP1/Pb3P1P/3R2K1 w - - 1 26", "solution": ["b4c6", "e7e1", "d1e1"], "source": "lichess.org/training/03FGq · niveau 1741"},
+{"id": "03HYt", "type": "gain", "niveau": 1785, "fen": "3k4/3r4/6R1/7R/1p2P2P/pP1bPK2/r4NP1/8 b - - 0 42", "solution": ["d3e2", "f3g3", "e2h5"], "source": "lichess.org/training/03HYt · niveau 1785"},
+{"id": "03KUd", "type": "mat1", "niveau": 1148, "fen": "1qr1k3/1p2r2p/p1n1Q3/8/8/P5P1/1P3PP1/2RR2K1 w - - 1 24", "solution": ["e6g8"], "source": "lichess.org/training/03KUd · niveau 1148"},
+{"id": "03L37", "type": "mat2", "niveau": 1544, "fen": "r4rn1/2pbq1k1/p1n1pN2/1p1pP1p1/3P2P1/2N5/PPP2P2/R3KB1R w KQ - 0 18", "solution": ["h1h7", "g7g6", "f1d3"], "source": "lichess.org/training/03L37 · niveau 1544"},
+{"id": "03MvE", "type": "gain", "niveau": 1433, "fen": "r2q1rk1/ppp1bpp1/2n1b2p/3nP3/2B5/2N2N2/PPP1QPPP/R1BR2K1 b - - 6 10", "solution": ["d5c3", "b2c3", "e6c4"], "source": "lichess.org/training/03MvE · niveau 1433"},
+{"id": "03OJW", "type": "gain", "niveau": 1755, "fen": "r2q3r/pbpn1k2/1p2pbnB/8/4NQp1/3B4/PPP2PPP/R3R1K1 w - - 4 17", "solution": ["e4g5", "f7g8", "d3g6"], "source": "lichess.org/training/03OJW · niveau 1755"},
+{"id": "03Ooe", "type": "gain", "niveau": 1607, "fen": "6k1/p5pp/1bp1r3/3P4/2p4P/5QK1/PP4P1/8 b - - 0 29", "solution": ["e6e3", "f3e3", "b6e3"], "source": "lichess.org/training/03Ooe · niveau 1607"},
+{"id": "03P5a", "type": "mat3", "niveau": 1797, "fen": "r1bk4/1p3R1p/p7/5N2/1B6/3B1q2/PP5P/1K6 w - - 1 33", "solution": ["b4a5", "b7b6", "a5b6", "d8e8", "f5d6"], "source": "lichess.org/training/03P5a · niveau 1797"},
+{"id": "03QUv", "type": "gain", "niveau": 1381, "fen": "2r5/3k1ppp/R3p3/3pP3/N4n2/1P6/P5PP/6K1 w - - 1 23", "solution": ["a4b6", "d7c7", "b6c8"], "source": "lichess.org/training/03QUv · niveau 1381"},
+{"id": "03RRS", "type": "gain", "niveau": 1697, "fen": "5rk1/p4ppp/2N2n2/2p5/5P2/1PqB1Q1P/2P3P1/7K w - - 2 25", "solution": ["d3h7", "g8h7", "f3c3"], "source": "lichess.org/training/03RRS · niveau 1697"},
+{"id": "03TE2", "type": "mat3", "niveau": 1629, "fen": "r4br1/pp1kp3/2p1N3/3n4/6nq/5Q2/P4PP1/3RRK2 w - - 2 31", "solution": ["d1d5", "c6d5", "f3d5", "d7e8", "e6c7"], "source": "lichess.org/training/03TE2 · niveau 1629"},
+{"id": "03VTn", "type": "mat2", "niveau": 1487, "fen": "r1bq1b1r/pppk2pp/2n2n2/4Q3/4P3/6P1/PPP2P1P/RNB1KB1R w KQ - 1 9", "solution": ["f1h3", "f6g4", "h3g4"], "source": "lichess.org/training/03VTn · niveau 1487"},
+{"id": "03W5g", "type": "mat2", "niveau": 1432, "fen": "4r3/pp1n1r1k/6p1/2p5/2B2P2/1P2P1R1/PB1q3P/2R2K2 w - - 0 29", "solution": ["g3h3", "h7g8", "h3h8"], "source": "lichess.org/training/03W5g · niveau 1432"},
+{"id": "03WTw", "type": "gain", "niveau": 1556, "fen": "r3kb1r/ppq2pp1/2p1pn2/6N1/1P6/P4Q2/2PP1PPP/R1B1K2R b KQkq - 2 14", "solution": ["c7e5", "f3e3", "e5a1"], "source": "lichess.org/training/03WTw · niveau 1556"},
+{"id": "03XLo", "type": "gain", "niveau": 1339, "fen": "4r3/1p1k1pp1/p1n3b1/8/7Q/P6P/1P1b2P1/3rNR1K w - - 5 33", "solution": ["h4g4", "d7c7", "g4d1"], "source": "lichess.org/training/03XLo · niveau 1339"},
+{"id": "03XcA", "type": "mat3", "niveau": 1563, "fen": "Q7/pp1k1p1p/8/8/1b2q3/1bN5/1P3PPP/RN3K1R b - - 2 20", "solution": ["b3c4", "c3e2", "e4e2", "f1g1", "e2d1"], "source": "lichess.org/training/03XcA · niveau 1563"},
+{"id": "03Xd6", "type": "mat1", "niveau": 1207, "fen": "r1b1r3/ppp5/3pk3/4npB1/8/2N4Q/Pq4PK/5R2 w - - 0 29", "solution": ["h3f5"], "source": "lichess.org/training/03Xd6 · niveau 1207"},
+{"id": "03XdS", "type": "mat1", "niveau": 1167, "fen": "4rk2/ppp2p1p/2qp4/8/8/2PK4/PP1P1Q1P/R1B3N1 b - - 0 17", "solution": ["c6e4"], "source": "lichess.org/training/03XdS · niveau 1167"},
+{"id": "03YTT", "type": "mat1", "niveau": 1344, "fen": "r3k2r/ppp1Npp1/1bnp4/4p2b/2B1P1n1/1QPP3P/PP1N2P1/R1B1RK2 b kq - 0 14", "solution": ["g4h2"], "source": "lichess.org/training/03YTT · niveau 1344"},
+{"id": "03Yux", "type": "gain", "niveau": 1467, "fen": "1R6/4b1pp/5qk1/2p5/2Q4P/2P1P1P1/P4P1K/3r4 w - - 5 38", "solution": ["c4g4", "g6h6", "g4d1"], "source": "lichess.org/training/03Yux · niveau 1467"},
+{"id": "03bHo", "type": "gain", "niveau": 1315, "fen": "r1bqk2r/ppp1nppp/3p4/3P4/1bB5/5N2/PP1N1PPP/R2Q1RK1 w kq - 0 11", "solution": ["d1a4", "c8d7", "a4b4"], "source": "lichess.org/training/03bHo · niveau 1315"},
+{"id": "03bvO", "type": "gain", "niveau": 1346, "fen": "rn1qk2r/ppp2ppp/8/3p1b2/1b1P4/2N2Nn1/PPQ1PPBP/R1B1K2R w KQkq - 0 9", "solution": ["c2a4", "f5d7", "a4b4"], "source": "lichess.org/training/03bvO · niveau 1346"},
+{"id": "03cJb", "type": "mat1", "niveau": 1110, "fen": "rn5r/ppp1kB1p/3pP3/7Q/3q4/2N3p1/PPP4P/R4K1R b - - 0 15", "solution": ["d4f2"], "source": "lichess.org/training/03cJb · niveau 1110"},
+{"id": "03cqT", "type": "mat3", "niveau": 1722, "fen": "8/p6p/6k1/4bN2/6PK/1r6/6P1/5R2 b - - 1 44", "solution": ["e5f6", "g4g5", "f6g5", "h4g4", "h7h5"], "source": "lichess.org/training/03cqT · niveau 1722"},
+{"id": "03dPw", "type": "mat1", "niveau": 1252, "fen": "r5k1/6B1/2p2QPp/2Pp4/p7/P4pPq/1P1b3P/6K1 w - - 0 36", "solution": ["f6f7"], "source": "lichess.org/training/03dPw · niveau 1252"},
+{"id": "03etK", "type": "mat2", "niveau": 1692, "fen": "r4r2/pR6/3p4/2b3Bp/N1B1P1bP/kP4p1/P5P1/n6K w - - 1 27", "solution": ["g5c1", "a3a2", "a4c3"], "source": "lichess.org/training/03etK · niveau 1692"},
+{"id": "03ffj", "type": "gain", "niveau": 1362, "fen": "r1bqk2r/p4ppp/1p1bpn2/3pn3/3P4/2P3B1/PP1N1PPP/R2QKB1R w KQkq - 0 10", "solution": ["d4e5", "d6e5", "g3e5"], "source": "lichess.org/training/03ffj · niveau 1362"},
+{"id": "03gNg", "type": "gain", "niveau": 1586, "fen": "r4rk1/pp2b1pp/2n2p2/4p3/8/2qB1QB1/P4P1P/R3R1K1 w - - 0 19", "solution": ["d3h7", "g8h7", "f3c3"], "source": "lichess.org/training/03gNg · niveau 1586"},
+{"id": "03iZt", "type": "mat2", "niveau": 1511, "fen": "r4rk1/ppp3pR/2np1qQ1/8/8/2P2NB1/PP3KP1/1Bb5 w - - 1 19", "solution": ["h7h8", "g8h8", "g6h7"], "source": "lichess.org/training/03iZt · niveau 1511"},
+{"id": "03jgY", "type": "gain", "niveau": 1445, "fen": "r5k1/1pR4N/3p2n1/p2Ppr2/8/7P/1P1Q1P2/q3K1R1 w - - 1 25", "solution": ["c7c1", "a1c1", "d2c1"], "source": "lichess.org/training/03jgY · niveau 1445"},
+{"id": "03lYP", "type": "mat2", "niveau": 1713, "fen": "3r1k1r/pp1Q1ppp/2n3q1/1B6/8/8/PP3PPP/4R1K1 w - - 4 20", "solution": ["d7d8", "c6d8", "e1e8"], "source": "lichess.org/training/03lYP · niveau 1713"},
+{"id": "03mE3", "type": "mat1", "niveau": 1214, "fen": "r6r/1ppbk3/1b1p4/pP1PpnN1/P1P5/3P2p1/4N1PP/R2Q1R1K b - - 0 24", "solution": ["h8h2"], "source": "lichess.org/training/03mE3 · niveau 1214"},
+{"id": "03mo2", "type": "gain", "niveau": 1347, "fen": "3r1rk1/pbp2pqp/2p3p1/4R1Q1/3P4/P1PB3P/5PP1/4R1K1 b - - 4 22", "solution": ["f7f6", "g5g3", "f6e5"], "source": "lichess.org/training/03mo2 · niveau 1347"},
+{"id": "03nXf", "type": "mat2", "niveau": 1570, "fen": "1r4k1/6p1/n2p4/p1pP2rp/2P1Q3/P4q1P/3P1P1K/1BR2R2 b - - 2 29", "solution": ["g5g2", "h2h1", "f3h3"], "source": "lichess.org/training/03nXf · niveau 1570"},
+{"id": "03oB6", "type": "gain", "niveau": 1478, "fen": "8/3k1P2/7R/1p1N4/4PKP1/r6P/1b6/8 b - - 0 47", "solution": ["b2c1", "f4f5", "c1h6"], "source": "lichess.org/training/03oB6 · niveau 1478"},
+{"id": "03ojQ", "type": "mat2", "niveau": 1791, "fen": "8/2k4P/2p5/1p1b4/5r2/2K3Q1/P1P2P2/2b5 b - - 0 43", "solution": ["b5b4", "c3d3", "d5c4"], "source": "lichess.org/training/03ojQ · niveau 1791"},
+{"id": "03pES", "type": "mat1", "niveau": 1136, "fen": "r1b3k1/p4qpp/1pp2p2/8/3P1b2/1QP2N1P/PP3PP1/4R1K1 w - - 0 19", "solution": ["e1e8"], "source": "lichess.org/training/03pES · niveau 1136"},
+{"id": "03r58", "type": "mat2", "niveau": 1555, "fen": "r4r1k/pQ4pp/8/P7/1P4Nn/2P3Nb/4Bq1P/R3R2K b - - 2 24", "solution": ["h3g2", "b7g2", "f2g2"], "source": "lichess.org/training/03r58 · niveau 1555"},
+{"id": "03rSW", "type": "gain", "niveau": 1348, "fen": "2br3k/p3R1pp/1bp5/4B3/2BnP3/2N5/P2K2PP/8 b - - 6 27", "solution": ["d4f5", "d2c2", "f5e7"], "source": "lichess.org/training/03rSW · niveau 1348"},
+{"id": "03rfy", "type": "mat1", "niveau": 1409, "fen": "4r1k1/p4pp1/8/2RKP2Q/q7/2R1P3/8/8 b - - 0 41", "solution": ["e8d8"], "source": "lichess.org/training/03rfy · niveau 1409"},
+{"id": "03tOG", "type": "mat2", "niveau": 1450, "fen": "3r2k1/1p2P2p/1b4pq/pP1P1r2/P7/3Q2P1/6PN/R3R2K b - - 0 32", "solution": ["h6h2", "h1h2", "f5h5"], "source": "lichess.org/training/03tOG · niveau 1450"},
+{"id": "03tiQ", "type": "gain", "niveau": 1676, "fen": "6k1/pbp2r1p/1p4pQ/4Pn2/3Pq3/6R1/PP1KNPn1/7R w - - 6 28", "solution": ["g3g6", "f7g7", "h6h7"], "source": "lichess.org/training/03tiQ · niveau 1676"},
+{"id": "03tzC", "type": "gain", "niveau": 1408, "fen": "r3kb1r/pp2pppp/5nn1/3P4/2p1P1b1/2P2NB1/PqB1Q1PP/RN2K2R w KQkq - 0 13", "solution": ["c2a4", "b7b5", "e2b2"], "source": "lichess.org/training/03tzC · niveau 1408"},
+{"id": "03vEG", "type": "mat1", "niveau": 1161, "fen": "8/6p1/1qn1p2p/3kP3/2R4Q/7P/r4PP1/6K1 w - - 1 40", "solution": ["h4e4"], "source": "lichess.org/training/03vEG · niveau 1161"},
+{"id": "03vki", "type": "gain", "niveau": 1489, "fen": "8/2R2pk1/7p/p4Rp1/Pq1P4/4P2P/5PP1/6K1 b - - 8 31", "solution": ["b4b1", "g1h2", "b1f5"], "source": "lichess.org/training/03vki · niveau 1489"},
+{"id": "03wxG", "type": "mat2", "niveau": 1685, "fen": "5rk1/p4ppp/2p5/1p3b2/5P2/2P3P1/P2Q1q1P/RN2R2K b - - 0 25", "solution": ["f5e4", "e1e4", "f2f1"], "source": "lichess.org/training/03wxG · niveau 1685"},
+{"id": "03x8Z", "type": "mat2", "niveau": 1744, "fen": "8/3R4/6R1/2k2p2/7P/1P1P2K1/1PPb2P1/5r2 b - - 0 36", "solution": ["d2f4", "g3h3", "f1h1"], "source": "lichess.org/training/03x8Z · niveau 1744"},
+{"id": "03xhx", "type": "gain", "niveau": 1666, "fen": "2k1q1rr/p1p1n3/1P2p2b/3bN1np/1P1P1p2/2P2P2/3N1BPP/1R1QRBK1 b - - 0 24", "solution": ["g5h3", "g1h1", "h3f2"], "source": "lichess.org/training/03xhx · niveau 1666"},
+{"id": "03xyI", "type": "mat3", "niveau": 1813, "fen": "5k1b/4p3/p2p3p/2pPN3/b3nN1P/5q2/7K/6R1 w - - 2 38", "solution": ["f4e6", "f8e8", "g1g8", "f3f8", "g8f8"], "source": "lichess.org/training/03xyI · niveau 1813"},
+{"id": "03ylE", "type": "mat3", "niveau": 1451, "fen": "5r1k/5BRp/1n1p1P2/2p5/p1P5/Pp1P1R2/1P4K1/4q3 w - - 8 48", "solution": ["g7h7", "h8h7", "f3h3", "e1h4", "h3h4"], "source": "lichess.org/training/03ylE · niveau 1451"},
+{"id": "040nu", "type": "mat1", "niveau": 1133, "fen": "r1bqkbnr/1pp1p3/p1n4p/3pNpp1/3P1B2/4P3/PPPN1PPP/R2QKB1R w KQkq - 0 7", "solution": ["d1h5"], "source": "lichess.org/training/040nu · niveau 1133"},
+{"id": "040x1", "type": "mat1", "niveau": 1453, "fen": "5k2/ppr2pp1/1q2p3/3pPn2/3P3Q/5N2/PP3P1P/1R4K1 w - - 3 24", "solution": ["h4d8"], "source": "lichess.org/training/040x1 · niveau 1453"},
+{"id": "0421L", "type": "mat1", "niveau": 1619, "fen": "r7/p7/bp2NQpk/2p5/3p4/3P4/PPP1K2P/2q5 w - - 1 40", "solution": ["f6h4"], "source": "lichess.org/training/0421L · niveau 1619"},
+{"id": "042G3", "type": "mat2", "niveau": 1640, "fen": "6rk/5prp/p4Q2/1p1bP1q1/7R/3B4/2P3PP/6RK b - - 4 29", "solution": ["d5g2", "g1g2", "g5g2"], "source": "lichess.org/training/042G3 · niveau 1640"},
+{"id": "042LP", "type": "mat1", "niveau": 1281, "fen": "rk6/p1R2Q2/2ppN2B/3q4/5K2/6rP/6P1/8 b - - 5 38", "solution": ["d5e5"], "source": "lichess.org/training/042LP · niveau 1281"},
+{"id": "042eg", "type": "mat3", "niveau": 1561, "fen": "8/5R1p/6pk/p2B4/3P1PPP/3b4/7K/1rq5 w - - 0 41", "solution": ["g4g5", "h6h5", "d5f3", "h5h4", "f7h7"], "source": "lichess.org/training/042eg · niveau 1561"},
+{"id": "044hT", "type": "gain", "niveau": 1400, "fen": "r3k2r/pp3pbp/2p3p1/4nb2/1qB1QB2/2N1P2P/P1P2PP1/R3K2R w KQkq - 0 14", "solution": ["c4f7", "e8f7", "e4b4"], "source": "lichess.org/training/044hT · niveau 1400"},
+{"id": "045Xz", "type": "mat1", "niveau": 1134, "fen": "6k1/pq5p/5Qp1/2p1Bp2/5P2/7P/3r2R1/7K b - - 0 35", "solution": ["b7g2"], "source": "lichess.org/training/045Xz · niveau 1134"},
+{"id": "045Yc", "type": "gain", "niveau": 1355, "fen": "6k1/6b1/p2P2p1/2pP1ppn/8/2N1Q3/1q4PP/5RK1 b - - 0 30", "solution": ["g7d4", "e3d4", "c5d4"], "source": "lichess.org/training/045Yc · niveau 1355"},
+{"id": "046t6", "type": "mat1", "niveau": 1195, "fen": "r1b2rk1/pppp1pp1/1bn4p/7n/2B1PN1q/P1NP4/1PPB2PP/R2Q1R1K b - - 6 13", "solution": ["h5g3"], "source": "lichess.org/training/046t6 · niveau 1195"},
+{"id": "047Iw", "type": "mat2", "niveau": 1550, "fen": "6k1/1bq2p1p/p1p2Bn1/1p3NP1/5n2/1BP4P/PP1r2P1/4R1K1 w - - 0 28", "solution": ["e1e8", "g6f8", "f5h6"], "source": "lichess.org/training/047Iw · niveau 1550"},
+{"id": "047bE", "type": "gain", "niveau": 1451, "fen": "3q2k1/R3r1pp/2p1p3/1pPp4/1P1Pb1p1/Q3P1BP/5P2/6K1 w - - 0 27", "solution": ["a7a8", "d8a8", "a3a8"], "source": "lichess.org/training/047bE · niveau 1451"},
+{"id": "047t6", "type": "gain", "niveau": 1662, "fen": "2bR4/6pk/1p5p/2rnBp2/8/p2B3P/5PP1/6K1 w - - 6 37", "solution": ["d8c8", "d5e7", "c8c5"], "source": "lichess.org/training/047t6 · niveau 1662"},
+{"id": "047uP", "type": "gain", "niveau": 1559, "fen": "6k1/6pp/4pp2/8/1P6/1b6/6PP/rBR3K1 w - - 0 35", "solution": ["b1h7", "g8h7", "c1a1"], "source": "lichess.org/training/047uP · niveau 1559"},
+{"id": "048EW", "type": "mat3", "niveau": 1727, "fen": "2r1k2r/pp3p2/1q6/3p4/2pP4/6p1/PPQ2PP1/RN3RK1 b k - 0 21", "solution": ["h8h1", "g1h1", "b6h6", "h1g1", "h6h2"], "source": "lichess.org/training/048EW · niveau 1727"},
+{"id": "048Ua", "type": "gain", "niveau": 1661, "fen": "4rrk1/pp3ppp/5q2/2bp4/8/2PQ4/PP1NRPPP/4R1K1 b - - 3 16", "solution": ["c5f2", "e2f2", "e8e1"], "source": "lichess.org/training/048Ua · niveau 1661"},
+{"id": "04972", "type": "gain", "niveau": 1606, "fen": "rn1qk2r/p1p2ppp/1p1ppn2/3b4/5P2/2B2N2/PPP1Q1PP/2KR1B1R w kq - 0 11", "solution": ["c3f6", "d8f6", "d1d5"], "source": "lichess.org/training/04972 · niveau 1606"},
+{"id": "04Dut", "type": "gain", "niveau": 1474, "fen": "8/8/p1p5/2B1k2p/3p1p2/1P2b2P/P1P1K1P1/8 b - - 0 37", "solution": ["d4d3", "e2d3", "e3c5"], "source": "lichess.org/training/04Dut · niveau 1474"},
+{"id": "04E5q", "type": "mat2", "niveau": 1795, "fen": "5r1k/p3q1pp/1p6/3pB3/3Pb3/2P3Q1/P5PP/5RK1 w - - 0 28", "solution": ["g3g7", "e7g7", "f1f8"], "source": "lichess.org/training/04E5q · niveau 1795"},
+{"id": "04Fmz", "type": "gain", "niveau": 1363, "fen": "r6k/p4rp1/1p1q3p/3P1p2/7R/P4P2/1B1Q1KP1/8 w - - 1 31", "solution": ["h4h6", "d6h6", "d2h6"], "source": "lichess.org/training/04Fmz · niveau 1363"},
+{"id": "04GHG", "type": "gain", "niveau": 1721, "fen": "2r5/p4kpp/2nB4/1p6/1P2Q3/q3P3/5PPP/2b3K1 w - - 0 28", "solution": ["e4f5", "f7e8", "f5c8"], "source": "lichess.org/training/04GHG · niveau 1721"},
+{"id": "04Hd0", "type": "mat1", "niveau": 1334, "fen": "8/1p4k1/p1q2p2/2b5/7p/2B3rP/PP2Q1P1/R3R2K b - - 2 34", "solution": ["g3h3"], "source": "lichess.org/training/04Hd0 · niveau 1334"},
+{"id": "04JOd", "type": "mat2", "niveau": 1756, "fen": "4rr2/pp1b3p/5npk/q1p3N1/8/2N1Q3/PP3PPP/R3K2R w KQ - 8 20", "solution": ["g5e6", "g6g5", "e3g5"], "source": "lichess.org/training/04JOd · niveau 1756"},
+{"id": "04LbM", "type": "mat1", "niveau": 1262, "fen": "r4rk1/6pp/p3pp2/1pRq2n1/3P4/3NP1P1/PP3P1P/3Q1RK1 b - - 3 18", "solution": ["g5h3"], "source": "lichess.org/training/04LbM · niveau 1262"},
+{"id": "04MM6", "type": "mat2", "niveau": 1458, "fen": "2K5/5r2/2kbR3/4B2p/6p1/6P1/3P1P1P/8 b - - 7 61", "solution": ["f7f8", "e6e8", "f8e8"], "source": "lichess.org/training/04MM6 · niveau 1458"},
+{"id": "04NEq", "type": "gain", "niveau": 1573, "fen": "rnb1kbr1/pppp1Npp/5q2/2n5/2B5/2N2P2/PPPP2PP/R1BQK2R b KQq - 2 7", "solution": ["f6h4", "g2g3", "h4c4"], "source": "lichess.org/training/04NEq · niveau 1573"},
+{"id": "04Q6b", "type": "mat2", "niveau": 1516, "fen": "r7/7R/2p2k2/3p4/pp6/qP1Br3/P1P1N1R1/1K6 w - - 0 29", "solution": ["g2g6", "f6e5", "h7h5"], "source": "lichess.org/training/04Q6b · niveau 1516"},
+{"id": "04QLv", "type": "mat2", "niveau": 1408, "fen": "6rk/p5pp/5p2/4pPR1/7Q/3P4/Pqr3PP/5RK1 w - - 0 27", "solution": ["h4h7", "h8h7", "g5h5"], "source": "lichess.org/training/04QLv · niveau 1408"},
+{"id": "04RUC", "type": "mat1", "niveau": 1290, "fen": "r3k3/ppp3p1/3bp1b1/4q3/4P1Q1/2P5/PP1N4/R1B2RKB b q - 0 20", "solution": ["e5h2"], "source": "lichess.org/training/04RUC · niveau 1290"},
+{"id": "04S2V", "type": "mat1", "niveau": 1553, "fen": "rn4k1/p1p3pp/1p1pp2r/5p1q/2PP4/B1PBP3/P2Q1PKP/6RR b - - 8 17", "solution": ["h5h3"], "source": "lichess.org/training/04S2V · niveau 1553"},
+{"id": "04SC7", "type": "gain", "niveau": 1345, "fen": "2r2rk1/1p3pp1/p1nq3p/2Rpp3/3P4/P2QPN1P/1P3PP1/2R3K1 b - - 1 18", "solution": ["e5e4", "d3b3", "e4f3"], "source": "lichess.org/training/04SC7 · niveau 1345"},
+{"id": "04SwP", "type": "mat1", "niveau": 1326, "fen": "6k1/pp6/8/5b2/1pP2P2/1P5N/Pr1p4/R2K3R b - - 0 39", "solution": ["f5g4"], "source": "lichess.org/training/04SwP · niveau 1326"},
+{"id": "04Tjo", "type": "mat1", "niveau": 1465, "fen": "8/pp3p2/2p4k/3p1QNq/3PnP2/2P3P1/PP1br3/R4K2 w - - 4 31", "solution": ["f5h7"], "source": "lichess.org/training/04Tjo · niveau 1465"},
+{"id": "04Utd", "type": "gain", "niveau": 1341, "fen": "8/8/2p4p/3pNkp1/5P1K/P4RP1/7P/5q2 w - - 0 45", "solution": ["f4g5", "f1f3", "e5f3"], "source": "lichess.org/training/04Utd · niveau 1341"},
+{"id": "04VV5", "type": "gain", "niveau": 1362, "fen": "5r2/p5pk/3r3p/2QBqp2/4P2N/P5PP/5P2/5bK1 w - - 0 32", "solution": ["d5g8", "h7g8", "c5e5"], "source": "lichess.org/training/04VV5 · niveau 1362"},
+{"id": "04XCB", "type": "mat1", "niveau": 1422, "fen": "5r2/1pp2pkp/3p1np1/8/4PP2/1BpQ1N1P/qP4P1/rNKRR3 b - - 0 21", "solution": ["a2b2"], "source": "lichess.org/training/04XCB · niveau 1422"},
+{"id": "04YjK", "type": "mat3", "niveau": 1503, "fen": "2k4r/5Rp1/2b1p3/4P2r/1P1B4/2P5/5PP1/1N2RK2 b - - 2 26", "solution": ["c6b5", "c3c4", "b5c4", "e1e2", "h5h1"], "source": "lichess.org/training/04YjK · niveau 1503"},
+{"id": "04Z1t", "type": "mat1", "niveau": 1141, "fen": "r4rk1/5pp1/8/1pp1P2p/7P/qN4P1/2P5/1KQR3R b - - 1 28", "solution": ["a3a2"], "source": "lichess.org/training/04Z1t · niveau 1141"},
+{"id": "04ZIs", "type": "mat1", "niveau": 1403, "fen": "4r3/ppR5/3P2pk/3N2p1/2Bb2n1/1P5P/P5P1/1R3K2 b - - 2 32", "solution": ["g4h2"], "source": "lichess.org/training/04ZIs · niveau 1403"},
+{"id": "04aWV", "type": "gain", "niveau": 1345, "fen": "5rk1/5ppp/3R4/3N4/1P1bP3/3P2KP/1r4P1/3R4 b - - 4 28", "solution": ["d4e5", "g3f3", "e5d6"], "source": "lichess.org/training/04aWV · niveau 1345"},
+{"id": "04bHj", "type": "gain", "niveau": 1463, "fen": "r2q1rk1/ppp1bppp/4p3/n2pP3/2nP1B2/P1N4P/BPbNQPP1/R3K2R w KQ - 0 14", "solution": ["d2c4", "d5c4", "e2c2"], "source": "lichess.org/training/04bHj · niveau 1463"},
+{"id": "04c6u", "type": "mat3", "niveau": 1522, "fen": "4rr1k/6pp/Q7/1pp5/3p3q/P2P4/1PP1RPPP/4R1K1 b - - 4 25", "solution": ["h4f2", "e2f2", "e8e1", "f2f1", "e1f1"], "source": "lichess.org/training/04c6u · niveau 1522"},
+{"id": "04d8N", "type": "mat3", "niveau": 1608, "fen": "8/pkp5/1p2P1Q1/2b3p1/5q2/2NK4/PPP3PP/8 b - - 4 39", "solution": ["f4e3", "d3c4", "e3d4", "c4b3", "d4b4"], "source": "lichess.org/training/04d8N · niveau 1608"},
+{"id": "04dFj", "type": "mat1", "niveau": 1302, "fen": "2r2rk1/1b1n1pp1/p3p2p/qp1pP3/1P6/3BPNP1/P2KQPP1/3R3R b - - 0 18", "solution": ["a5b4"], "source": "lichess.org/training/04dFj · niveau 1302"},
+{"id": "04eCl", "type": "mat3", "niveau": 1450, "fen": "8/pB3pp1/4k2p/8/2P5/P2nPKP1/3r1PP1/5R2 b - - 2 26", "solution": ["d3e5", "f3f4", "g7g5", "f4e4", "f7f5"], "source": "lichess.org/training/04eCl · niveau 1450"},
+{"id": "04eE6", "type": "gain", "niveau": 1607, "fen": "r2qr3/pp1n1kpQ/2nB4/3pp3/P2P4/2P4P/1P1N1PP1/R4RK1 b - - 0 16", "solution": ["d7f6", "h7c2", "d8d6"], "source": "lichess.org/training/04eE6 · niveau 1607"},
+{"id": "04gjJ", "type": "mat1", "niveau": 1373, "fen": "rnbqrk2/ppp2pp1/3p4/b2nP1NQ/3P4/P7/1P1N1PPP/R1B1K2R w KQ - 4 13", "solution": ["h5f7"], "source": "lichess.org/training/04gjJ · niveau 1373"},
+{"id": "04h4k", "type": "gain", "niveau": 1618, "fen": "rn2nrk1/pp2q2p/2pp2p1/5bP1/2P1BP2/2bP4/PP1BQ3/R3K1NR w KQ - 0 16", "solution": ["e4d5", "c6d5", "e2e7"], "source": "lichess.org/training/04h4k · niveau 1618"},
+{"id": "04hhS", "type": "gain", "niveau": 1617, "fen": "2r2rk1/B1pn2pp/3P2n1/1N2p1q1/P4p2/3P2PP/3QPPK1/R4R2 b - - 0 25", "solution": ["f4f3", "g2h2", "g5d2"], "source": "lichess.org/training/04hhS · niveau 1617"},
+{"id": "04i0H", "type": "gain", "niveau": 1723, "fen": "8/2R4p/4pk1b/3p3p/3P4/2P2N2/3N1PPK/3r4 b - - 0 25", "solution": ["h6f4", "g2g3", "f4c7"], "source": "lichess.org/training/04i0H · niveau 1723"},
+{"id": "04jgc", "type": "gain", "niveau": 1305, "fen": "1r4k1/p1q1bppp/2rpb3/2nnp3/2N1P3/P3BP2/1PB1Q1PP/1R1R2K1 w - - 1 22", "solution": ["e4d5", "e6d5", "d1d5"], "source": "lichess.org/training/04jgc · niveau 1305"},
+{"id": "04kFZ", "type": "mat2", "niveau": 1712, "fen": "r2qr1k1/ppp2p1p/5pPB/8/6Q1/2P5/P1p3PP/bN3K1R w - - 0 20", "solution": ["g6h7", "g8h7", "g4g7"], "source": "lichess.org/training/04kFZ · niveau 1712"},
+{"id": "04lQ7", "type": "mat2", "niveau": 1454, "fen": "3rr1kb/5p1p/2R3pB/3b4/6P1/3R2N1/1PP3BP/7K b - - 0 28", "solution": ["e8e1", "g3f1", "e1f1"], "source": "lichess.org/training/04lQ7 · niveau 1454"},
+{"id": "04lpm", "type": "mat2", "niveau": 1763, "fen": "6k1/1pr5/p3p1K1/7p/PPp3b1/4q3/1Q1N4/5R2 w - - 1 37", "solution": ["b2h8", "g8h8", "f1f8"], "source": "lichess.org/training/04lpm · niveau 1763"},
+{"id": "04mRD", "type": "mat2", "niveau": 1628, "fen": "6k1/Qppb2p1/6p1/6B1/4PR2/6q1/P1P5/5K2 b - - 3 27", "solution": ["d7b5", "c2c4", "b5c4"], "source": "lichess.org/training/04mRD · niveau 1628"},
+{"id": "04mwo", "type": "mat1", "niveau": 1359, "fen": "6k1/1ppn2p1/3p3p/3Np3/1PP5/5Nr1/7q/1R1QRK2 b - - 2 29", "solution": ["h2g2"], "source": "lichess.org/training/04mwo · niveau 1359"},
+{"id": "04nGz", "type": "gain", "niveau": 1518, "fen": "4r2r/p1pk1p2/Q2b2qp/2P3p1/P1P1p3/8/1P1B1PPP/R3R1K1 b - - 0 21", "solution": ["d6h2", "g1h2", "g6a6"], "source": "lichess.org/training/04nGz · niveau 1518"},
+{"id": "04p2W", "type": "mat2", "niveau": 1423, "fen": "5k2/1p3p1p/p2r1Nnp/8/3pR3/1P6/1PP4P/6K1 w - - 3 33", "solution": ["e4e8", "f8g7", "f6h5"], "source": "lichess.org/training/04p2W · niveau 1423"},
+{"id": "04pqI", "type": "gain", "niveau": 1392, "fen": "8/2p3pp/N1p3p1/1n1k4/8/1P5P/2P2PP1/3K4 w - - 1 34", "solution": ["c2c4", "d5d6", "c4b5"], "source": "lichess.org/training/04pqI · niveau 1392"},
+{"id": "04q4h", "type": "mat1", "niveau": 1210, "fen": "2q3k1/6pp/2p1p2P/1p1r4/4R1Q1/8/1PP2PP1/2b3K1 w - - 0 25", "solution": ["g4g7"], "source": "lichess.org/training/04q4h · niveau 1210"},
+{"id": "04qkq", "type": "mat2", "niveau": 1457, "fen": "1nr2b1k/2q2p2/4pNp1/3pP3/3P3P/2p3R1/1P2QPP1/6K1 w - - 0 28", "solution": ["e2h5", "g6h5", "g3g8"], "source": "lichess.org/training/04qkq · niveau 1457"},
+{"id": "04r0B", "type": "gain", "niveau": 1403, "fen": "1r1q1rk1/b3n1pp/b4p2/p1ppp3/N5Q1/PP2P1P1/1BP2PBP/R3R1K1 w - - 0 16", "solution": ["g4e6", "g8h8", "e6a6"], "source": "lichess.org/training/04r0B · niveau 1403"},
+{"id": "04sHv", "type": "gain", "niveau": 1660, "fen": "r3r3/3kp2p/p1p1Rbp1/3p4/N7/6P1/PP3PP1/4R1K1 w - - 5 23", "solution": ["a4b6", "d7c7", "b6a8"], "source": "lichess.org/training/04sHv · niveau 1660"},
+{"id": "04uIM", "type": "gain", "niveau": 1345, "fen": "r2q1rk1/ppp2ppp/1bnpb3/3np3/1PB1P3/P2P1N2/2P2PPP/R1BQ1RK1 w - - 0 10", "solution": ["e4d5", "e6g4", "d5c6"], "source": "lichess.org/training/04uIM · niveau 1345"},
+{"id": "04uXY", "type": "gain", "niveau": 1304, "fen": "8/8/6kp/rB5R/P2p4/2n1pKP1/8/8 w - - 1 57", "solution": ["b5e8", "g6f6", "h5a5"], "source": "lichess.org/training/04uXY · niveau 1304"},
+{"id": "04vvt", "type": "mat1", "niveau": 1264, "fen": "8/8/2R2N2/4P1k1/3PK1P1/r7/4b3/8 b - - 0 52", "solution": ["e2f3"], "source": "lichess.org/training/04vvt · niveau 1264"},
+{"id": "04waG", "type": "mat1", "niveau": 1460, "fen": "4r2k/6p1/p6q/1p4N1/1P1P1p2/P1r4P/5PP1/4R1K1 w - - 0 34", "solution": ["e1e8"], "source": "lichess.org/training/04waG · niveau 1460"},
+{"id": "04wro", "type": "gain", "niveau": 1329, "fen": "1r4k1/1q1b3p/2pPp1pP/3nPp2/Q4P2/1P4P1/5BB1/1R4K1 b - - 6 42", "solution": ["d5c3", "a4a1", "c3b1"], "source": "lichess.org/training/04wro · niveau 1329"},
+{"id": "04wsf", "type": "gain", "niveau": 1404, "fen": "r3kb1r/pp3ppp/1q2p3/1Nnp4/5B2/3bPP2/PPP3PP/1R1Q1RK1 w kq - 0 15", "solution": ["b5c7", "b6c7", "f4c7"], "source": "lichess.org/training/04wsf · niveau 1404"},
+{"id": "04xFI", "type": "mat1", "niveau": 1420, "fen": "1k5r/pp3p2/4p3/3pP1p1/1Q1P4/PP2qRK1/3N4/8 b - - 1 28", "solution": ["e3g1"], "source": "lichess.org/training/04xFI · niveau 1420"},
+{"id": "04zRh", "type": "mat1", "niveau": 1210, "fen": "8/5pkp/4p1p1/p3b3/N3b3/1B4PP/PP3P1K/3Qq3 b - - 4 33", "solution": ["e1f2"], "source": "lichess.org/training/04zRh · niveau 1210"},
+{"id": "04zUd", "type": "gain", "niveau": 1650, "fen": "4r1k1/r4qp1/2p2pQp/p2p1N2/8/P6P/1PP3P1/5RK1 w - - 2 25", "solution": ["f5h6", "g8f8", "h6f7"], "source": "lichess.org/training/04zUd · niveau 1650"},
+{"id": "0507E", "type": "mat1", "niveau": 1109, "fen": "rnbBk2r/ppp3pp/8/2bp4/4n3/2N2N2/PPP1PPPP/R2QKB1R b KQkq - 0 7", "solution": ["c5f2"], "source": "lichess.org/training/0507E · niveau 1109"},
+{"id": "052IQ", "type": "mat1", "niveau": 1635, "fen": "5k2/4pp2/8/1P1P4/4P2n/6p1/4Nr2/3RK3 b - - 3 47", "solution": ["h4f3"], "source": "lichess.org/training/052IQ · niveau 1635"},
+{"id": "052aq", "type": "mat2", "niveau": 1667, "fen": "r7/2k3p1/1np1p2p/1p2p3/1P2P3/1R1NN2P/1K1R1PP1/r7 b - - 8 32", "solution": ["a8a2", "b2c3", "b6a4"], "source": "lichess.org/training/052aq · niveau 1667"},
+{"id": "053Un", "type": "mat3", "niveau": 1623, "fen": "2Q5/6kr/p7/3p4/2pP1q2/1P6/P4PP1/R1R2K2 b - - 0 32", "solution": ["h7h1", "f1e2", "f4e4", "e2d2", "e4d3"], "source": "lichess.org/training/053Un · niveau 1623"},
+{"id": "053dH", "type": "mat1", "niveau": 1287, "fen": "rn2kb1r/pQp1pppp/8/3bq3/8/8/PP1PBPPP/R1B1K1NR w KQkq - 1 9", "solution": ["b7c8"], "source": "lichess.org/training/053dH · niveau 1287"},
+{"id": "053zh", "type": "gain", "niveau": 1562, "fen": "3rr1k1/ppp3b1/7p/2BN1bpP/2P2p2/P2R1P2/1P4P1/2K4R w - - 1 23", "solution": ["d5e7", "g8f7", "d3d8"], "source": "lichess.org/training/053zh · niveau 1562"},
+{"id": "055N4", "type": "mat3", "niveau": 1792, "fen": "3q1r1k/pp3r1P/n1p2pQ1/3p4/8/1P6/PBPP1P2/2K3R1 w - - 1 25", "solution": ["b2f6", "d8f6", "g6g8", "f8g8", "h7g8q"], "source": "lichess.org/training/055N4 · niveau 1792"},
+{"id": "056MT", "type": "mat1", "niveau": 1507, "fen": "1rr3k1/2qN1p2/b3p1pQ/n1p5/P1P2P2/P3P2R/1b4PP/R5K1 w - - 0 24", "solution": ["h6h7"], "source": "lichess.org/training/056MT · niveau 1507"},
+{"id": "058MB", "type": "mat3", "niveau": 1636, "fen": "1rb3k1/pQ4pp/1p3n2/q3N3/3P4/P7/1B3PPP/6K1 w - - 0 28", "solution": ["b7f7", "g8h8", "f7f8", "f6g8", "e5f7"], "source": "lichess.org/training/058MB · niveau 1636"},
+{"id": "0598v", "type": "gain", "niveau": 1335, "fen": "r1r3k1/3n1ppp/p2bpnb1/8/P1pN3P/2N1P3/3PBPq1/B1RQK2R w K - 0 17", "solution": ["e2f3", "g2h1", "f3h1"], "source": "lichess.org/training/0598v · niveau 1335"},
+{"id": "05A4L", "type": "gain", "niveau": 1423, "fen": "3r2k1/2p1bpp1/4p2p/p1nBP3/1p1n1P2/2P1B2N/PP4PP/2KN2R1 b - - 0 21", "solution": ["d4e2", "c1c2", "e2g1"], "source": "lichess.org/training/05A4L · niveau 1423"},
+{"id": "05AVd", "type": "mat2", "niveau": 1456, "fen": "5r1k/p3RQbp/2pq2pB/1p5n/8/2N4P/PP3PP1/6K1 w - - 3 24", "solution": ["h6g7", "h5g7", "f7f8"], "source": "lichess.org/training/05AVd · niveau 1456"},
+{"id": "05Ajc", "type": "mat1", "niveau": 1636, "fen": "r3k3/ppp2p1p/3p4/3N3Q/4P2b/3PB3/PPP2qrP/R2K3R b q - 6 16", "solution": ["f2c2"], "source": "lichess.org/training/05Ajc · niveau 1636"},
+{"id": "05BC4", "type": "gain", "niveau": 1652, "fen": "rn4k1/ppb3p1/5p2/3q4/1P1Q4/PP1P1N1P/6P1/R1B3K1 b - - 0 25", "solution": ["c7b6", "d4b6", "a7b6"], "source": "lichess.org/training/05BC4 · niveau 1652"},
+{"id": "05BHN", "type": "mat1", "niveau": 1516, "fen": "r1n1kr2/pbpq2p1/1pn1p2p/3pP3/3P4/B1PB4/P1P3PP/R4RK1 w q - 0 16", "solution": ["f1f8"], "source": "lichess.org/training/05BHN · niveau 1516"},
+{"id": "05CJZ", "type": "mat1", "niveau": 1570, "fen": "8/2k2p1r/1p2p2P/p2pPnPK/P2P1P1B/2P1n3/5R2/4R3 b - - 11 47", "solution": ["f5g7"], "source": "lichess.org/training/05CJZ · niveau 1570"},
+{"id": "05Cbv", "type": "mat3", "niveau": 1410, "fen": "rn2k2r/pp2q1pp/2p5/5QB1/4n3/2P2p2/P1P2PPP/2KR1B1R b kq - 3 14", "solution": ["e7a3", "c1b1", "e4c3", "b1a1", "a3a2"], "source": "lichess.org/training/05Cbv · niveau 1410"},
+{"id": "05Fg9", "type": "gain", "niveau": 1414, "fen": "1k1r4/pp1nq1b1/2p2p2/6p1/4P1b1/2NNQ3/PPPR4/2K4B w - - 0 22", "solution": ["e3g3", "b8a8", "g3g4"], "source": "lichess.org/training/05Fg9 · niveau 1414"},
+{"id": "05FhO", "type": "mat2", "niveau": 1430, "fen": "3r4/ppR5/6kp/8/5P1P/1N4K1/PP1pr3/3R4 b - - 2 41", "solution": ["d8d3", "g3g4", "h6h5"], "source": "lichess.org/training/05FhO · niveau 1430"},
+{"id": "05FzB", "type": "mat2", "niveau": 1490, "fen": "r2q1rk1/1pp2p2/p3Bp1B/8/Pb1n4/1Q6/5PPP/R5K1 w - - 0 21", "solution": ["b3g3", "g8h7", "g3g7"], "source": "lichess.org/training/05FzB · niveau 1490"},
+{"id": "05G4K", "type": "gain", "niveau": 1467, "fen": "8/5k1p/4pp2/3p4/2bP4/B3KP2/1Rr3PP/8 b - - 11 40", "solution": ["c2c3", "e3f2", "c3a3"], "source": "lichess.org/training/05G4K · niveau 1467"},
+{"id": "05Hzy", "type": "mat3", "niveau": 1477, "fen": "r1b2rk1/1p3ppp/p7/2p3q1/2Qp4/N7/PP4PP/4RRK1 w - - 0 19", "solution": ["c4f7", "f8f7", "e1e8", "f7f8", "f1f8"], "source": "lichess.org/training/05Hzy · niveau 1477"},
+{"id": "05NFa", "type": "mat2", "niveau": 1478, "fen": "r2Nk2r/2p5/p2p1n2/1pb1p1Q1/3nP1b1/1B1P2p1/PPP2PPP/RN3RK1 b kq - 4 15", "solution": ["d4e2", "g1h1", "h8h2"], "source": "lichess.org/training/05NFa · niveau 1478"},
+{"id": "05NTl", "type": "mat1", "niveau": 1325, "fen": "5k2/5p2/p7/2q5/2N1QK2/3R2r1/P4b2/1R6 b - - 0 44", "solution": ["c5g5"], "source": "lichess.org/training/05NTl · niveau 1325"},
+{"id": "05NVJ", "type": "mat1", "niveau": 1409, "fen": "5kn1/1p3p1p/n1p3p1/p3NNQ1/P3P3/7P/1q3PPK/8 w - - 4 26", "solution": ["g5d8"], "source": "lichess.org/training/05NVJ · niveau 1409"},
+{"id": "05QFF", "type": "mat3", "niveau": 1709, "fen": "5r1k/4bp1p/pr5B/4P3/1P6/P3n1RP/5PP1/6K1 w - - 0 31", "solution": ["h6g7", "h8g8", "g7f6", "e3g4", "g3g4"], "source": "lichess.org/training/05QFF · niveau 1709"},
+{"id": "05RSR", "type": "mat3", "niveau": 1744, "fen": "1r5r/kppbnpp1/p2p1q1p/P2Bp3/2N1P3/1QPP4/1P3PPP/R4RK1 w - - 0 18", "solution": ["b3b6", "c7b6", "a5b6", "a7a8", "a1a6"], "source": "lichess.org/training/05RSR · niveau 1744"},
+{"id": "05StG", "type": "mat1", "niveau": 1473, "fen": "r2q1r1k/pp2b1pp/8/2p1Np2/2BpP3/P2P4/2P2PK1/R1Bb3R w - - 0 18", "solution": ["e5g6"], "source": "lichess.org/training/05StG · niveau 1473"},
+{"id": "05SxS", "type": "mat1", "niveau": 1370, "fen": "8/p1pb4/3p1p2/3P2p1/3NPpP1/kBb2P2/P7/2K5 w - - 0 42", "solution": ["d4c2"], "source": "lichess.org/training/05SxS · niveau 1370"},
+{"id": "05Wyj", "type": "mat1", "niveau": 1249, "fen": "r5k1/1b4pp/p4n2/1p2p1P1/1P3n2/P1N5/2P1B2P/3R1RK1 b - - 0 21", "solution": ["f4h3"], "source": "lichess.org/training/05Wyj · niveau 1249"},
+{"id": "05YyZ", "type": "mat1", "niveau": 1325, "fen": "8/8/8/7p/2krQ2P/P7/1PK2P2/3r1b2 w - - 5 58", "solution": ["e4c6"], "source": "lichess.org/training/05YyZ · niveau 1325"},
+{"id": "05ZqP", "type": "mat3", "niveau": 1518, "fen": "6k1/bp3pp1/p6p/3NrQ2/1P5N/P3P3/1qr2PPP/3R1K2 w - - 5 26", "solution": ["d5e7", "e5e7", "d1d8", "e7e8", "d8e8"], "source": "lichess.org/training/05ZqP · niveau 1518"},
+{"id": "05bmj", "type": "mat2", "niveau": 1678, "fen": "R4bk1/5rP1/5pR1/8/2r5/p5P1/6K1/1q6 w - - 0 42", "solution": ["g7f8q", "g8h7", "f8f7"], "source": "lichess.org/training/05bmj · niveau 1678"},
+{"id": "05egf", "type": "mat2", "niveau": 1596, "fen": "2q3k1/p2bQppp/1p2p3/3pP3/3P4/5N2/P4PPP/4K2R b K - 0 22", "solution": ["c8c1", "e1e2", "d7b5"], "source": "lichess.org/training/05egf · niveau 1596"},
+{"id": "05jY1", "type": "mat1", "niveau": 1423, "fen": "8/1P6/K1k5/8/8/5P2/1r1p3P/3R4 b - - 0 47", "solution": ["b2a2"], "source": "lichess.org/training/05jY1 · niveau 1423"},
+{"id": "05kGI", "type": "mat2", "niveau": 1735, "fen": "Qnkrr3/1pb1Rp1p/2p5/3p1q2/N6P/2P3P1/PP3P2/2KR4 w - - 5 24", "solution": ["a4b6", "c7b6", "a8b7"], "source": "lichess.org/training/05kGI · niveau 1735"},
+{"id": "05mQm", "type": "mat2", "niveau": 1508, "fen": "7k/1Q4p1/p6p/8/8/5rqP/P4rP1/R5RK b - - 4 29", "solution": ["g3h3", "g2h3", "f3h3"], "source": "lichess.org/training/05mQm · niveau 1508"},
+{"id": "05mYC", "type": "mat3", "niveau": 1626, "fen": "r2q1r2/2pb3k/p2p2n1/1p1P4/2P1pB1P/1P6/P4P2/b2Q1KR1 w - - 0 22", "solution": ["d1h5", "h7g8", "h5g6", "a1g7", "g6g7"], "source": "lichess.org/training/05mYC · niveau 1626"},
+{"id": "05nim", "type": "mat3", "niveau": 1533, "fen": "r4rn1/pp3pkp/3p2pb/2pPp1N1/2P1P3/P2BP3/1P2bRPP/5RK1 w - - 0 20", "solution": ["f2f7", "f8f7", "f1f7", "g7h8", "f7h7"], "source": "lichess.org/training/05nim · niveau 1533"},
+{"id": "05pgH", "type": "mat2", "niveau": 1511, "fen": "5rk1/3P4/6p1/3Pp3/4P3/6bB/2Q2P1q/1R2RK2 b - - 0 35", "solution": ["f8f2", "c2f2", "h2f2"], "source": "lichess.org/training/05pgH · niveau 1511"},
+{"id": "05qVE", "type": "mat1", "niveau": 1305, "fen": "R7/2pkq3/1p2p3/1P3p2/2P3r1/1P3Q2/7P/7K w - - 4 34", "solution": ["f3c6"], "source": "lichess.org/training/05qVE · niveau 1305"},
+{"id": "05rPP", "type": "mat3", "niveau": 1499, "fen": "8/1b4k1/p3pr2/1p3p1Q/3P1P2/1P2pNq1/2P5/2R3RK b - - 1 35", "solution": ["b7f3", "h5f3", "f6h6", "f3h5", "h6h5"], "source": "lichess.org/training/05rPP · niveau 1499"},
+{"id": "05swu", "type": "mat3", "niveau": 1416, "fen": "4r1k1/ppq3pp/1npb1n2/3p4/3P4/1PNB1Q1P/P1P2PP1/R1B3K1 b - - 1 16", "solution": ["e8e1", "d3f1", "d6h2", "g1h1", "e1f1"], "source": "lichess.org/training/05swu · niveau 1416"},
+{"id": "05uzb", "type": "mat1", "niveau": 1231, "fen": "r6k/pp2N2p/3p2p1/2pPn3/2P1P3/5Q2/PP1q4/1K4R1 w - - 5 31", "solution": ["f3f6"], "source": "lichess.org/training/05uzb · niveau 1231"},
+{"id": "05vBE", "type": "mat2", "niveau": 1439, "fen": "3r1bnr/kpp2ppp/8/8/6B1/1q6/3Q1PPP/2KR3R w - - 0 17", "solution": ["d2a5", "a7b8", "d1d8"], "source": "lichess.org/training/05vBE · niveau 1439"},
+{"id": "05vbu", "type": "mat1", "niveau": 1239, "fen": "r2qn1k1/pppn2pp/4p2r/2b1Pp2/2P2Pb1/1PNB1NP1/PB4KP/R3Q2R b - - 4 17", "solution": ["g4h3"], "source": "lichess.org/training/05vbu · niveau 1239"},
+{"id": "05xMB", "type": "mat2", "niveau": 1628, "fen": "8/4p2k/3p4/4b1Q1/8/2pq4/5PR1/7K b - - 1 47", "solution": ["d3f1", "g2g1", "f1h3"], "source": "lichess.org/training/05xMB · niveau 1628"},
+{"id": "060cV", "type": "mat1", "niveau": 1373, "fen": "r1bk3r/1p3R1p/pn1Bp1p1/3p4/B2P4/2K1P3/P4PPP/8 w - - 0 24", "solution": ["d6c7"], "source": "lichess.org/training/060cV · niveau 1373"},
+{"id": "063T7", "type": "mat2", "niveau": 1417, "fen": "2kr4/pp1q4/8/4Q3/8/4B1p1/PPP5/2R2R1K b - - 0 31", "solution": ["d7h3", "h1g1", "h3h2"], "source": "lichess.org/training/063T7 · niveau 1417"},
+{"id": "063io", "type": "mat3", "niveau": 1534, "fen": "2b1r1k1/ppq1rppp/3p4/2pP4/2P5/1P1P2PP/P3RQBK/5R2 w - - 3 24", "solution": ["f2f7", "e7f7", "e2e8", "f7f8", "f1f8"], "source": "lichess.org/training/063io · niveau 1534"},
+{"id": "064Uf", "type": "mat2", "niveau": 1715, "fen": "r1b2Q2/1p6/p1pBkb1p/P3Nqp1/3P4/2P5/5PPP/6K1 w - - 3 25", "solution": ["f8f7", "e6d6", "e5c4"], "source": "lichess.org/training/064Uf · niveau 1715"},
+{"id": "066Vi", "type": "mat2", "niveau": 1644, "fen": "4r1k1/pQ1R1p1p/6p1/2P2q2/PP1b4/8/5PPP/5RK1 b - - 0 26", "solution": ["f5f2", "f1f2", "e8e1"], "source": "lichess.org/training/066Vi · niveau 1644"},
+{"id": "069C6", "type": "mat1", "niveau": 1147, "fen": "2r5/6Rp/R7/3K4/3P1kP1/4rn2/7P/8 w - - 1 37", "solution": ["a6f6"], "source": "lichess.org/training/069C6 · niveau 1147"},
+{"id": "069CB", "type": "mat2", "niveau": 1498, "fen": "r3kbr1/pp2pp1p/5n2/3pN3/1P1Pn3/1N1QP3/q7/2RKR3 w q - 0 24", "solution": ["d3b5", "e8d8", "e5f7"], "source": "lichess.org/training/069CB · niveau 1498"},
+{"id": "06ATO", "type": "mat2", "niveau": 1569, "fen": "1r3r1k/1p4p1/p3Q2p/8/NP5P/P5q1/8/2R3RK b - - 2 32", "solution": ["g3h4", "e6h3", "h4h3"], "source": "lichess.org/training/06ATO · niveau 1569"},
+{"id": "06CF2", "type": "mat3", "niveau": 1766, "fen": "1r2k2r/4bNp1/pq1pQ1Pp/5p1P/n2P4/B1pB1b2/P1P2P2/K2R2R1 b k - 4 26", "solution": ["b6b2", "a3b2", "c3b2", "a1b1", "a4c3"], "source": "lichess.org/training/06CF2 · niveau 1766"},
+{"id": "06FKc", "type": "mat2", "niveau": 1725, "fen": "3k3r/2p1n1p1/p1Qbbq1p/8/4p3/4B3/PPP2PPP/2KR3R w - - 4 18", "solution": ["d1d6", "c7d6", "e3b6"], "source": "lichess.org/training/06FKc · niveau 1725"},
+{"id": "06G5n", "type": "mat2", "niveau": 1480, "fen": "2r3k1/p6p/1p1pbppB/4b3/2P1P2K/3B1R1P/6q1/1R3Q2 b - - 1 25", "solution": ["g6g5", "h6g5", "g2g5"], "source": "lichess.org/training/06G5n · niveau 1480"},
+{"id": "06IxM", "type": "mat2", "niveau": 1517, "fen": "4r3/1R4Pk/8/3p4/2nq3P/p7/PP6/K3R3 w - - 1 38", "solution": ["g7g8q", "h7g8", "e1e8"], "source": "lichess.org/training/06IxM · niveau 1517"},
+{"id": "06KvP", "type": "mat2", "niveau": 1771, "fen": "2Q5/1R4pk/3pB1p1/4n3/1P1b4/1P6/5r2/6K1 b - - 4 52", "solution": ["e5f3", "g1h1", "f2h2"], "source": "lichess.org/training/06KvP · niveau 1771"},
+{"id": "06LxK", "type": "mat1", "niveau": 1207, "fen": "r2q2nk/pb3p1r/1p2p1p1/2p1n1N1/3pPNP1/3P1P2/PPP3B1/2KR3R w - - 0 21", "solution": ["h1h7"], "source": "lichess.org/training/06LxK · niveau 1207"},
+{"id": "06Moh", "type": "mat1", "niveau": 1183, "fen": "r1b2rk1/p4p1p/4p1p1/1pq4n/2P3N1/2Q5/P1B3PP/R4R1K w - - 0 23", "solution": ["g4h6"], "source": "lichess.org/training/06Moh · niveau 1183"},
+{"id": "06Owt", "type": "mat2", "niveau": 1629, "fen": "r2B1rk1/1pp2pp1/3p3p/p1b1p3/2b1n3/P1N4P/1PP2PPN/R2QR1K1 b - - 0 14", "solution": ["c5f2", "g1h1", "e4g3"], "source": "lichess.org/training/06Owt · niveau 1629"},
+{"id": "06PGy", "type": "mat2", "niveau": 1489, "fen": "r3rk2/1p3pp1/pPp1pq2/R1PpQ3/1P1P1Pn1/3B3R/6PP/6K1 w - - 3 30", "solution": ["h3h8", "f8e7", "e5c7"], "source": "lichess.org/training/06PGy · niveau 1489"},
+{"id": "06PHz", "type": "mat2", "niveau": 1498, "fen": "8/P7/2p5/2P5/2P1Pk1p/7p/6p1/6K1 b - - 0 43", "solution": ["f4g3", "e4e5", "h3h2"], "source": "lichess.org/training/06PHz · niveau 1498"},
+{"id": "06Pap", "type": "mat2", "niveau": 1561, "fen": "6rk/5p1p/2p2p2/4pN2/4P1Q1/1P5P/2q2rP1/3R3K w - - 22 35", "solution": ["g4g8", "h8g8", "d1d8"], "source": "lichess.org/training/06Pap · niveau 1561"},
+{"id": "06QQt", "type": "mat1", "niveau": 1307, "fen": "6k1/pp5p/6p1/3P4/4N3/1B5b/PP2nr1P/4R2K b - - 4 30", "solution": ["h3g2"], "source": "lichess.org/training/06QQt · niveau 1307"},
+{"id": "06RCv", "type": "mat2", "niveau": 1500, "fen": "2k1r3/R5p1/2pn3p/2N5/P4bPP/1PB2P2/1KP1q3/8 w - - 1 33", "solution": ["a7a8", "c8c7", "c3a5"], "source": "lichess.org/training/06RCv · niveau 1500"},
+{"id": "06Srr", "type": "mat1", "niveau": 1174, "fen": "8/R4p2/p5p1/3N3p/1P5P/5k2/r7/5K2 b - - 21 53", "solution": ["a2a1"], "source": "lichess.org/training/06Srr · niveau 1174"},
+{"id": "06SuH", "type": "mat2", "niveau": 1411, "fen": "3R4/5pk1/1p2pN2/2b1P1pp/5P2/1P5P/1r3P2/6K1 w - - 0 39", "solution": ["d8g8", "g7h6", "f4g5"], "source": "lichess.org/training/06SuH · niveau 1411"},
+{"id": "06TSO", "type": "mat2", "niveau": 1450, "fen": "r4r2/1p2Nppk/p2pb3/2n5/2P1P3/5PP1/PPB2K2/R7 w - - 0 24", "solution": ["a1h1", "e6h3", "h1h3"], "source": "lichess.org/training/06TSO · niveau 1450"},
+{"id": "06VOw", "type": "mat3", "niveau": 1558, "fen": "r3kb1r/2p2ppp/b4n2/p5N1/2Q5/8/PPP2PqP/RNB1KR2 w Qkq - 2 14", "solution": ["c4f7", "e8d8", "g5e6", "d8c8", "f7c7"], "source": "lichess.org/training/06VOw · niveau 1558"},
+{"id": "06W3x", "type": "mat1", "niveau": 1386, "fen": "1b6/2p5/P1B5/1P5k/1K1P1Q2/4P3/3n4/2q5 w - - 3 46", "solution": ["c6e8"], "source": "lichess.org/training/06W3x · niveau 1386"},
+{"id": "06XV4", "type": "mat1", "niveau": 1153, "fen": "3qkb1r/1b1pppp1/pp3n2/nN4B1/2r5/P3QNP1/1P2PPB1/R4RK1 w k - 0 16", "solution": ["b5d6"], "source": "lichess.org/training/06XV4 · niveau 1153"},
+{"id": "06Y7i", "type": "mat2", "niveau": 1712, "fen": "6k1/ppp4p/3p2p1/3q4/2PP2Pb/3Q4/P2BK2P/3R4 b - - 0 27", "solution": ["d5g2", "e2e3", "h4g5"], "source": "lichess.org/training/06Y7i · niveau 1712"},
+{"id": "06YVZ", "type": "mat2", "niveau": 1772, "fen": "r6r/1pqk1pp1/pbnN3p/3pP3/Q6B/5N2/PP3PPP/6K1 w - - 0 22", "solution": ["a4g4", "f7f5", "g4f5"], "source": "lichess.org/training/06YVZ · niveau 1772"},
+{"id": "06Yag", "type": "mat2", "niveau": 1793, "fen": "2r5/p3n3/1p1RP3/4k3/7Q/4K3/Pq3r1P/6R1 w - - 7 33", "solution": ["h4g3", "f2f4", "g3f4"], "source": "lichess.org/training/06Yag · niveau 1793"},
+{"id": "06aAU", "type": "mat1", "niveau": 1440, "fen": "8/3r2p1/3kp3/6Q1/1P3K2/r7/8/8 w - - 3 57", "solution": ["g5c5"], "source": "lichess.org/training/06aAU · niveau 1440"},
+{"id": "06dfb", "type": "mat1", "niveau": 1346, "fen": "8/p6k/1p3Qpp/6P1/2P3PK/1P6/P7/6q1 b - - 4 45", "solution": ["g1h2"], "source": "lichess.org/training/06dfb · niveau 1346"},
+{"id": "06g3s", "type": "mat3", "niveau": 1693, "fen": "1Q1Rqk2/5pp1/1p6/p4PPK/P3r3/1P6/2P5/8 b - - 7 44", "solution": ["g7g6", "f5g6", "f7g6", "h5h6", "e4h4"], "source": "lichess.org/training/06g3s · niveau 1693"},
+{"id": "06gG3", "type": "mat2", "niveau": 1675, "fen": "3r1rk1/pp5p/2p1q3/8/4N3/1Q4Pn/PPP3KP/R6R b - - 3 25", "solution": ["d8d2", "e4d2", "f8f2"], "source": "lichess.org/training/06gG3 · niveau 1675"},
+{"id": "06hti", "type": "mat1", "niveau": 1145, "fen": "2kr2r1/p2p1p1p/1p2p3/4Pp2/2P5/P1N4b/1PQ1Bb1P/3R3K b - - 0 25", "solution": ["h3g2"], "source": "lichess.org/training/06hti · niveau 1145"},
+{"id": "06kDw", "type": "mat2", "niveau": 1500, "fen": "r6k/p1pp2R1/1p5P/3PPb2/5q2/8/PP4Q1/4K3 w - - 0 35", "solution": ["g7h7", "f5h7", "g2g7"], "source": "lichess.org/training/06kDw · niveau 1500"},
+{"id": "06man", "type": "mat1", "niveau": 1420, "fen": "r1bq1r1k/1n4pp/2p5/1p2N2Q/1P6/PB5P/3N1bP1/R3n2K w - - 0 23", "solution": ["e5g6"], "source": "lichess.org/training/06man · niveau 1420"},
+{"id": "06nQr", "type": "mat1", "niveau": 1128, "fen": "8/1R5p/6k1/2p2p2/2Pb2p1/R5P1/6KP/4r3 b - - 1 41", "solution": ["e1g1"], "source": "lichess.org/training/06nQr · niveau 1128"},
+{"id": "06oAC", "type": "mat2", "niveau": 1734, "fen": "rn1qk2r/p1b1np1p/1pp3p1/3N4/B2P4/8/PP3PQP/R1B1K3 w Qkq - 1 16", "solution": ["d5f6", "e8f8", "c1h6"], "source": "lichess.org/training/06oAC · niveau 1734"},
+{"id": "06pJP", "type": "mat1", "niveau": 1661, "fen": "r7/pp1n1kp1/2p5/3pp1B1/8/2PP3B/PP2PP1q/R2Q1K2 b - - 0 18", "solution": ["h2h1"], "source": "lichess.org/training/06pJP · niveau 1661"},
+{"id": "06qkY", "type": "mat2", "niveau": 1636, "fen": "8/6p1/p3bp1P/P7/2p2k1K/2B4P/1P6/8 b - - 0 45", "solution": ["g7g5", "h4h5", "e6f7"], "source": "lichess.org/training/06qkY · niveau 1636"},
+{"id": "06rvM", "type": "mat1", "niveau": 1170, "fen": "3K4/2RP4/4k3/8/8/6r1/6P1/8 b - - 0 54", "solution": ["g3g8"], "source": "lichess.org/training/06rvM · niveau 1170"},
+{"id": "06sK0", "type": "mat1", "niveau": 1122, "fen": "4r2R/5k2/8/pp3K2/1p1r4/8/P2n1P2/7R w - - 2 42", "solution": ["h1h7"], "source": "lichess.org/training/06sK0 · niveau 1122"},
+{"id": "06udd", "type": "mat2", "niveau": 1485, "fen": "R7/5pbk/4p2p/4P1p1/4p3/3B2P1/1r3P1P/6K1 w - - 0 34", "solution": ["d3e4", "f7f5", "e5f6"], "source": "lichess.org/training/06udd · niveau 1485"},
+{"id": "06wTL", "type": "mat3", "niveau": 1510, "fen": "8/p4pk1/8/3P3p/2p1bP1P/P3N3/KP1R4/2r5 b - - 5 38", "solution": ["e4b1", "a2a1", "b1c2", "a1a2", "c2b3"], "source": "lichess.org/training/06wTL · niveau 1510"},
+{"id": "06wjM", "type": "mat1", "niveau": 1211, "fen": "r5r1/p4p1k/4n3/1pp2pR1/2p4P/2K1PN2/PP6/6R1 w - - 0 33", "solution": ["g5h5"], "source": "lichess.org/training/06wjM · niveau 1211"},
+{"id": "06wlo", "type": "mat1", "niveau": 1497, "fen": "r1b3k1/pp2qrp1/2p2nQ1/7p/2BpP3/P1P4P/5P2/R1B1K1R1 w Q - 1 20", "solution": ["g6g7"], "source": "lichess.org/training/06wlo · niveau 1497"},
+{"id": "06wsY", "type": "mat2", "niveau": 1457, "fen": "6rk/1p2b1q1/p1n5/5Q2/2Pp1p2/3P1N1p/PP3PbK/4RBR1 b - - 0 33", "solution": ["g7g3", "f2g3", "f4g3"], "source": "lichess.org/training/06wsY · niveau 1457"},
+{"id": "06x5y", "type": "mat3", "niveau": 1512, "fen": "3r1nrk/pp3p1p/2p1bPpQ/8/5R1R/2q4P/P1B3P1/7K w - - 0 35", "solution": ["h6h7", "f8h7", "h4h7", "h8h7", "f4h4"], "source": "lichess.org/training/06x5y · niveau 1512"},
+{"id": "06yez", "type": "mat1", "niveau": 1228, "fen": "r2k1b1r/pp1b1Bpp/2n5/3Qp1q1/8/3P1N2/PP2PP1P/RN2K2R b KQ - 4 12", "solution": ["g5c1"], "source": "lichess.org/training/06yez · niveau 1228"},
+{"id": "06zQg", "type": "mat2", "niveau": 1740, "fen": "r2r4/RR6/5k2/p5p1/P3Kp2/8/6PP/8 w - - 0 37", "solution": ["b7b6", "d8d6", "b6d6"], "source": "lichess.org/training/06zQg · niveau 1740"},
+{"id": "070h2", "type": "mat2", "niveau": 1741, "fen": "3r1rk1/ppp2ppp/1b6/2q5/N1B2Bn1/5P2/PP3P1P/R1Q1R1K1 b - - 0 21", "solution": ["c5f2", "g1h1", "f2f3"], "source": "lichess.org/training/070h2 · niveau 1741"},
+{"id": "071OY", "type": "mat1", "niveau": 1213, "fen": "r2k3r/pbpp1Q2/1pn5/2b1q1N1/8/2N5/PPP2PPP/3R1RK1 w - - 4 18", "solution": ["f7d7"], "source": "lichess.org/training/071OY · niveau 1213"},
+{"id": "074AR", "type": "mat2", "niveau": 1476, "fen": "6k1/p1Q2p1p/bp2pbp1/4N2P/5q2/1B6/PK4P1/8 w - - 0 31", "solution": ["c7f7", "g8h8", "f7f8"], "source": "lichess.org/training/074AR · niveau 1476"},
+{"id": "074EB", "type": "mat1", "niveau": 1432, "fen": "8/1kp4P/1pp5/p7/6Q1/P1P2K1R/1P4P1/4q2r b - - 4 53", "solution": ["h1f1"], "source": "lichess.org/training/074EB · niveau 1432"},
+{"id": "074Hj", "type": "mat2", "niveau": 1651, "fen": "5rk1/3npr1p/p2p2pQ/1b1P2P1/2pBPP2/5K2/qpP5/1R5R w - - 5 26", "solution": ["h6g6", "h7g6", "h1h8"], "source": "lichess.org/training/074Hj · niveau 1651"},
+{"id": "074Ux", "type": "mat1", "niveau": 1129, "fen": "r1b1kr2/pp1n2pp/1q6/3pN3/8/8/PP1B1PPP/R2QKB1R b KQq - 0 14", "solution": ["b6f2"], "source": "lichess.org/training/074Ux · niveau 1129"},
+{"id": "074gd", "type": "mat1", "niveau": 1573, "fen": "2k2q2/1pp5/p1p5/4p1Rp/4N2n/3P2KP/PPP2P2/R7 b - - 3 26", "solution": ["f8f4"], "source": "lichess.org/training/074gd · niveau 1573"},
+{"id": "0778a", "type": "mat3", "niveau": 1438, "fen": "5rk1/2p3pp/2Q1pq2/p3P3/3r4/8/PP1R1PPP/3R2K1 b - - 0 26", "solution": ["f6f2", "d2f2", "d4d1", "f2f1", "d1f1"], "source": "lichess.org/training/0778a · niveau 1438"},
+{"id": "078uD", "type": "mat1", "niveau": 1187, "fen": "r1b2r1k/ppp3p1/2nb3p/3Bp1Nq/2P5/P3B2P/1PQ2PP1/R3R1K1 w - - 2 18", "solution": ["c2h7"], "source": "lichess.org/training/078uD · niveau 1187"},
+{"id": "079AP", "type": "mat3", "niveau": 1737, "fen": "6k1/3r2pp/1BRP1p2/p7/8/8/1q3PPP/5BK1 w - - 2 36", "solution": ["f1c4", "g8f8", "c6c8", "d7d8", "c8d8"], "source": "lichess.org/training/079AP · niveau 1737"},
+{"id": "07C65", "type": "mat1", "niveau": 1651, "fen": "3r2r1/1p1k1p1p/2p1p3/6b1/2P5/5q2/PP3P1P/R1BQ1RK1 b - - 1 24", "solution": ["g5d2"], "source": "lichess.org/training/07C65 · niveau 1651"},
+{"id": "07Dg7", "type": "mat3", "niveau": 1603, "fen": "3r2k1/1b5p/4pPp1/p1p2p2/2Q2P2/P6R/1P1q2PP/6RK b - - 0 26", "solution": ["d2g2", "g1g2", "d8d1", "c4f1", "d1f1"], "source": "lichess.org/training/07Dg7 · niveau 1603"},
+{"id": "07IW0", "type": "mat1", "niveau": 1253, "fen": "r1bq1b1r/ppp2Q1p/2n2n2/4Nk2/3Pp3/8/PPP2PPP/R1B1K2R w KQ - 4 13", "solution": ["g2g4"], "source": "lichess.org/training/07IW0 · niveau 1253"},
+{"id": "07Ied", "type": "mat1", "niveau": 1152, "fen": "2krRr2/pp1n3p/2p3p1/3p2Q1/3q2P1/2NP4/PP5P/2K1R3 w - - 2 24", "solution": ["g5d8"], "source": "lichess.org/training/07Ied · niveau 1152"},
+{"id": "07KFG", "type": "mat2", "niveau": 1480, "fen": "1k5r/ppp3p1/3bQ3/3pB2r/3P4/2P2RP1/P1P1q1B1/5RK1 b - - 1 22", "solution": ["h5h1", "g2h1", "e2h2"], "source": "lichess.org/training/07KFG · niveau 1480"},
+{"id": "07KkQ", "type": "mat2", "niveau": 1500, "fen": "r1bBk2r/pppp1ppp/2n5/2b1p3/4n3/P2P2P1/1PP2P1P/RN1QKBNR b KQkq - 0 6", "solution": ["c5f2", "e1e2", "c6d4"], "source": "lichess.org/training/07KkQ · niveau 1500"},
+{"id": "07LQz", "type": "mat2", "niveau": 1659, "fen": "r3N1nk/p2R3p/1p6/5Qp1/8/2q2BK1/6PP/8 b - - 0 35", "solution": ["c3e1", "g3h3", "e1h4"], "source": "lichess.org/training/07LQz · niveau 1659"},
+{"id": "07Mvd", "type": "mat1", "niveau": 1328, "fen": "4qrk1/4Bppp/4p3/3p4/1p1P3P/1K1B1N2/r2Q1PP1/1N1R3R b - - 0 21", "solution": ["e8a4"], "source": "lichess.org/training/07Mvd · niveau 1328"},
+{"id": "07Qdz", "type": "mat1", "niveau": 1199, "fen": "r1b1k1nr/1pp1qppp/1p6/4n3/1P1B4/P4N2/3NPPPP/R2QKB1R b KQkq - 0 11", "solution": ["e5d3"], "source": "lichess.org/training/07Qdz · niveau 1199"},
+{"id": "07Qhl", "type": "mat3", "niveau": 1492, "fen": "8/6pk/8/5KP1/R7/p3r3/8/8 w - - 1 48", "solution": ["g5g6", "h7h8", "a4a8", "e3e8", "a8e8"], "source": "lichess.org/training/07Qhl · niveau 1492"},
+{"id": "07Wce", "type": "mat2", "niveau": 1558, "fen": "r2qr3/1p1b1pk1/p2p2pp/3n1P2/3N4/1PQ5/1P4PP/R3R1K1 w - - 0 28", "solution": ["d4e6", "g7g8", "c3g7"], "source": "lichess.org/training/07Wce · niveau 1558"},
+{"id": "07a2d", "type": "mat2", "niveau": 1499, "fen": "8/8/2p1k1p1/8/qP3Q2/2PKP3/8/8 b - - 8 55", "solution": ["a4d1", "d3e4", "d1d5"], "source": "lichess.org/training/07a2d · niveau 1499"},
+{"id": "07bg6", "type": "mat2", "niveau": 1465, "fen": "6k1/pb3ppp/1q1p4/8/N7/PP1Q1P1n/6PP/1R3R1K b - - 0 28", "solution": ["b6g1", "f1g1", "h3f2"], "source": "lichess.org/training/07bg6 · niveau 1465"},
+{"id": "07dgL", "type": "mat2", "niveau": 1623, "fen": "2r1r1k1/6pp/p4p2/3p4/Rq1N4/1P1b3P/1QB2PP1/2K4R b - - 4 28", "solution": ["e8e1", "h1e1", "b4e1"], "source": "lichess.org/training/07dgL · niveau 1623"},
+{"id": "07iaA", "type": "mat3", "niveau": 1703, "fen": "2k3r1/pp4qp/4Rb1p/3p1Q2/2pP4/2P2NrP/PP1N1P1K/R7 b - - 0 21", "solution": ["g3g2", "h2h1", "g2h2", "f3h2", "g7g2"], "source": "lichess.org/training/07iaA · niveau 1703"},
+{"id": "07mi1", "type": "mat3", "niveau": 1822, "fen": "3k4/pp1b1qp1/3Q3p/2pNp3/P1PnP3/1P5P/7K/8 w - - 1 30", "solution": ["d6c7", "d8e8", "c7b8", "d7c8", "b8c8"], "source": "lichess.org/training/07mi1 · niveau 1822"},
+{"id": "07tSd", "type": "mat3", "niveau": 1664, "fen": "2r2rk1/p5pp/b3p3/2P1B3/3PQ3/6R1/P2q2PP/4R1K1 b - - 4 25", "solution": ["d2f2", "g1h1", "f2f1", "e1f1", "f8f1"], "source": "lichess.org/training/07tSd · niveau 1664"},
+{"id": "084QE", "type": "mat3", "niveau": 1808, "fen": "rn3r1k/pp2b2p/2p2ppQ/7q/2BBP3/2N5/PPP5/2KR4 w - - 2 22", "solution": ["h6f8", "e7f8", "d4f6", "f8g7", "d1d8"], "source": "lichess.org/training/084QE · niveau 1808"},
+{"id": "08DLo", "type": "mat3", "niveau": 1639, "fen": "4k3/2q3p1/7p/3QP1bP/1p6/pP6/Pr2N3/K4R2 b - - 0 37", "solution": ["b2a2", "a1a2", "c7c2", "a2a1", "c2b2"], "source": "lichess.org/training/08DLo · niveau 1639"},
+{"id": "08XXx", "type": "mat3", "niveau": 1888, "fen": "6k1/6p1/7b/pp1NB2p/3P4/2P2R1P/PP2Q1PK/2q2r2 b - - 2 39", "solution": ["f1h1", "h2g3", "h5h4", "g3f2", "c1g1"], "source": "lichess.org/training/08XXx · niveau 1888"},
+{"id": "08dio", "type": "mat3", "niveau": 1734, "fen": "5R2/p2rp1k1/7p/1p3Qp1/3P1p2/1BP2K2/P1Pq2PP/8 b - - 8 33", "solution": ["d2e3", "f3g4", "e3e2", "g4h3", "e2h5"], "source": "lichess.org/training/08dio · niveau 1734"},
+{"id": "08pDX", "type": "mat3", "niveau": 1601, "fen": "5rk1/1Q3ppp/p4n2/8/4p3/KBP1q2P/P7/3R4 w - - 2 36", "solution": ["b7f7", "f8f7", "d1d8", "f6e8", "d8e8"], "source": "lichess.org/training/08pDX · niveau 1601"},
+{"id": "08s1W", "type": "mat3", "niveau": 1593, "fen": "7k/1p2b1pp/2n1Q3/qp1p3R/3P4/5PP1/rPP5/1K1R4 w - - 2 23", "solution": ["h5h7", "h8h7", "d1h1", "e7h4", "h1h4"], "source": "lichess.org/training/08s1W · niveau 1593"},
+{"id": "08ubk", "type": "mat3", "niveau": 1584, "fen": "3r1rk1/Q4ppp/4p3/8/8/7P/4q1P1/3R1R1K w - - 4 25", "solution": ["a7f7", "f8f7", "d1d8", "f7f8", "f1f8"], "source": "lichess.org/training/08ubk · niveau 1584"},
+{"id": "091Mz", "type": "mat3", "niveau": 1468, "fen": "5k2/1p6/p4pQ1/4pBp1/PP1bP3/1K3P2/2P3P1/7q b - - 4 36", "solution": ["h1b1", "b3c4", "b1c2", "c4d5", "c2c6"], "source": "lichess.org/training/091Mz · niveau 1468"},
+{"id": "097wk", "type": "mat3", "niveau": 1610, "fen": "2r3k1/p2Q1p1p/1p2p1p1/4P3/q4P2/6P1/PP5P/1K1R4 b - - 9 30", "solution": ["a4c2", "b1a1", "c2c1", "d1c1", "c8c1"], "source": "lichess.org/training/097wk · niveau 1610"},
+{"id": "09FUo", "type": "mat3", "niveau": 1573, "fen": "r5k1/pp1b2p1/1q2p2p/3pP3/6P1/2N1n3/PP3Q1P/1B3RK1 w - - 0 21", "solution": ["f2f7", "g8h8", "f7f8", "a8f8", "f1f8"], "source": "lichess.org/training/09FUo · niveau 1573"},
+{"id": "09HsG", "type": "mat3", "niveau": 1607, "fen": "3r1r1k/p1Q3pp/8/4p3/1P2P2q/8/P4PPP/R1B2RK1 b - - 0 20", "solution": ["h4f2", "f1f2", "d8d1", "f2f1", "d1f1"], "source": "lichess.org/training/09HsG · niveau 1607"},
+{"id": "09KPu", "type": "mat3", "niveau": 1480, "fen": "5Q2/p4p2/5kp1/3p1p2/5P2/2P3KP/Pr1q4/4RR2 b - - 0 30", "solution": ["d2g2", "g3h4", "g6g5", "f4g5", "g2g5"], "source": "lichess.org/training/09KPu · niveau 1480"},
+{"id": "09gt7", "type": "mat3", "niveau": 1580, "fen": "rnb1k2r/p1p2ppp/1p6/3Pp3/3q4/2N2N1P/PPPBKbP1/R2Q1B1R b kq - 1 13", "solution": ["c8a6", "c3b5", "a6b5", "c2c4", "b5c4"], "source": "lichess.org/training/09gt7 · niveau 1580"},
+{"id": "09nJV", "type": "mat3", "niveau": 1564, "fen": "2kr4/1p4Q1/3qp3/1P3p2/6pp/2P3P1/5P1P/R5K1 b - - 1 31", "solution": ["d6d1", "a1d1", "d8d1", "g1g2", "h4h3"], "source": "lichess.org/training/09nJV · niveau 1564"},
+{"id": "09usI", "type": "mat3", "niveau": 1557, "fen": "5qk1/1b3p2/pp1p1r2/3PnN1p/PP2Q1pP/6P1/2B2RK1/8 w - - 0 34", "solution": ["f5e7", "f8e7", "e4h7", "g8f8", "h7h8"], "source": "lichess.org/training/09usI · niveau 1557"},
+{"id": "09vaO", "type": "mat3", "niveau": 1475, "fen": "3r3k/7B/3q3Q/8/4p3/P1p3PP/5P1K/4r3 w - - 3 45", "solution": ["h7g6", "h8g8", "h6h7", "g8f8", "h7f7"], "source": "lichess.org/training/09vaO · niveau 1475"},
+{"id": "0A3tC", "type": "mat3", "niveau": 1557, "fen": "5rk1/2p2q2/1p1p2p1/p2P4/2PR4/P1B2r1Q/KP5P/8 w - - 3 29", "solution": ["h3h8", "g8h8", "d4h4", "h8g8", "h4h8"], "source": "lichess.org/training/0A3tC · niveau 1557"},
+{"id": "0ABS1", "type": "mat3", "niveau": 1757, "fen": "2r3k1/1p3pp1/1b2pq1p/p7/2r5/P2Q4/1PBR1PPP/3R2K1 w - - 0 24", "solution": ["d3h7", "g8f8", "h7h8", "f8e7", "d2d7"], "source": "lichess.org/training/0ABS1 · niveau 1757"},
+{"id": "0ADxz", "type": "mat3", "niveau": 1563, "fen": "4rk2/r1p3b1/4R1K1/3P4/8/p7/R7/8 w - - 2 42", "solution": ["a2f2", "g7f6", "f2f6", "f8g8", "e6e8"], "source": "lichess.org/training/0ADxz · niveau 1563"},
+{"id": "0ARHK", "type": "mat3", "niveau": 1416, "fen": "2r5/q3Q3/6pk/4R3/2n1P2p/p4P2/PpP3P1/1K1R4 b - - 4 34", "solution": ["c4d2", "d1d2", "a7g1", "d2d1", "g1d1"], "source": "lichess.org/training/0ARHK · niveau 1416"},
+{"id": "0AToS", "type": "mat3", "niveau": 1654, "fen": "8/p1Q5/k2p4/1p6/3P1K2/2P2Rr1/PP4r1/4q3 w - - 4 40", "solution": ["c7c6", "a6a5", "b2b4", "a5a4", "c6a6"], "source": "lichess.org/training/0AToS · niveau 1654"},
+{"id": "0AXpn", "type": "mat3", "niveau": 1852, "fen": "r2q1bkr/pppb2pp/2n2n2/8/4NB2/5Q2/PPP2PPP/R3R1K1 w - - 8 15", "solution": ["f3b3", "f6d5", "b3d5", "d7e6", "d5e6"], "source": "lichess.org/training/0AXpn · niveau 1852"},
+{"id": "0AaUW", "type": "mat3", "niveau": 1852, "fen": "2R5/p4ppk/1b2r3/5rQp/3p4/P4PBq/1P3PRP/5K2 w - - 10 31", "solution": ["g5g7", "h7g7", "g3e5", "g7h7", "c8h8"], "source": "lichess.org/training/0AaUW · niveau 1852"},
+{"id": "0BQPu", "type": "mat3", "niveau": 1723, "fen": "r1b2rk1/6p1/4p1P1/1p6/1PpBP3/5nq1/2PQ2B1/3K3R w - - 0 31", "solution": ["h1h8", "g8h8", "d2h6", "h8g8", "h6g7"], "source": "lichess.org/training/0BQPu · niveau 1723"},
+{"id": "0Bb1k", "type": "mat3", "niveau": 1574, "fen": "5rk1/5p1p/p4Qp1/1p3n2/1P4q1/P7/B5PP/4R1K1 w - - 1 30", "solution": ["a2f7", "f8f7", "e1e8", "f7f8", "e8f8"], "source": "lichess.org/training/0Bb1k · niveau 1574"},
+{"id": "0Bc8V", "type": "mat3", "niveau": 1853, "fen": "6k1/pp4pn/2pp3p/8/1r6/7q/4Q3/2RK1R2 w - - 0 31", "solution": ["e2e8", "h7f8", "f1f8", "g8h7", "f8h8"], "source": "lichess.org/training/0Bc8V · niveau 1853"},
+{"id": "0Bpwo", "type": "mat3", "niveau": 1599, "fen": "2r1rb2/pb1R1p1k/1p3p1p/2P1qN2/8/6Q1/PP3PPP/R5K1 w - - 0 25", "solution": ["d7f7", "h7h8", "f7f8", "e8f8", "g3g7"], "source": "lichess.org/training/0Bpwo · niveau 1599"},
+{"id": "0BrVG", "type": "mat3", "niveau": 1481, "fen": "r2kr3/ppp4p/2p1b3/2BP4/3Q4/2P5/Pq1NKP1P/8 w - - 0 18", "solution": ["d5e6", "d8c8", "d4d7", "c8b8", "d7e8"], "source": "lichess.org/training/0BrVG · niveau 1481"},
+{"id": "0BzoU", "type": "mat3", "niveau": 1608, "fen": "8/pp5k/8/4P1p1/3P1nB1/1P2R2P/P4QbK/1q6 b - - 7 33", "solution": ["b1h1", "h2g3", "f4h5", "g4h5", "h1h3"], "source": "lichess.org/training/0BzoU · niveau 1608"},
+{"id": "0CEHZ", "type": "mat3", "niveau": 1664, "fen": "1r1r4/1pkn4/6Q1/7p/2P1B3/5P2/5q1P/1R5K w - - 2 32", "solution": ["b1b7", "b8b7", "g6c6", "c7b8", "c6b7"], "source": "lichess.org/training/0CEHZ · niveau 1664"},
+{"id": "0CGjf", "type": "mat3", "niveau": 1645, "fen": "1k1r2nr/ppp3Q1/2n2p2/3q4/3N4/1P2P1p1/PB1N1PP1/R4RK1 b - - 0 18", "solution": ["h8h1", "g1h1", "d5h5", "h1g1", "h5h2"], "source": "lichess.org/training/0CGjf · niveau 1645"},
+{"id": "0CMMI", "type": "mat3", "niveau": 1504, "fen": "7k/p6p/1r5p/2bB1R2/3n3P/3P2r1/PPp5/4R2K w - - 2 40", "solution": ["e1e8", "c5f8", "e8f8", "g3g8", "f8g8"], "source": "lichess.org/training/0CMMI · niveau 1504"},
+{"id": "0CYxG", "type": "mat3", "niveau": 1424, "fen": "6rk/p4prp/1p1q1p2/2p2Q2/2P1B2P/3P2P1/PP5K/3R1R2 b - - 0 29", "solution": ["d6g3", "h2h1", "g3h4", "f5h3", "h4h3"], "source": "lichess.org/training/0CYxG · niveau 1424"},
+{"id": "0CZKQ", "type": "mat3", "niveau": 1865, "fen": "4r1k1/pQ3ppp/3b4/2p5/2Bp1qb1/2PP1N2/PP3PPP/4R1K1 b - - 0 20", "solution": ["e8e1", "f3e1", "f4h2", "g1f1", "h2h1"], "source": "lichess.org/training/0CZKQ · niveau 1865"},
+{"id": "0Cgy5", "type": "mat3", "niveau": 1453, "fen": "5q1k/3bNp2/3pnPp1/7p/3nP2Q/2N4R/6PP/r2B3K w - - 0 36", "solution": ["h4h5", "g6h5", "h3h5", "f8h6", "h5h6"], "source": "lichess.org/training/0Cgy5 · niveau 1453"},
+{"id": "0CtYp", "type": "mat3", "niveau": 1531, "fen": "r1b3rk/5p1p/2pq1PpQ/p2pp3/8/2P3P1/P1P1BKP1/R4R2 w - - 6 22", "solution": ["h6h7", "h8h7", "f1h1", "c8h3", "h1h3"], "source": "lichess.org/training/0CtYp · niveau 1531"},
+{"id": "0D58e", "type": "mat3", "niveau": 1899, "fen": "r1b1r1k1/2qn1ppp/pp6/2pP4/4P3/2N2PnP/PB1NBRPK/R2Q4 b - - 0 19", "solution": ["g3f1", "h2g1", "c7h2", "g1f1", "h2h1"], "source": "lichess.org/training/0D58e · niveau 1899"},
+{"id": "0D8ak", "type": "mat3", "niveau": 1569, "fen": "r1bqr3/1pp3kp/p2p2p1/2PQ2b1/3P1N2/2NRP3/6P1/2K4R w - - 2 24", "solution": ["h1h7", "g7h7", "d5f7", "h7h6", "f7g6"], "source": "lichess.org/training/0D8ak · niveau 1569"},
+{"id": "0DMxd", "type": "mat3", "niveau": 1876, "fen": "6k1/p1b4p/1pb3r1/2p2pNQ/7P/2P1q3/PP4P1/3R1R1K b - - 2 30", "solution": ["c6g2", "h1g2", "e3g3", "g2h1", "g3h2"], "source": "lichess.org/training/0DMxd · niveau 1876"},
+{"id": "0DR3L", "type": "mat3", "niveau": 1682, "fen": "5k1r/Q5p1/2p1q2p/5n2/3P3N/7K/P4PPP/1R5R b - - 2 31", "solution": ["f5e3", "h4f5", "e6f5", "h3g3", "f5g4"], "source": "lichess.org/training/0DR3L · niveau 1682"},
+{"id": "0DXbD", "type": "mat3", "niveau": 1480, "fen": "8/8/5pk1/6p1/5PK1/1R4P1/5r2/8 b - - 0 41", "solution": ["f6f5", "g4h3", "g5g4", "h3h4", "f2h2"], "source": "lichess.org/training/0DXbD · niveau 1480"},
+{"id": "0DZDW", "type": "mat3", "niveau": 1830, "fen": "2kr1b1r/pp4pp/2B1bn2/8/Q2P1B2/2P3P1/q6P/1N3RK1 w - - 0 19", "solution": ["c6b7", "c8b7", "a4b5", "b7c8", "b5c6"], "source": "lichess.org/training/0DZDW · niveau 1830"},
+{"id": "0Dim0", "type": "mat3", "niveau": 1518, "fen": "rnb2Nk1/pp4p1/2p1p3/3p2qn/3P1P2/3Bb1B1/PPP3PP/R2Q1R1K b - - 2 16", "solution": ["h5g3", "h2g3", "g5h6", "d1h5", "h6h5"], "source": "lichess.org/training/0Dim0 · niveau 1518"},
+{"id": "0DsHr", "type": "mat3", "niveau": 1868, "fen": "r4k1r/pp1Q1ppp/2B1p3/q1P1Pb2/2P5/2b1B3/PP4PP/2KR2NR b - - 0 15", "solution": ["c3b2", "c1b2", "a5b4", "b2a1", "b4c3"], "source": "lichess.org/training/0DsHr · niveau 1868"},
+{"id": "0Dxaa", "type": "mat3", "niveau": 1441, "fen": "8/kp6/p7/8/8/2Q2b2/PPPq1P1K/R7 b - - 0 30", "solution": ["d2f2", "h2h3", "f2g2", "h3h4", "g2g4"], "source": "lichess.org/training/0Dxaa · niveau 1441"},
+{"id": "0DzMu", "type": "mat3", "niveau": 1475, "fen": "3r2k1/pp5p/8/3R4/4p1qr/1QP2pP1/PP3P2/3R2K1 b - - 1 30", "solution": ["h4h1", "g1h1", "g4h3", "h1g1", "h3g2"], "source": "lichess.org/training/0DzMu · niveau 1475"},
+{"id": "0DzrA", "type": "mat3", "niveau": 1602, "fen": "3r2k1/p3Rr1p/npnQ2pB/5p2/2q5/8/P1P2PPP/5RK1 w - - 4 23", "solution": ["d6d8", "c6d8", "e7e8", "f7f8", "e8f8"], "source": "lichess.org/training/0DzrA · niveau 1602"},
+{"id": "0E1a5", "type": "mat3", "niveau": 1641, "fen": "6rk/pb2qr2/4N1QP/2pnP3/2p2P1R/8/P3KP2/8 w - - 1 32", "solution": ["g6g7", "g8g7", "h6g7", "h8g8", "h4h8"], "source": "lichess.org/training/0E1a5 · niveau 1641"},
+{"id": "0E4Wa", "type": "mat3", "niveau": 1436, "fen": "7r/p5R1/4pk2/3b2R1/2pP4/PpP2P2/1P3KP1/1r6 w - - 17 41", "solution": ["g5g6", "f6f5", "g2g4", "f5f4", "g7f7"], "source": "lichess.org/training/0E4Wa · niveau 1436"},
+{"id": "0EN2b", "type": "mat3", "niveau": 1787, "fen": "5rk1/2R2p1p/p2B2pq/1p6/2bPB3/P7/2Q3PP/6K1 b - - 0 30", "solution": ["h6e3", "c2f2", "e3c1", "f2e1", "c1e1"], "source": "lichess.org/training/0EN2b · niveau 1787"},
+{"id": "0EYEg", "type": "mat3", "niveau": 1684, "fen": "7k/1p4b1/p1qp1pB1/6pP/3P1pP1/2P1r3/PP1Q1R1K/8 b - - 1 34", "solution": ["e3h3", "h2h3", "c6h1", "f2h2", "h1f3"], "source": "lichess.org/training/0EYEg · niveau 1684"},
+{"id": "0EbIp", "type": "mat3", "niveau": 1725, "fen": "r4rk1/ppp2pp1/2n1q1P1/2b1p3/4P3/P2P4/1PP2PP1/R2QK2R w KQ - 0 15", "solution": ["h1h8", "g8h8", "d1h5", "h8g8", "h5h7"], "source": "lichess.org/training/0EbIp · niveau 1725"},
+{"id": "0Ek8D", "type": "mat3", "niveau": 1680, "fen": "1k5b/ppp1Qq2/1n4bp/1P1p1rp1/P7/2P2PB1/3N2PP/R3n1K1 w - - 0 30", "solution": ["g3c7", "b8a8", "e7d8", "b6c8", "d8c8"], "source": "lichess.org/training/0Ek8D · niveau 1680"},
+{"id": "0EuJS", "type": "mat3", "niveau": 1684, "fen": "8/R7/2pk1p2/6p1/2P1PP1p/1r2BKb1/6P1/8 w - - 0 34", "solution": ["c4c5", "d6e6", "f4f5", "e6e5", "a7e7"], "source": "lichess.org/training/0EuJS · niveau 1684"},
+{"id": "0FUh7", "type": "mat3", "niveau": 1625, "fen": "3r3r/5pp1/pk1p4/3Pn3/Q3P1p1/P1P4q/4BP2/4R1K1 w - - 0 23", "solution": ["a4a6", "b6c7", "a6a7", "c7c8", "e2a6"], "source": "lichess.org/training/0FUh7 · niveau 1625"},
+{"id": "0G4Pc", "type": "mat3", "niveau": 1437, "fen": "r4n1k/1b1n1Qq1/p3p1P1/3p4/Npp3P1/8/PPP5/1K3R2 w - - 0 31", "solution": ["f1h1", "f8h7", "h1h7", "g7h7", "f7h7"], "source": "lichess.org/training/0G4Pc · niveau 1437"},
+{"id": "0GDJS", "type": "mat3", "niveau": 1654, "fen": "3r2k1/p4pp1/1b5p/8/N3Q3/P7/1P1q1PPP/5RK1 b - - 4 23", "solution": ["d2f2", "f1f2", "d8d1", "e4e1", "d1e1"], "source": "lichess.org/training/0GDJS · niveau 1654"},
+{"id": "0GZBJ", "type": "mat3", "niveau": 1430, "fen": "5rk1/1p1bp1b1/1q2n1Q1/pP1p1N2/P7/4p3/3N2PP/2R3K1 w - - 0 26", "solution": ["f5e7", "g8h8", "g6h5", "g7h6", "h5h6"], "source": "lichess.org/training/0GZBJ · niveau 1430"},
+{"id": "0GekT", "type": "mat3", "niveau": 1437, "fen": "1knr3r/p1p2p2/Qp1p4/3P4/3qP1p1/2R3P1/PPRN2KP/8 b - - 8 28", "solution": ["h8h2", "g2h2", "d4f2", "h2h1", "d8h8"], "source": "lichess.org/training/0GekT · niveau 1437"},
+{"id": "0GmWn", "type": "mat3", "niveau": 1724, "fen": "8/4bBp1/4Pk2/p5p1/1pr3PP/6K1/P3R3/8 w - - 1 40", "solution": ["h4g5", "f6g5", "e2e5", "g5h6", "e5h5"], "source": "lichess.org/training/0GmWn · niveau 1724"},
+{"id": "0Gofi", "type": "mat3", "niveau": 1595, "fen": "3r2k1/pb3ppp/1p6/1B6/5q2/b1p5/P1P3PP/1K1RR3 w - - 0 24", "solution": ["d1d8", "a3f8", "d8f8", "g8f8", "e1e8"], "source": "lichess.org/training/0Gofi · niveau 1595"},
+{"id": "0GrGo", "type": "mat3", "niveau": 1498, "fen": "7k/3b2pP/5pP1/3p1P2/p1pP4/q3P1Q1/2P1B3/3K4 b - - 4 37", "solution": ["a3a1", "d1d2", "c4c3", "d2d3", "d7b5"], "source": "lichess.org/training/0GrGo · niveau 1498"},
+{"id": "0GyHu", "type": "mat3", "niveau": 1852, "fen": "2k5/1pp2Np1/p1p5/7p/5n2/2P2PP1/PP1rb2P/1R2R1K1 b - - 0 19", "solution": ["f4h3", "g1g2", "e2f1", "g2f1", "d2f2"], "source": "lichess.org/training/0GyHu · niveau 1852"},
+{"id": "0H3vA", "type": "mat3", "niveau": 1685, "fen": "7Q/2pbkppp/pp6/B3P3/4P3/q4N2/P1P2PPP/4KB1R b K - 0 18", "solution": ["a3c1", "e1e2", "d7b5", "c2c4", "b5c4"], "source": "lichess.org/training/0H3vA · niveau 1685"},
+{"id": "0HAnT", "type": "mat3", "niveau": 1505, "fen": "r1b1k1r1/ppP2p1p/8/8/3q4/B7/P1P2PPP/2K2B1R w q - 5 18", "solution": ["f1b5", "c8d7", "h1e1", "d4e5", "e1e5"], "source": "lichess.org/training/0HAnT · niveau 1505"},
+{"id": "0HFr3", "type": "mat3", "niveau": 1403, "fen": "5Q2/p6p/2n1p1p1/4p3/2q1P2k/P1P4P/4r3/5RK1 w - - 1 30", "solution": ["f8h6", "h4g3", "h6g5", "g3h3", "f1f3"], "source": "lichess.org/training/0HFr3 · niveau 1403"},
+{"id": "0HJB8", "type": "mat3", "niveau": 1834, "fen": "r2q1r2/p2pn1Qp/1p2p1p1/2p4k/2P5/1P4P1/P2PPPbP/5RK1 w - - 0 18", "solution": ["g7h7", "h5g4", "h7h4", "g4f5", "h4f4"], "source": "lichess.org/training/0HJB8 · niveau 1834"},
+{"id": "0HKDn", "type": "mat3", "niveau": 1502, "fen": "5k1r/1pQnp1b1/p1p5/5b2/3P4/2N2P2/PPP3Pr/R1B2RK1 b - - 0 18", "solution": ["g7d4", "c1e3", "d4e3", "f1f2", "h2h1"], "source": "lichess.org/training/0HKDn · niveau 1502"},
+{"id": "0HPlZ", "type": "mat3", "niveau": 1462, "fen": "r2q1r2/3p2k1/p1n1p2p/1ppn2NQ/8/P2P4/1PP3PP/R4RK1 w - - 0 20", "solution": ["f1f7", "f8f7", "h5f7", "g7h8", "f7h7"], "source": "lichess.org/training/0HPlZ · niveau 1462"},
+{"id": "0HU3B", "type": "mat3", "niveau": 1765, "fen": "8/5rk1/4Q2p/P3p2q/4P1n1/2PP4/3R1PP1/R5K1 b - - 0 31", "solution": ["h5h2", "g1f1", "h2h1", "f1e2", "f7f2"], "source": "lichess.org/training/0HU3B · niveau 1765"}
 ]

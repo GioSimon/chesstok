@@ -1,5 +1,6 @@
 """Crée une publication : python -m chesstok.creer --creneau matin|midi|soir [--date AAAA-MM-JJ]"""
 import argparse
+import csv
 import datetime
 import json
 import shutil
@@ -8,16 +9,28 @@ from zoneinfo import ZoneInfo
 
 import chess
 
+from . import textes
 from .regles import verifier
+from .style import tirer, type_suivant
 from .video import fabriquer
 
 RACINE = Path(__file__).resolve().parent.parent
 
 
-def legende(probleme):
-    joueur = "les Blancs" if chess.Board(probleme["fen"]).turn else "les Noirs"
-    return (f"Mat en {probleme['mat_en']} : {joueur} jouent. Quel est le premier coup ? "
-            "La solution est à la fin de la vidéo.\n\n#echecs #chess #problemedechecs #tactique")
+COLONNES = ("publication", "probleme", "niveau", "type", "ton", "accroche", "texte_accroche", "palette", "rebours",
+            "reflexion", "duree", "son", "solution", "fin", "abonnement", "question", "hashtags")
+
+
+def legende(probleme, style):
+    joueur = "Les Blancs" if chess.Board(probleme["fen"]).turn else "Les Noirs"
+    accroche = textes.ACCROCHES[style["accroche"]][1].format(s=style["reflexion"])
+    return (f"{accroche}\n{textes.objectif(style['type'], joueur)}\n{textes.QUESTIONS[style['question']]}"
+            f"\n\n{textes.HASHTAGS[style['hashtags']]}")
+
+
+def lire_historique(racine):
+    with open(racine / "historique.csv", encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
 
 
 def creer(date, creneau, racine=RACINE):
@@ -25,23 +38,31 @@ def creer(date, creneau, racine=RACINE):
     dossier = racine / "publications" / nom
     if dossier.exists():
         raise SystemExit(f"Une publication existe déjà : {nom}.")
-    deja = {json.loads(f.read_text("utf-8"))["probleme"]["id"]
-            for f in (racine / "publications").glob("*/publication.json")}
-    problemes = json.loads((racine / "problemes.json").read_text("utf-8"))
-    probleme = next((p for p in problemes if p["id"] not in deja), None)
-    if probleme is None:
+    passe = lire_historique(racine)
+    for p in passe:
+        p["reflexion"] = int(p["reflexion"])
+    deja = {p["probleme"] for p in passe}
+    libres = [p for p in json.loads((racine / "problemes.json").read_text("utf-8")) if p["id"] not in deja]
+    if not libres:
         raise SystemExit("Réserve de problèmes épuisée : relancer chesstok.reserve.")
+    type_ = type_suivant(passe, {p["type"] for p in libres})
+    probleme = next(p for p in libres if p["type"] == type_)
     verifier(probleme)
+    style = tirer(type_, passe, nom)
     dossier.mkdir(parents=True)
     try:
-        fabriquer(probleme, dossier / "video.mp4")
+        scene = fabriquer(probleme, style, dossier / "video.mp4")
     except BaseException:
         shutil.rmtree(dossier)
         raise
     (dossier / "publication.json").write_text(
-        json.dumps({"legende": legende(probleme), "probleme": probleme}, ensure_ascii=False, indent=2) + "\n", "utf-8")
-    restants = len(problemes) - len(deja) - 1
-    print(f"{dossier.relative_to(racine)} créé (problème {probleme['id']}). Encore {restants} problèmes en réserve.")
+        json.dumps({"legende": legende(probleme, style), "style": style, "probleme": probleme},
+                   ensure_ascii=False, indent=2) + "\n", "utf-8")
+    ligne = {"publication": nom, "probleme": probleme["id"], "niveau": probleme["niveau"], "duree": round(scene.duree, 1),
+             "texte_accroche": textes.ACCROCHES[style["accroche"]][1].format(s=style["reflexion"]), **style}
+    with open(racine / "historique.csv", "a", encoding="utf-8", newline="") as f:
+        csv.DictWriter(f, COLONNES, lineterminator="\n").writerow(ligne)
+    print(f"{nom} créé : {style}. Encore {len(libres) - 1} problèmes en réserve.")
 
 
 if __name__ == "__main__":

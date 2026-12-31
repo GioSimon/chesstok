@@ -12,7 +12,11 @@ from unittest import mock
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE))
 import envoyer
-from chesstok.creer import creer
+from collections import Counter
+from chesstok import textes
+from chesstok.creer import COLONNES, creer, lire_historique
+from chesstok.style import REFLEXION, tirer, type_suivant
+from chesstok.video import COTE, ajuster
 from chesstok.regles import verifier
 from chesstok.reserve import convertir
 
@@ -105,10 +109,12 @@ class Generation(unittest.TestCase):
         with TemporaryDirectory() as t:
             t = Path(t)
             (t / "publications").mkdir()
+            (t / "historique.csv").write_text(",".join(COLONNES) + "\n", "utf-8")
             shutil.copy(RACINE / "problemes.json", t)
             (t / "problemes.json").write_text(json.dumps([OPERA]), "utf-8")
             creer("2026-01-01", "matin", t)
             self.assertEqual((t / "publications/2026-01-01-matin/video.mp4").read_bytes()[4:8], b"ftyp")
+            self.assertEqual(lire_historique(t)[0]["probleme"], OPERA["id"])
             with self.assertRaises(SystemExit):
                 creer("2026-01-01", "matin", t)
             with self.assertRaises(SystemExit):
@@ -122,9 +128,30 @@ class Generation(unittest.TestCase):
     def test_format_lichess(self):
         # Même position, un demi-coup plus tôt : 15... Cxd7.
         p = convertir({"PuzzleId": "abc", "FEN": "4kb1r/p2B1ppp/4qn2/4p1B1/4P3/1Q6/PPP2PPP/2KR4 b k - 0 15",
-                       "Moves": "f6d7 b3b8 d7b8 d1d8"})
+                       "Moves": "f6d7 b3b8 d7b8 d1d8", "Rating": "1500"}, "mat2")
         self.assertEqual(p["fen"], OPERA["fen"])
         verifier(p)
+
+
+class Variete(unittest.TestCase):
+    def test_rotation_et_absence_de_repetition(self):
+        passe = []
+        for i in range(120):
+            t = type_suivant(passe, set(REFLEXION))
+            passe.append(tirer(t, passe, str(i)))
+        self.assertEqual(set(Counter(p["type"] for p in passe).values()), {30})
+        # Chaque type passe à chaque créneau.
+        self.assertEqual(len({(i % 3, p["type"]) for i, p in enumerate(passe)}), 12)
+        for cle in ("palette", "accroche", "solution", "abonnement", "question"):
+            self.assertTrue(all(a[cle] != b[cle] for a, b in zip(passe, passe[1:])), cle)
+        self.assertEqual({p["accroche"] for p in passe}, set(textes.ACCROCHES))
+
+    def test_textes_tiennent_dans_la_largeur(self):
+        from PIL import Image, ImageDraw
+        d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+        sous = list(textes.ABONNEMENTS.values()) + [textes.objectif(t, "Les Blancs") for t in REFLEXION]
+        for x in sous:
+            self.assertLessEqual(d.textlength(x, font=ajuster(d, x, "Bold", 46, 34)), COTE, x)
 
 
 if __name__ == "__main__":

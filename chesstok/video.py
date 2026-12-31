@@ -13,21 +13,19 @@ import chess.svg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+from . import textes
 from .regles import san_fr
+from .style import PALETTES
 
 L, H, IPS = 1080, 1920, 30
 CASE = 110
 # Zone sûre : les boutons de TikTok couvrent la droite, la légende couvre le bas.
 X0, Y0 = 60, 470
 COTE = 8 * CASE
-FOND, CREME, SARCELLE = "#0F2A2E", "#EFE4CC", "#5C8B83"
-AMBRE, TEXTE, DOUX, ROUGE = "#F2B544", "#FBF6EA", "#A9C2BD", "#D9503F"
-
-FIN_REFLEXION = 15.0
-PREMIER_COUP = 15.9
-ECART = 3.2
+ENCRE = "#1B1A17"
+ECART = 3.0
 GLISSE = 0.6
-APRES_MAT = 5.5
+APRES_FIN = 5.5
 RACINE = Path(__file__).resolve().parent.parent
 
 
@@ -43,11 +41,21 @@ def image_piece(symbole):
     return Image.open(io.BytesIO(png)).convert("RGBA")
 
 
+def ajuster(d, texte, graisse, taille, mini):
+    """Plus grande police qui tient dans la largeur du plateau."""
+    while taille > mini and d.textlength(texte, font=police(graisse, taille)) > COTE:
+        taille -= 2
+    return police(graisse, taille)
+
+
 class Scene:
-    def __init__(self, probleme):
-        self.p = probleme
+    def __init__(self, probleme, style):
+        self.p, self.style = probleme, style
+        (self.c_fond, self.c_piste, self.c_clair, self.c_fonce, self.c_accent,
+         self.c_texte, self.c_doux, self.c_mat) = PALETTES[style["palette"]]
         plateau = chess.Board(probleme["fen"])
         self.camp = plateau.turn
+        self.reflexion = style["reflexion"]
         self.plateaux, self.coups, self.san = [plateau.copy()], [], []
         for uci in probleme["solution"]:
             coup = chess.Move.from_uci(uci)
@@ -55,9 +63,9 @@ class Scene:
             self.coups.append(coup)
             plateau.push(coup)
             self.plateaux.append(plateau.copy())
-        self.debuts = [PREMIER_COUP + ECART * i for i in range(len(self.coups))]
-        self.mat = self.debuts[-1] + GLISSE
-        self.duree = self.mat + APRES_MAT
+        self.debuts = [self.reflexion + 0.9 + ECART * i for i in range(len(self.coups))]
+        self.fin = self.debuts[-1] + GLISSE
+        self.duree = self.fin + APRES_FIN
         self.cache = {}
 
     def xy(self, case):
@@ -71,9 +79,9 @@ class Scene:
         cle = (k, sans, mat)
         if cle in self.cache:
             return self.cache[cle]
-        img = Image.new("RGB", (L, H), FOND)
+        img = Image.new("RGB", (L, H), self.c_fond)
         d = ImageDraw.Draw(img)
-        d.rounded_rectangle((X0 - 10, Y0 - 10, X0 + COTE + 9, Y0 + COTE + 9), 14, fill="#1C4147")
+        d.rounded_rectangle((X0 - 10, Y0 - 10, X0 + COTE + 9, Y0 + COTE + 9), 14, fill=self.c_piste)
         surligne = set()
         if k:
             surligne = {self.coups[k - 1].from_square, self.coups[k - 1].to_square}
@@ -82,15 +90,15 @@ class Scene:
         for case in chess.SQUARES:
             x, y = self.xy(case)
             clair = (chess.square_file(case) + chess.square_rank(case)) % 2
-            teinte = CREME if clair else SARCELLE
+            teinte = self.c_clair if clair else self.c_fonce
             if case in surligne:
                 teinte = "#F4CE7E" if clair else "#CF9C3C"
             if case == roi_mat:
-                teinte = ROUGE
+                teinte = self.c_mat
             d.rectangle((x, y, x + CASE - 1, y + CASE - 1), fill=teinte)
-            encre = SARCELLE if clair else CREME
+            encre = self.c_fonce if clair else self.c_clair
             if case in surligne or case == roi_mat:
-                encre = FOND
+                encre = ENCRE
             if x == X0:
                 d.text((x + 6, y + 4), str(chess.square_rank(case) + 1), font=police("SemiBold", 22), fill=encre)
             if y == Y0 + 7 * CASE:
@@ -116,42 +124,72 @@ class Scene:
             im = image_piece(self.plateaux[en_cours].piece_at(coup.from_square).symbol())
             img.paste(im, tuple(round(a[i] + (b[i] - a[i]) * u) for i in (0, 1)), im)
         else:
-            img = self.fond(joues, mat=joues == len(self.coups)).copy()
+            img = self.fond(joues, mat=self.plateaux[joues].is_checkmate()).copy()
         self.textes(ImageDraw.Draw(img), t)
         return img
 
+    def titre(self, d, texte):
+        une = ajuster(d, texte, "ExtraBold", 124, 84)
+        if d.textlength(texte, font=une) <= COTE:
+            d.text((X0, 300), texte, font=une, fill=self.c_texte, anchor="ls")
+            return
+        # Deux lignes aussi équilibrées que possible.
+        mots = texte.split()
+        coupes = [(" ".join(mots[:i]), " ".join(mots[i:])) for i in range(1, len(mots))]
+        haut, bas = min(coupes, key=lambda c: abs(len(c[0]) - len(c[1])))
+        f = min((ajuster(d, x, "ExtraBold", 92, 60) for x in (haut, bas)), key=lambda p: p.size)
+        d.text((X0, 212), haut, font=f, fill=self.c_texte, anchor="ls")
+        d.text((X0, 312), bas, font=f, fill=self.c_texte, anchor="ls")
+
     def textes(self, d, t):
         joueur = "Les Blancs" if self.camp == chess.WHITE else "Les Noirs"
-        if t < FIN_REFLEXION:
-            titre, sous = f"Mat en {self.p['mat_en']}", f"{joueur} jouent. Trouvez le premier coup."
-        elif t < self.mat:
-            titre, sous = "La solution", f"{joueur} forcent le mat."
+        s = self.style
+        but = textes.objectif(s["type"], joueur)
+        if t < self.reflexion:
+            titre, sous = textes.ACCROCHES[s["accroche"]][1].format(s=self.reflexion), but
+        elif t < self.fin:
+            titre, sous = textes.SOLUTIONS[s["solution"]], but
         else:
-            titre, sous = "Échec et mat", "Vous aviez trouvé ?"
-        d.text((X0, 300), titre, font=police("ExtraBold", 124), fill=TEXTE, anchor="ls")
-        d.text((X0, 390), sous, font=police("SemiBold", 42), fill=DOUX, anchor="ls")
+            titre, sous = textes.FINS[s["fin"]][0], textes.ABONNEMENTS[s["abonnement"]]
+        self.titre(d, titre)
+        d.text((X0, 400), sous, font=ajuster(d, sous, "Bold", 46, 34),
+               fill=self.c_accent if t < self.reflexion or t >= self.fin else self.c_doux, anchor="ls")
         bas = Y0 + COTE
-        if t < FIN_REFLEXION:
-            reste = 1 - t / FIN_REFLEXION
-            d.rounded_rectangle((X0, bas + 64, X0 + 760, bas + 84), 10, fill="#1C4147")
-            if reste > 0.02:
-                d.rounded_rectangle((X0, bas + 64, X0 + 760 * reste, bas + 84), 10, fill=AMBRE)
-            d.text((X0 + COTE, bas + 74), str(int(np.ceil(FIN_REFLEXION - t))),
-                   font=police("Bold", 64), fill=AMBRE, anchor="rm")
+        if t < self.reflexion:
+            self.rebours(d, t, bas + 74)
         else:
-            x = X0
-            for i, (s, texte) in enumerate(zip(self.debuts, self.san)):
-                if t < s:
-                    break
-                blanc = (i % 2 == 0) == (self.camp == chess.WHITE)
-                if i == 0 and not blanc:
-                    texte = "1... " + texte
-                elif blanc:
+            morceaux = []
+            for i, (debut, texte) in enumerate(zip(self.debuts, self.san)):
+                if (i % 2 == 0) == (self.camp == chess.WHITE):
                     texte = f"{(i + (self.camp == chess.BLACK)) // 2 + 1}. {texte}"
-                f = police("Bold", 56 if len(self.san) <= 3 else 42)
-                d.text((x, bas + 94), texte, font=f, fill=AMBRE if i % 2 == 0 else TEXTE, anchor="ls")
+                elif i == 0:
+                    texte = "1... " + texte
+                morceaux.append((debut, texte))
+            f = ajuster(d, "  ".join(m for _, m in morceaux), "Bold", 56, 30)
+            x = X0
+            for i, (debut, texte) in enumerate(morceaux):
+                if t >= debut:
+                    d.text((x, bas + 94), texte, font=f, fill=self.c_texte if i % 2 else self.c_accent, anchor="ls")
                 x += d.textlength(texte + "  ", font=f)
-        d.text((X0, bas + 150), self.p["source"], font=police("SemiBold", 28), fill=DOUX, anchor="ls")
+        d.text((X0, bas + 150), self.p["source"], font=police("SemiBold", 28), fill=self.c_doux, anchor="ls")
+
+    def rebours(self, d, t, y):
+        reste = int(np.ceil(self.reflexion - t))
+        genre = self.style["rebours"]
+        if genre == "barre":
+            part = 1 - t / self.reflexion
+            d.rounded_rectangle((X0, y - 10, X0 + 760, y + 10), 10, fill=self.c_piste)
+            if part > 0.03:
+                d.rounded_rectangle((X0, y - 10, X0 + 760 * part, y + 10), 10, fill=self.c_accent)
+            d.text((X0 + COTE, y), str(reste), font=police("Bold", 64), fill=self.c_accent, anchor="rm")
+        elif genre == "points":
+            pas = COTE / self.reflexion
+            for i in range(self.reflexion):
+                x = X0 + pas * (i + 0.5)
+                d.ellipse((x - 15, y - 15, x + 15, y + 15), fill=self.c_accent if i < reste else self.c_piste)
+        else:
+            mot = "Dernière seconde" if reste == 1 else f"Encore {reste} secondes"
+            d.text((X0, y + 20), mot, font=police("Bold", 60), fill=self.c_accent, anchor="ls")
 
 
 def bande_son(scene, chemin):
@@ -174,13 +212,23 @@ def bande_son(scene, chemin):
         bruit = np.convolve(alea.normal(size=len(x)), np.ones(12) / 12, "same")
         return 0.9 * bruit * np.exp(-x * 75) + note(190, 0.14, 38, 0.5)
 
-    for s in range(int(FIN_REFLEXION)):
-        final = s >= FIN_REFLEXION - 5
-        poser(s, note(1250 if final else 900, 0.05, 90, 0.28 if final else 0.12))
+    genre = scene.style["son"]
+    for s in range(scene.reflexion):
+        final = s >= scene.reflexion - 5
+        fort = 1.0 if final else 0.45
+        if genre == "horloge":
+            poser(s, note(1250 if final else 900, 0.05, 90, 0.28 * fort))
+        elif genre == "marimba":
+            poser(s, note((523.3, 659.3, 784, 659.3)[s % 4], 0.35, 14, 0.24 * fort))
+        else:
+            poser(s, note(150, 0.16, 26, 0.6 * fort))
+            poser(s + 0.22, note(125, 0.16, 26, 0.45 * fort))
     for s in scene.debuts:
         poser(s + GLISSE - 0.04, bois())
-    for i, hz in enumerate((392, 493.9, 587.3, 784)):
-        poser(scene.mat + 0.15 + i * 0.09, note(hz, 1.8, 2.8, 0.16))
+    accord = {"horloge": (392, 493.9, 587.3, 784), "marimba": (523.3, 659.3, 784, 1046.5),
+              "coeur": (349.2, 440, 523.3, 698.5)}[genre]
+    for i, hz in enumerate(accord):
+        poser(scene.fin + 0.15 + i * 0.09, note(hz, 1.8, 2.8, 0.16))
     piste = np.clip(piste, -0.95, 0.95)
     with wave.open(str(chemin), "wb") as w:
         w.setnchannels(1)
@@ -189,8 +237,8 @@ def bande_son(scene, chemin):
         w.writeframes((piste * 32767).astype("<i2").tobytes())
 
 
-def fabriquer(probleme, sortie):
-    scene = Scene(probleme)
+def fabriquer(probleme, style, sortie):
+    scene = Scene(probleme, style)
     with tempfile.TemporaryDirectory() as tmp:
         son = Path(tmp) / "son.wav"
         bande_son(scene, son)

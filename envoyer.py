@@ -81,7 +81,7 @@ def attendre(org, post, essais=20, pause=15):
         noeud = next((e["node"] for e in graphql(q)["posts"]["edges"] if e["node"]["id"] == post), None)
         if noeud and noeud["status"].lower() == "sent":
             print(f"Publié sur TikTok : {noeud.get('externalLink') or 'lien non fourni'}")
-            return
+            return noeud.get("externalLink")
         if noeud and noeud["status"].lower() == "error":
             sys.exit(f"TikTok a refusé la vidéo : {(noeud.get('error') or {}).get('message')}")
     print("::warning::Vidéo transmise, mais publication pas encore confirmée. À vérifier dans Buffer.")
@@ -106,7 +106,9 @@ def main(dossier):
     post = creer_post(legende, canal, deposer(video, org))
     # Le reçu est écrit avant toute attente : il empêche un second envoi.
     recu.write_text(json.dumps({"buffer_post_id": post}) + "\n", "utf-8")
-    attendre(org, post)
+    lien = attendre(org, post)
+    if lien:
+        recu.write_text(json.dumps({"buffer_post_id": post, "tiktok": lien}) + "\n", "utf-8")
 
 
 if __name__ == "__main__":
