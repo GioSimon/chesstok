@@ -1,0 +1,31 @@
+{
+  "legende": "Wakey wakey, brain cells\nBlack to move. Mate in 3.\nWhat was your first instinct? No judgment (okay, a little) 😅\n\n#chess #chessplayer #chessgame #chesshumor #chikchok",
+  "style": {
+    "type": "mat3",
+    "palette": "violet",
+    "accroche": "wake_up",
+    "solution": "tea",
+    "fin": "curtains",
+    "abonnement": "coach",
+    "question": "first",
+    "hashtags": "community",
+    "rebours": "points",
+    "son": "coeur",
+    "reflexion": 18,
+    "ton": "humour"
+  },
+  "probleme": {
+    "id": "007en",
+    "type": "mat3",
+    "niveau": 1862,
+    "fen": "rn3rk1/4pp1p/3p2pB/2q4P/3QP1b1/Pp6/1P2B3/1K1R2NR b - - 0 20",
+    "solution": [
+      "c5c2",
+      "b1a1",
+      "a8a3",
+      "b2a3",
+      "c2a2"
+    ],
+    "source": "lichess.org/training/007en · niveau 1862"
+  }
+}
