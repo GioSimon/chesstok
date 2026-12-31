@@ -1,0 +1,29 @@
+{
+  "legende": "T'es chaud ou pas ?\nLes Blancs jouent et gagnent du matériel.\nGarde la vidéo sous le coude pour frimer au club 😎\n\n#echecs #defi #casse_tete #chesstok",
+  "style": {
+    "type": "gain",
+    "palette": "marine",
+    "accroche": "chaud",
+    "solution": "cadeau",
+    "fin": "poche",
+    "abonnement": "suite",
+    "question": "sauve",
+    "hashtags": "defi",
+    "rebours": "points",
+    "son": "coeur",
+    "reflexion": 14,
+    "ton": "défi"
+  },
+  "probleme": {
+    "id": "002KJ",
+    "type": "gain",
+    "niveau": 1575,
+    "fen": "r3k2r/ppq1bppp/4pn2/2Ppn3/1P4bP/2P2N2/P3BPP1/RNBQ1RK1 w kq - 3 11",
+    "solution": [
+      "f3e5",
+      "c7e5",
+      "e2g4"
+    ],
+    "source": "lichess.org/training/002KJ · niveau 1575"
+  }
+}
