@@ -1,0 +1,27 @@
+{
+  "legende": "Un café, et au taf\nLes Blancs jouent. Mat en 1.\nSois honnête : t'as trouvé ou t'as attendu la fin ? 😏\n\n#echecs #echecsfrancais #jeudechecs #humour",
+  "style": {
+    "type": "mat1",
+    "palette": "brique",
+    "accroche": "cafe",
+    "solution": "soluce",
+    "fin": "ko",
+    "abonnement": "potes",
+    "question": "honnete",
+    "hashtags": "francais",
+    "rebours": "chiffre",
+    "son": "horloge",
+    "reflexion": 9,
+    "ton": "humour"
+  },
+  "probleme": {
+    "id": "001cr",
+    "type": "mat1",
+    "niveau": 1559,
+    "fen": "8/3B2pp/p5k1/6P1/1ppp1K2/8/1P6/8 w - - 0 39",
+    "solution": [
+      "d7e8"
+    ],
+    "source": "lichess.org/training/001cr · niveau 1559"
+  }
+}
