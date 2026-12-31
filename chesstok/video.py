@@ -171,7 +171,9 @@ class Scene:
                 if t >= debut:
                     d.text((x, bas + 94), texte, font=f, fill=self.c_texte if i % 2 else self.c_accent, anchor="ls")
                 x += d.textlength(texte + "  ", font=f)
-        d.text((X0, bas + 150), self.p["source"], font=police("SemiBold", 28), fill=self.c_doux, anchor="ls")
+        # Le lien Lichess reste dans problemes.json, jamais à l'image.
+        pied = f"Niveau {self.p['niveau']}" if self.p["niveau"] else self.p["source"]
+        d.text((X0, bas + 150), pied, font=police("SemiBold", 28), fill=self.c_doux, anchor="ls")
 
     def rebours(self, d, t, y):
         reste = int(np.ceil(self.reflexion - t))
