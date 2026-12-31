@@ -14,7 +14,6 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 from . import textes
-from .regles import san_fr
 from .style import PALETTES
 
 L, H, IPS = 1080, 1920, 30
@@ -59,7 +58,7 @@ class Scene:
         self.plateaux, self.coups, self.san = [plateau.copy()], [], []
         for uci in probleme["solution"]:
             coup = chess.Move.from_uci(uci)
-            self.san.append(san_fr(plateau, coup))
+            self.san.append(plateau.san(coup))
             self.coups.append(coup)
             plateau.push(coup)
             self.plateaux.append(plateau.copy())
@@ -142,7 +141,7 @@ class Scene:
         d.text((X0, 312), bas, font=f, fill=self.c_texte, anchor="ls")
 
     def textes(self, d, t):
-        joueur = "Les Blancs" if self.camp == chess.WHITE else "Les Noirs"
+        joueur = textes.camp(self.camp)
         s = self.style
         but = textes.objectif(s["type"], joueur)
         if t < self.reflexion:
@@ -172,7 +171,7 @@ class Scene:
                     d.text((x, bas + 94), texte, font=f, fill=self.c_texte if i % 2 else self.c_accent, anchor="ls")
                 x += d.textlength(texte + "  ", font=f)
         # Le lien Lichess reste dans problemes.json, jamais à l'image.
-        pied = f"Niveau {self.p['niveau']}" if self.p["niveau"] else self.p["source"]
+        pied = textes.niveau(self.p["niveau"]) if self.p["niveau"] else self.p["source"]
         d.text((X0, bas + 150), pied, font=police("SemiBold", 28), fill=self.c_doux, anchor="ls")
 
     def rebours(self, d, t, y):
@@ -190,8 +189,7 @@ class Scene:
                 x = X0 + pas * (i + 0.5)
                 d.ellipse((x - 15, y - 15, x + 15, y + 15), fill=self.c_accent if i < reste else self.c_piste)
         else:
-            mot = "Dernière seconde" if reste == 1 else f"Encore {reste} secondes"
-            d.text((X0, y + 20), mot, font=police("Bold", 60), fill=self.c_accent, anchor="ls")
+            d.text((X0, y + 20), textes.compte_a_rebours(reste), font=police("Bold", 60), fill=self.c_accent, anchor="ls")
 
 
 def bande_son(scene, chemin):

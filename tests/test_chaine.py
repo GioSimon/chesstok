@@ -149,7 +149,7 @@ class Variete(unittest.TestCase):
     def test_textes_tiennent_dans_la_largeur(self):
         from PIL import Image, ImageDraw
         d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-        sous = list(textes.ABONNEMENTS.values()) + [textes.objectif(t, "Les Blancs") for t in REFLEXION]
+        sous = list(textes.ABONNEMENTS.values()) + [textes.objectif(t, "White") for t in REFLEXION]
         for x in sous:
             self.assertLessEqual(d.textlength(x, font=ajuster(d, x, "Bold", 46, 34)), COTE, x)
 

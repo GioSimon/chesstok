@@ -1,86 +1,101 @@
-"""Tous les textes des vidéos. Chaque entrée a un identifiant, repris dans historique.csv.
+"""Tous les textes des vidéos, en anglais. Chaque entrée a un identifiant, repris dans historique.csv.
 
-Ne jamais y mettre de statistique inventée (« 90 % des joueurs ratent ce coup »).
+Ne jamais y mettre de statistique inventée (« 90% of players miss this »).
 """
+
+LANGUE = "en"
+MATS = ("mat1", "mat2", "mat3")
 
 # identifiant: (ton, texte, types de problème concernés ou None pour tous)
 ACCROCHES = {
-    "chaud": ("défi", "T'es chaud ou pas ?", None),
-    "kebab": ("humour", "Pose ton kebab et réfléchis", None),
-    "daron": ("humour", "Même ton daron l'a vu", None),
-    "pls": ("argot", "Cerveau en PLS ?", None),
-    "neurones": ("humour", "Allez, on réveille les neurones", None),
-    "patate": ("humour", "Attention, c'est chaud patate", None),
-    "ouf": ("argot", "Y'a un coup de ouf", None),
-    "captes": ("argot", "Tu captes le truc ?", None),
-    "galere": ("défi", "Easy ou grosse galère ?", None),
-    "pique": ("défi", "Attention, ça pique", None),
-    "cafe": ("humour", "Un café, et au taf", None),
-    "sauce": ("argot", "Vas-y, envoie la sauce", None),
-    "genre": ("défi", "Fais pas genre t'as trouvé", None),
-    "chrono": ("défi", "{s} secondes, chef", None),
-    "belle_mere": ("humour", "Plus tendu qu'un repas de famille", None),
-    "wifi": ("humour", "Ton cerveau capte la 5G ?", None),
-    "roi_cuit": ("argot", "Le roi est cuit, mais comment ?", ("mat1", "mat2", "mat3")),
-    "ou_mat": ("argot", "Wesh, il est où le mat ?", ("mat1", "mat2", "mat3")),
-    "basta": ("défi", "Un coup et basta", ("mat1",)),
-    "sous_nez": ("humour", "Il est juste sous ton nez", ("mat1",)),
-    "costaud": ("défi", "Accroche-toi, c'est du costaud", ("mat3",)),
-    "matos": ("argot", "Y'a du matos à gratter", ("gain",)),
-    "pigeon": ("argot", "Qui va se faire pigeonner ?", ("gain",)),
-    "soldes": ("humour", "C'est les soldes, sers-toi", ("gain",)),
+    "up_for_it": ("défi", "You up for this?", None),
+    "snack": ("humour", "Put the snack down and think", None),
+    "grandma": ("humour", "Even my grandma saw it", None),
+    "buffering": ("humour", "Brain still buffering?", None),
+    "wake_up": ("humour", "Wakey wakey, brain cells", None),
+    "spicy": ("argot", "Careful, this one's spicy", None),
+    "filthy": ("argot", "There's a filthy move here", None),
+    "see_it": ("défi", "Do you see it yet?", None),
+    "easy_pain": ("défi", "Easy or pure pain?", None),
+    "stings": ("défi", "Heads up, this one stings", None),
+    "coffee": ("humour", "Coffee first, then this", None),
+    "cook": ("argot", "Hold on, let me cook", None),
+    "cap": ("argot", "You found it? No cap?", None),
+    "clock": ("défi", "{s} seconds, chief", None),
+    "family": ("humour", "Tenser than a family dinner", None),
+    "wifi": ("humour", "Is your brain on airplane mode?", None),
+    "king_cooked": ("argot", "This king is cooked. But how?", MATS),
+    "wheres_mate": ("argot", "Yo, where's the mate?", MATS),
+    "one_done": ("défi", "One move and done", ("mat1",)),
+    "nose": ("humour", "It's right under your nose", ("mat1",)),
+    "buckle": ("défi", "Buckle up, it's a tough one", ("mat3",)),
+    "free_stuff": ("argot", "Somebody left free stuff", ("gain",)),
+    "robbed": ("argot", "Who's about to get robbed?", ("gain",)),
+    "sale": ("humour", "Everything must go, help yourself", ("gain",)),
 }
 
 SOLUTIONS = {
-    "bim": "Et là, bim",
-    "soluce": "Allez, la soluce",
-    "balance": "OK, je balance tout",
-    "regarde": "Mate-moi ça",
-    "tranquille": "Tranquille, regarde",
-    "cadeau": "Tiens, c'est cadeau",
-    "magie": "Abracadabra",
+    "boom": "And boom",
+    "spill": "OK, I'll spill it",
+    "watch": "Watch this",
+    "easy_now": "Easy now, look",
+    "gift": "Here, it's on the house",
+    "magic": "Abracadabra",
+    "tea": "Here's the tea",
 }
 
 FINS = {
-    "ciao": ("Et c'est ciao", ("mat1", "mat2", "mat3")),
-    "plie": ("Plié, emballé", ("mat1", "mat2", "mat3")),
-    "rideau": ("Rideau, merci bonsoir", ("mat1", "mat2", "mat3")),
-    "ko": ("Le roi est KO", ("mat1", "mat2", "mat3")),
-    "sieste": ("Le roi part à la sieste", ("mat1", "mat2", "mat3")),
-    "poche": ("Et hop, dans la poche", ("gain",)),
-    "monnaie": ("Par ici la monnaie", ("gain",)),
-    "merci": ("Merci pour le cadeau", ("gain",)),
-    "carotte": ("Carotte, ça fait mal", ("gain",)),
+    "gg": ("GG, go next", MATS),
+    "goodnight": ("And that's goodnight", MATS),
+    "curtains": ("Curtains. Thank you, bye", MATS),
+    "ko": ("King down", MATS),
+    "nap": ("The king is taking a nap", MATS),
+    "pocket": ("Straight into the pocket", ("gain",)),
+    "kaching": ("Ka-ching", ("gain",)),
+    "thanks": ("Thanks for the gift", ("gain",)),
+    "ouch": ("Ouch, that's gotta hurt", ("gain",)),
 }
 
 ABONNEMENTS = {
-    "coach": "Abonne-toi, c'est moins cher qu'un coach.",
-    "elo": "Abonne-toi, ton Elo te dira merci.",
-    "seche": "T'as séché ? Abonne-toi, on bosse ça.",
-    "suite": "Abonne-toi, la suite arrive vite.",
-    "mord": "Abonne-toi, promis on mord pas.",
-    "echec": "T'abonner, c'est jamais un échec.",
-    "potes": "Abonne-toi et mets la misère à tes potes.",
+    "coach": "Follow me, I'm cheaper than a coach.",
+    "elo": "Follow me, your Elo will thank you.",
+    "missed": "Missed it? Follow, we'll fix that.",
+    "next": "Follow me, next one's coming soon.",
+    "bite": "Follow me, I promise I don't bite.",
+    "blunder": "Following is never a blunder.",
+    "friends": "Follow me and humble your friends.",
 }
 
 QUESTIONS = {
-    "temps": "T'as mis combien de temps ? Balance en commentaire 👇",
-    "honnete": "Sois honnête : t'as trouvé ou t'as attendu la fin ? 😏",
-    "pote": "Envoie ça au pote qui se prend pour Kasparov ♟️",
-    "premier": "C'était quoi ton premier réflexe ? Dis tout, on juge pas (trop) 😅",
-    "note": "Facile ou relou ? Mets une note sur 10 👇",
-    "sauve": "Garde la vidéo sous le coude pour frimer au club 😎",
+    "time": "How long did it take you? Drop it in the comments 👇",
+    "honest": "Be honest: did you find it or just wait for the answer? 😏",
+    "friend": "Send this to the friend who thinks they're Magnus ♟️",
+    "first": "What was your first instinct? No judgment (okay, a little) 😅",
+    "rate": "Light work or brutal? Rate it out of 10 👇",
+    "save": "Save this one and flex at your next club night 😎",
 }
 
 HASHTAGS = {
-    "large": "#echecs #chess #pourtoi #jeu",
-    "tactique": "#echecs #tactique #chesspuzzle #apprendresurtiktok",
-    "francais": "#echecs #echecsfrancais #jeudechecs #humour",
-    "defi": "#echecs #defi #casse_tete #chesstok",
+    "broad": "#chess #chesstok #fyp #puzzle #chikchok",
+    "tactics": "#chess #chesspuzzle #chesstactics #learnontiktok #chikchok",
+    "community": "#chess #chessplayer #chessgame #chesshumor #chikchok",
+    "challenge": "#chess #chesschallenge #brainteaser #chesstok #chikchok",
 }
+
+
+def camp(blancs):
+    return "White" if blancs else "Black"
 
 
 def objectif(type_, joueur):
     if type_ == "gain":
-        return f"{joueur} jouent et gagnent du matériel."
-    return f"{joueur} jouent. Mat en {type_[-1]}."
+        return f"{joueur} to move and win material."
+    return f"{joueur} to move. Mate in {type_[-1]}."
+
+
+def compte_a_rebours(reste):
+    return "Last second" if reste == 1 else f"{reste} seconds left"
+
+
+def niveau(valeur):
+    return f"Rated {valeur}"

@@ -18,11 +18,11 @@ RACINE = Path(__file__).resolve().parent.parent
 
 
 COLONNES = ("publication", "probleme", "niveau", "type", "ton", "accroche", "texte_accroche", "palette", "rebours",
-            "reflexion", "duree", "son", "solution", "fin", "abonnement", "question", "hashtags")
+            "reflexion", "duree", "son", "solution", "fin", "abonnement", "question", "hashtags", "langue")
 
 
 def legende(probleme, style):
-    joueur = "Les Blancs" if chess.Board(probleme["fen"]).turn else "Les Noirs"
+    joueur = textes.camp(chess.Board(probleme["fen"]).turn)
     accroche = textes.ACCROCHES[style["accroche"]][1].format(s=style["reflexion"])
     return (f"{accroche}\n{textes.objectif(style['type'], joueur)}\n{textes.QUESTIONS[style['question']]}"
             f"\n\n{textes.HASHTAGS[style['hashtags']]}")
@@ -58,7 +58,7 @@ def creer(date, creneau, racine=RACINE):
     (dossier / "publication.json").write_text(
         json.dumps({"legende": legende(probleme, style), "style": style, "probleme": probleme},
                    ensure_ascii=False, indent=2) + "\n", "utf-8")
-    ligne = {"publication": nom, "probleme": probleme["id"], "niveau": probleme["niveau"], "duree": round(scene.duree, 1),
+    ligne = {"publication": nom, "probleme": probleme["id"], "niveau": probleme["niveau"], "duree": round(scene.duree, 1), "langue": textes.LANGUE,
              "texte_accroche": textes.ACCROCHES[style["accroche"]][1].format(s=style["reflexion"]), **style}
     with open(racine / "historique.csv", "a", encoding="utf-8", newline="") as f:
         csv.DictWriter(f, COLONNES, lineterminator="\n").writerow(ligne)

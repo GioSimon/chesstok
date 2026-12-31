@@ -1,11 +1,5 @@
-"""Vérification des problèmes et notation française."""
+"""Vérification des problèmes."""
 import chess
-
-LETTRES = str.maketrans("KQRBN", "RDTFC")
-
-
-def san_fr(plateau, coup):
-    return plateau.san(coup).translate(LETTRES)
 
 
 def coups_gagnants(plateau, n):

@@ -1,4 +1,4 @@
-# Chesstok
+# Chikchok
 
 Trois fois par jour (matin, midi, soir) : une vidéo de problème d'échecs est créée, déposée ici, puis envoyée
 sur TikTok par Buffer.
@@ -10,7 +10,7 @@ sur TikTok par Buffer.
 
 Chaque vidéo a un style différent (type de problème, accroche, couleurs, compte à rebours, sons, chute) tiré au hasard
 sans répéter les plus récents. `historique.csv` garde les paramètres de chaque vidéo. Le lien TikTok est dans `envoi.json`.
-Les textes se modifient dans `chesstok/textes.py`.
+Les textes sont en anglais et se modifient dans `chesstok/textes.py`.
 
 ## Mise en service
 
