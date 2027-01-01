@@ -83,6 +83,34 @@ HASHTAGS = {
 }
 
 
+# --- Énigmes de logique (les accroches et les chutes sont dans enigmes.py) ---
+
+ABONNEMENTS_LOGIQUE = {
+    "cardio": "Follow me, your brain needs cardio.",
+    "pizza": "Follow me, your pizza is safe here.",
+    "pain": "Follow me, more brain pain coming soon.",
+    "gym": "Follow me, it's cheaper than a gym.",
+    "smart": "Follow me, it looks smart on you.",
+    "revenge": "Missed it? Follow me for the rematch.",
+    "group": "Follow me and ruin the group chat.",
+}
+
+QUESTIONS_LOGIQUE = {
+    "answer": "Lock in your answer in the comments before the reveal 👇",
+    "honest": "Be honest: did you get it or just wait for the answer? 😏",
+    "friend": "Send this to the friend who's always right 🙃",
+    "time": "How long did it take you? Drop it in the comments 👇",
+    "rate": "Light work or brutal? Rate it out of 10 👇",
+    "first": "What was your first guess? No judgment (okay, a little) 😅",
+}
+
+HASHTAGS_LOGIQUE = {
+    "broad": "#brainteaser #riddle #puzzle #fyp #chikchok",
+    "logic": "#logic #logicpuzzle #brainteaser #learnontiktok #chikchok",
+    "challenge": "#riddles #brainchallenge #canyousolveit #puzzle #chikchok",
+}
+
+
 def camp(blancs):
     return "White" if blancs else "Black"
 

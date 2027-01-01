@@ -238,7 +238,10 @@ def bande_son(scene, chemin):
 
 
 def fabriquer(probleme, style, sortie):
-    scene = Scene(probleme, style)
+    return encoder(Scene(probleme, style), sortie)
+
+
+def encoder(scene, sortie):
     with tempfile.TemporaryDirectory() as tmp:
         son = Path(tmp) / "son.wav"
         bande_son(scene, son)

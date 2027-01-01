@@ -1,16 +1,28 @@
 # Chikchok
 
-Trois fois par jour (matin, midi, soir) : une vidéo de problème d'échecs est créée, déposée ici, puis envoyée
+Trois fois par jour (matin, midi, soir) : une vidéo d'énigme de logique est créée, déposée ici, puis envoyée
 sur TikTok par Buffer.
 
-1. `python -m chesstok.creer --creneau matin` (ou `midi`, `soir`) prend le prochain problème de `problemes.json`, le vérifie et écrit
+1. `python -m chesstok.creer --creneau matin` (ou `midi`, `soir`) prend la prochaine énigme, vérifie sa réponse et écrit
    `publications/AAAA-MM-JJ-matin/` (`video.mp4` et `publication.json`, qui contient la légende).
 2. Le commit sur `main` déclenche `.github/workflows/publier.yml`, qui lance `envoyer.py`.
 3. Le reçu `envoi.json` est ajouté au dossier. Il empêche de publier deux fois la même vidéo.
 
-Chaque vidéo a un style différent (type de problème, accroche, couleurs, compte à rebours, sons, chute) tiré au hasard
+Chaque vidéo a un style différent (accroche, couleurs, compte à rebours, sons, chute) tiré au hasard
 sans répéter les plus récents. `historique.csv` garde les paramètres de chaque vidéo. Le lien TikTok est dans `envoi.json`.
 Les textes sont en anglais et se modifient dans `chesstok/textes.py`.
+
+## Énigmes
+
+Chaque jour : une suite, une affaire de suspects et une figure à compter. Chaque format change d'horaire d'un jour à
+l'autre, pour que la comparaison soit juste.
+
+- `chesstok/enigmes.py` : énigmes écrites à la main, règles, et contrôle des réponses.
+- `enigmes.json` : réserve. `python -m chesstok.generer --nombre 30` ajoute 30 énigmes par format, sans reprise.
+- Aperçu sans publier : `python -m chesstok.logique apercu suite-miroir`.
+
+Les vidéos d'échecs sont arrêtées depuis le 1er janvier 2027. Leur code (`video.Scene`, `regles.py`, `reserve.py`,
+`problemes.json`) reste là mais ne sert plus à la publication.
 
 ## Mise en service
 
@@ -29,10 +41,8 @@ Pour tout arrêter, supprimer `PUBLICATION_ACTIVE`.
 
 - Installation : `pip install -r requirements.txt`, plus `ffmpeg` et `libcairo2`.
 - Tests : `python -m unittest discover -s tests`
-- Réserve de problèmes : télécharger la [base Lichess](https://database.lichess.org/), `pip install zstandard`, puis
-  `python -m chesstok.reserve lichess_db_puzzle.csv.zst --nombre 130`.
 - Si un envoi échoue en cours de route, regarder dans Buffer avant de le relancer.
 
 ## Crédits
 
-Problèmes : base Lichess (CC0). Pièces : Colin M.L. Burnett, via python-chess. Police : Inter (SIL OFL).
+Anciennes vidéos d'échecs : base Lichess (CC0), pièces de Colin M.L. Burnett via python-chess. Police : Inter (SIL OFL).
