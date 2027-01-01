@@ -9,7 +9,8 @@ from zoneinfo import ZoneInfo
 
 import chess
 
-from . import textes
+from . import logique, textes
+from .enigmes import TOUTES, controler
 from .regles import verifier
 from .style import tirer, type_suivant
 from .video import fabriquer
@@ -33,6 +34,12 @@ def lire_historique(racine):
         return list(csv.DictReader(f))
 
 
+def ordre_logique(racine):
+    """Énigmes à publier, dans l'ordre. Sans logique.json, il n'y a que des échecs."""
+    fichier = racine / "logique.json"
+    return json.loads(fichier.read_text("utf-8")) if fichier.exists() else []
+
+
 def creer(date, creneau, racine=RACINE):
     nom = f"{date}-{creneau}"
     dossier = racine / "publications" / nom
@@ -45,24 +52,35 @@ def creer(date, creneau, racine=RACINE):
     libres = [p for p in json.loads((racine / "problemes.json").read_text("utf-8")) if p["id"] not in deja]
     if not libres:
         raise SystemExit("Réserve de problèmes épuisée : relancer chesstok.reserve.")
-    type_ = type_suivant(passe, {p["type"] for p in libres})
-    probleme = next(p for p in libres if p["type"] == type_)
-    verifier(probleme)
-    style = tirer(type_, passe, nom)
+    enigme = logique.prochaine(ordre_logique(racine), passe, str(date), creneau)
+    if enigme:
+        controler(enigme)
+        probleme = {"id": enigme, "niveau": ""}
+        style = logique.tirer(enigme, passe)
+        texte_accroche, texte = TOUTES[enigme]["accroche"], logique.legende(enigme, style)
+        produire = lambda sortie: logique.fabriquer(enigme, style, sortie)
+    else:
+        type_ = type_suivant(passe, {p["type"] for p in libres}, creneau)
+        probleme = next(p for p in libres if p["type"] == type_)
+        verifier(probleme)
+        style = tirer(type_, passe, nom)
+        texte_accroche = textes.ACCROCHES[style["accroche"]][1].format(s=style["reflexion"])
+        texte = legende(probleme, style)
+        produire = lambda sortie: fabriquer(probleme, style, sortie)
     dossier.mkdir(parents=True)
     try:
-        scene = fabriquer(probleme, style, dossier / "video.mp4")
+        scene = produire(dossier / "video.mp4")
     except BaseException:
         shutil.rmtree(dossier)
         raise
     (dossier / "publication.json").write_text(
-        json.dumps({"legende": legende(probleme, style), "style": style, "probleme": probleme},
+        json.dumps({"legende": texte, "style": style, "probleme": probleme},
                    ensure_ascii=False, indent=2) + "\n", "utf-8")
     ligne = {"publication": nom, "probleme": probleme["id"], "niveau": probleme["niveau"], "duree": round(scene.duree, 1), "langue": textes.LANGUE,
-             "texte_accroche": textes.ACCROCHES[style["accroche"]][1].format(s=style["reflexion"]), **style}
+             "texte_accroche": texte_accroche, **style}
     with open(racine / "historique.csv", "a", encoding="utf-8", newline="") as f:
         csv.DictWriter(f, COLONNES, lineterminator="\n").writerow(ligne)
-    print(f"{nom} créé : {style}. Encore {len(libres) - 1} problèmes en réserve.")
+    print(f"{nom} créé : {style}. Encore {len(libres) - (not enigme)} problèmes en réserve.")
 
 
 if __name__ == "__main__":

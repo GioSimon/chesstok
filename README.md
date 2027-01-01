@@ -12,6 +12,14 @@ Chaque vidéo a un style différent (type de problème, accroche, couleurs, comp
 sans répéter les plus récents. `historique.csv` garde les paramètres de chaque vidéo. Le lien TikTok est dans `envoi.json`.
 Les textes sont en anglais et se modifient dans `chesstok/textes.py`.
 
+## Énigmes de logique
+
+Pendant 3 semaines, une vidéo sur trois est une énigme sans échecs (suite, suspects ou figure à compter). `logique.json`
+donne l'ordre des 21 énigmes. L'horaire change chaque jour pour que la comparaison avec les échecs soit juste. Quand la
+liste est finie, les trois vidéos redeviennent des échecs. Pour arrêter avant, supprimer `logique.json`.
+Les énigmes sont dans `chesstok/enigmes.py`, qui vérifie que chaque réponse est juste avant de créer la vidéo.
+Aperçu sans publier : `python -m chesstok.logique apercu suite-miroir`.
+
 ## Mise en service
 
 1. Relier le compte TikTok (public) à [Buffer](https://buffer.com).
