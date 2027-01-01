@@ -1,0 +1,27 @@
+{
+  "legende": "Yo, where's the mate?\nBlack to move. Mate in 1.\nSend this to the friend who thinks they're Magnus ♟️\n\n#chess #chesstok #fyp #puzzle #chikchok",
+  "style": {
+    "type": "mat1",
+    "palette": "brique",
+    "accroche": "wheres_mate",
+    "solution": "boom",
+    "fin": "gg",
+    "abonnement": "friends",
+    "question": "friend",
+    "hashtags": "broad",
+    "rebours": "barre",
+    "son": "coeur",
+    "reflexion": 7,
+    "ton": "argot"
+  },
+  "probleme": {
+    "id": "004JD",
+    "type": "mat1",
+    "niveau": 1306,
+    "fen": "3r4/R7/2p5/p1P2p2/1p4k1/nP2K3/P3NP2/8 b - - 4 41",
+    "solution": [
+      "a3c2"
+    ],
+    "source": "lichess.org/training/004JD · niveau 1306"
+  }
+}
