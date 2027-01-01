@@ -2,6 +2,7 @@
 
 Aperçu sans publication : python -m chesstok.logique DOSSIER [identifiant ...]
 """
+import datetime
 import random
 import sys
 from pathlib import Path
@@ -9,7 +10,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from . import textes
-from .enigmes import FIGURES, SUITES, SUSPECTS, TOUTES, controler, format_de, formes, notes
+from .enigmes import REGLES, TOUTES, controler, format_de, formes, notes
 from .style import PALETTES, REBOURS, SONS, choisir
 from .video import COTE, ENCRE, GLISSE, H, L, X0, Y0, Scene, ajuster, encoder, police
 
@@ -97,18 +98,19 @@ class Suite(Enigme):
             x = X0 + (COTE - large) / 2 * (1 - u) + 40 * u
             encre = self.sur_accent if mystere and trouve else self.c_accent if mystere else self.c_texte
             d.text((x, y + 65), texte, font=f, fill=encre, anchor="lm")
-            if i < k:
+            note = dict(self.notes[:k]).get(i)
+            if note:
                 place, taille = COTE - 120 - large, 56
-                while taille > 40 and d.textlength(self.notes[i], font=police("Bold", taille)) > place:
+                while taille > 40 and d.textlength(note, font=police("Bold", taille)) > place:
                     taille -= 2
                 fn = police("Bold", taille)
-                rangs = lignes(d, self.notes[i], fn, place)
+                rangs = lignes(d, note, fn, place)
                 for j, rang in enumerate(rangs):
                     d.text((X0 + COTE - 40, y + 65 + 46 * (j - (len(rangs) - 1) / 2)), rang, font=fn,
-                           fill=self.sur_accent if mystere else self.c_accent if i == k - 1 else self.c_doux, anchor="rm")
+                           fill=self.sur_accent if mystere else self.c_accent if i == self.notes[k - 1][0] else self.c_doux, anchor="rm")
 
     def explication(self, d, k):
-        self.phrase(d, self.e["phrase"])
+        self.phrase(d, REGLES[self.e["regle"]][3])
 
 
 class Suspects(Enigme):
@@ -119,7 +121,9 @@ class Suspects(Enigme):
         self.pied = self.e["regle"]
 
     def dessin(self, img, d, t, k):
-        _, vises, juges = self.e["etapes"][k - 1] if k else ("", (), "")
+        # Le 4e élément, s'il existe, montre les vérités dans l'hypothèse de cette étape.
+        _, vises, juges, *hypothese = self.e["etapes"][k - 1] if k else ("", (), "")
+        verites = hypothese[0] if hypothese else self.e["verites"]
         n = len(self.e["noms"])
         haut_carte = (COTE - 20 * (n - 1)) // n
         for i, (nom, (dit, _)) in enumerate(zip(self.e["noms"], self.e["dits"])):
@@ -139,7 +143,7 @@ class Suspects(Enigme):
             for j, rang in enumerate(rangs):
                 d.text((x, haut + 86 + 56 * j), rang, font=f, fill=self.c_texte, anchor="ls")
             if str(i) in juges:
-                mot, teinte = ("TRUE", VRAI) if self.e["verites"][i] == "T" else ("FALSE", FAUX)
+                mot, teinte = ("TRUE", VRAI) if verites[i] == "T" else ("FALSE", FAUX)
                 d.rounded_rectangle((X0 + COTE - 160, y + 12, X0 + COTE - 22, y + 58), 14, fill=teinte)
                 d.text((X0 + COTE - 91, y + 35), mot, font=police("ExtraBold", 32), fill=ENCRE, anchor="mm")
 
@@ -211,18 +215,23 @@ def fabriquer(id_, style, sortie):
     return encoder(SCENES[format_de(id_)](id_, style), sortie)
 
 
-def prochaine(ordre, passe, date, creneau):
-    """Énigme à publier à ce créneau, ou None s'il revient aux échecs.
+CRENEAUX = ("matin", "midi", "soir")
 
-    Une énigme par jour au plus. L'horaire tourne, et chaque format passe par chaque horaire.
+
+def prochaine(passe, date, creneau, toutes=TOUTES):
+    """Énigme à publier et nombre de jours de réserve restants ensuite.
+
+    Un format par créneau. Le format change d'horaire chaque jour, pour que la comparaison soit juste.
     """
-    faites = [p for p in passe if p["probleme"] in TOUTES]
-    if any(p["publication"].startswith(date) for p in faites):
-        return None
-    deja = {p["probleme"] for p in faites}
-    reste = [i for i in ordre if i not in deja]
-    n = len(ordre) - len(reste)
-    return reste[0] if reste and ("matin", "midi", "soir")[(n + n // 3) % 3] == creneau else None
+    deja = {p["probleme"] for p in passe}
+    restes = {f: [i for i in toutes if format_de(i) == f and i not in deja] for f in SCENES}
+    formats = list(SCENES)
+    rang = (datetime.date.fromisoformat(date).toordinal() + CRENEAUX.index(creneau)) % 3
+    choix = restes[formats[rang]] or max(restes.values(), key=len)
+    if not choix:
+        raise SystemExit("Réserve d'énigmes épuisée : relancer chesstok.generer.")
+    id_ = choix.pop(0)
+    return id_, min(map(len, restes.values()))
 
 
 if __name__ == "__main__":

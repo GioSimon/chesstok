@@ -37,15 +37,8 @@ def tirer(type_, passe, graine):
     return style
 
 
-def type_suivant(passe, disponibles, creneau=None):
-    """Fait tourner les 4 types. Avec un créneau, équilibre aussi les types à cet horaire."""
+def type_suivant(passe, disponibles):
+    """Fait tourner les 4 types ; avec 3 créneaux, chaque type passe à toutes les heures."""
     vus = [p["type"] for p in passe]
     age = {t: next((i for i, v in enumerate(reversed(vus)) if v == t), 10**6 - TYPES.index(t)) for t in TYPES}
-    choix = [t for t in TYPES if t in disponibles]
-    if creneau is None:
-        return max(choix, key=age.get)
-    ici = [p["type"] for p in passe if p["publication"].endswith("-" + creneau)]
-    # Jamais l'un des deux derniers types d'échecs, sauf s'il ne reste qu'eux.
-    recents = [v for v in reversed(vus) if v in TYPES][:2]
-    choix = [t for t in choix if t not in recents] or choix
-    return max(choix, key=lambda t: (-ici.count(t), age[t]))
+    return max((t for t in TYPES if t in disponibles), key=age.get)

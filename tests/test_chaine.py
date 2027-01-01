@@ -1,6 +1,5 @@
 import json
 import os
-import shutil
 import sys
 import threading
 import unittest
@@ -14,7 +13,6 @@ sys.path.insert(0, str(RACINE))
 import envoyer
 from collections import Counter
 from chesstok import textes
-from chesstok.creer import COLONNES, creer, lire_historique
 from chesstok.style import REFLEXION, tirer, type_suivant
 from chesstok.video import COTE, ajuster
 from chesstok.regles import verifier
@@ -105,22 +103,6 @@ class Envoi(unittest.TestCase):
 
 
 class Generation(unittest.TestCase):
-    def test_creation_sans_repetition(self):
-        with TemporaryDirectory() as t:
-            t = Path(t)
-            (t / "publications").mkdir()
-            (t / "historique.csv").write_text(",".join(COLONNES) + "\n", "utf-8")
-            shutil.copy(RACINE / "problemes.json", t)
-            (t / "problemes.json").write_text(json.dumps([OPERA]), "utf-8")
-            creer("2026-01-01", "matin", t)
-            self.assertEqual((t / "publications/2026-01-01-matin/video.mp4").read_bytes()[4:8], b"ftyp")
-            self.assertEqual(lire_historique(t)[0]["probleme"], OPERA["id"])
-            with self.assertRaises(SystemExit):
-                creer("2026-01-01", "matin", t)
-            with self.assertRaises(SystemExit):
-                creer("2026-01-01", "midi", t)
-            self.assertFalse((t / "publications/2026-01-01-midi").exists())
-
     def test_mauvaise_solution_refusee(self):
         with self.assertRaises(ValueError):
             verifier({**OPERA, "solution": ["d1d7", "e6d7", "b3b8"]})

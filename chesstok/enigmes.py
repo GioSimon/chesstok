@@ -4,7 +4,10 @@
 Ne jamais y mettre de statistique inventée (« 90% of people fail this »).
 """
 import itertools
+import json
 import math
+from fractions import Fraction
+from pathlib import Path
 
 # --- Suites : chaque terme découle du précédent, ou de son rang (`rang`) ---------------------------
 
@@ -26,42 +29,103 @@ NOMBRES = ("zero", "one", "two", "three", "four", "five")
 fois = lambda n: " × ".join(str(n))
 plus = lambda l: " + ".join(map(str, l))
 
-# règle(terme) -> terme suivant ; note(terme, suivant) -> calcul montré
+
+
+def premier(k):
+    """k-ième nombre premier."""
+    n = 1
+    while k:
+        n += 1
+        k -= all(n % d for d in range(2, math.isqrt(n) + 1))
+    return n
+
+
+def trie(n, sens):
+    return "".join(sorted(f"{n:04d}", reverse=sens))
+
+
+# nom: (mode, règle, calcul montré, phrase). Mode « suite » : règle(termes déjà connus) -> terme suivant, à partir
+# de `amorce` termes donnés. Mode « rang » : règle(rang) -> terme.
 REGLES = {
-    "produit": (lambda n: math.prod(chiffres(n)), lambda n, s: f"{fois(n)} = {s}"),
-    "lecture": (lambda n: int("".join(f"{k}{c}" for k, c in lire(n))),
-                lambda n, s: ", ".join(f"{NOMBRES[k]} {c}{'s' * (k > 1)}" for k, c in lire(n))),
-    "miroir": (lambda n: n + retourne(n), lambda n, s: f"{n} + {retourne(n)} = {s}"),
-    "carres": (lambda n: sum(c * c for c in chiffres(n)),
-               lambda n, s: " + ".join(f"{c}²" for c in chiffres(n)) + f" = {s}"),
-    "somme": (lambda n: n + sum(chiffres(n)), lambda n, s: f"{n} + {plus(chiffres(n))} = {s}"),
-    "double": (lambda n: retourne(2 * n), lambda n, s: f"{n} × 2 = {2 * n}, flip"),
-    "envers": (lambda r: retourne(r * r), lambda r, s: f"{r}² = {r * r}"),
+    "produit": (1, lambda h: math.prod(chiffres(h[-1])), lambda h, s: f"{fois(h[-1])} = {s}",
+                "Multiply the digits. Repeat."),
+    "lecture": (1, lambda h: int("".join(f"{k}{c}" for k, c in lire(h[-1]))),
+                lambda h, s: ", ".join(f"{NOMBRES[k]} {c}{'s' * (k > 1)}" for k, c in lire(h[-1])),
+                "Just read each line out loud."),
+    "miroir": (1, lambda h: h[-1] + retourne(h[-1]), lambda h, s: f"{h[-1]} + {retourne(h[-1])} = {s}",
+               "Add the number to its own reflection."),
+    "carres": (1, lambda h: sum(c * c for c in chiffres(h[-1])),
+               lambda h, s: " + ".join(f"{c}²" for c in chiffres(h[-1])) + f" = {s}",
+               "Square every digit, then add them up."),
+    "somme": (1, lambda h: h[-1] + sum(chiffres(h[-1])), lambda h, s: f"{h[-1]} + {plus(chiffres(h[-1]))} = {s}",
+              "Add the number's own digits to it."),
+    "double": (1, lambda h: retourne(2 * h[-1]), lambda h, s: f"{h[-1]} × 2 = {2 * h[-1]}, flip",
+               "Double it, then flip it."),
+    "syracuse": (1, lambda h: 3 * h[-1] + 1 if h[-1] % 2 else h[-1] // 2,
+                 lambda h, s: f"{h[-1]} × 3 + 1 = {s}" if h[-1] % 2 else f"{h[-1]} ÷ 2 = {s}",
+                 "Odd: triple it, add 1. Even: cut it in half."),
+    "croissant": (1, lambda h: (h[-1] + 1) * len(h), lambda h, s: f"{h[-1]} × {len(h)} + {len(h)} = {s}",
+                  "Times 1 plus 1, times 2 plus 2, and so on."),
+    "alterne": (1, lambda h: 2 * h[-1] if len(h) % 2 else h[-1] - 3,
+                lambda h, s: f"{h[-1]} × 2 = {s}" if len(h) % 2 else f"{h[-1]} − 3 = {s}",
+                "Double it, take away 3, repeat."),
+    "kaprekar": (1, lambda h: int(trie(h[-1], True)) - int(trie(h[-1], False)),
+                 lambda h, s: f"{trie(h[-1], True)} − {trie(h[-1], False)} = {s}",
+                 "Digits sorted down, minus digits sorted up."),
+    "sylvestre": (1, lambda h: h[-1] * (h[-1] - 1) + 1, lambda h, s: f"{h[-1]} × {h[-1] - 1} + 1 = {s}",
+                  "Times the number just below it, plus 1."),
+    "deux": (2, lambda h: h[-1] * h[-2], lambda h, s: f"{h[-2]} × {h[-1]} = {s}", "Multiply the last two."),
+    "trois": (3, lambda h: sum(h[-3:]), lambda h, s: f"{plus(h[-3:])} = {s}", "Add the last three numbers."),
+    "pell": (2, lambda h: 2 * h[-1] + h[-2], lambda h, s: f"2 × {h[-1]} + {h[-2]} = {s}",
+             "Double the last one, add the one before."),
+    "carremoins": (2, lambda h: h[-1] ** 2 - h[-2], lambda h, s: f"{h[-1]}² − {h[-2]} = {s}",
+                   "Square the last one, minus the one before."),
+    "envers": ("rang", lambda r: retourne(r * r), lambda r, s: f"{r}² = {r * r}", "Square numbers, written backwards."),
+    "factorielle": ("rang", lambda r: math.factorial(r) + r,
+                    lambda r, s: f"{' × '.join(map(str, range(1, r + 1)))} + {r}", "Multiply up to n, then add n."),
+    "premiers": ("rang", lambda r: premier(r) ** 2, lambda r, s: f"{premier(r)}²", "Prime numbers, squared."),
+    "rangpremier": ("rang", lambda r: r * premier(r), lambda r, s: f"{r} × {premier(r)}",
+                    "1, 2, 3... times the prime numbers."),
+    "puissance": ("rang", lambda r: r ** r, lambda r, s: f"{r} to the power {r}", "Each number to its own power."),
+    "cubes": ("rang", lambda r: r ** 3 - r, lambda r, s: f"{r}³ − {r}", "A cube, minus its own side."),
+    "deuxmoins": ("rang", lambda r: 2 ** r - r, lambda r, s: f"{2 ** r} − {r}", "Powers of 2, minus 1, 2, 3, 4..."),
+    "binaire": ("rang", lambda r: int(f"{r:b}"), lambda r, s: f"{r} in binary", "Just counting. In binary."),
 }
+
+
+def derouler(regle, depart, n=6):
+    """Les n premiers termes ; `depart` est un rang ou la liste des termes donnés."""
+    mode, f = REGLES[regle][:2]
+    if mode == "rang":
+        return tuple(f(depart + i) for i in range(n))
+    h = list(depart)
+    while len(h) < n:
+        h.append(f(h))
+    return tuple(h)
+
 
 SUITES = {
     "suite-produit": {
-        "regle": "produit", "termes": (679, 378, 168, 48, 32, 6), "phrase": "Multiply the digits. Repeat.",
+        "regle": "produit", "termes": (679, 378, 168, 48, 32, 6),
         "accroche": "Looks random. It's not.", "chute": "Sneaky, right?",
         "style": {"palette": "marine", "solution": "spill", "abonnement": "cardio", "son": "marimba", "rebours": "barre"}},
     "suite-miroir": {
-        "regle": "miroir", "termes": (12, 33, 66, 132, 363, 726), "phrase": "Add the number to its own reflection.",
+        "regle": "miroir", "termes": (12, 33, 66, 132, 363, 726),
         "accroche": "It starts nice. It doesn't last.", "chute": "Mirror, mirror"},
     "suite-carres": {
-        "regle": "carres", "termes": (4, 16, 37, 58, 89, 145), "phrase": "Square every digit, then add them up.",
+        "regle": "carres", "termes": (4, 16, 37, 58, 89, 145),
         "accroche": "Your calculator won't save you", "chute": "Digits did this"},
     "suite-envers": {
-        "regle": "envers", "rang": 2, "termes": (4, 9, 61, 52, 63, 94), "phrase": "Square numbers, written backwards.",
+        "regle": "envers", "rang": 2, "termes": (4, 9, 61, 52, 63, 94),
         "accroche": "Something's off here", "chute": "Backwards. Rude, I know"},
     "suite-lecture": {
         "regle": "lecture", "termes": (3, 13, 1113, 3113, 132113, 1113122113),
-        "phrase": "Just read each line out loud.",
         "accroche": "Say it out loud. Trust me.", "chute": "No math. Zero. Sorry"},
     "suite-somme": {
-        "regle": "somme", "termes": (47, 58, 71, 79, 95, 109), "phrase": "Add the number's own digits to it.",
+        "regle": "somme", "termes": (47, 58, 71, 79, 95, 109),
         "accroche": "Primes? Nope. Keep looking.", "chute": "It was feeding itself"},
     "suite-double": {
-        "regle": "double", "termes": (13, 62, 421, 248, 694, 8831), "phrase": "Double it, then flip it.",
+        "regle": "double", "termes": (13, 62, 421, 248, 694, 8831),
         "accroche": "This one cooked my brain", "chute": "Double, flip, cry"},
 }
 
@@ -266,22 +330,53 @@ def formes(traits, forme):
 # --- Contrôle -------------------------------------------------------------------------------------
 
 def notes(e):
-    """Calculs montrés ligne par ligne : vers le terme suivant, ou, pour `rang`, sur le terme lui-même."""
-    regle, note = REGLES[e["regle"]]
-    if "rang" in e:
-        return [note(e["rang"] + i, t) for i, t in enumerate(e["termes"])]
-    return [note(a, b) for a, b in zip(e["termes"], e["termes"][1:])]
+    """(ligne, calcul montré), dans l'ordre de la solution."""
+    mode, _, note, _ = REGLES[e["regle"]]
+    t = e["termes"]
+    if mode == "rang":
+        return [(i, note(e["rang"] + i, x)) for i, x in enumerate(t)]
+    return [(i - 1, note(list(t[:i]), t[i])) for i in range(mode, 6)]
+
+
+def depart(e):
+    mode = REGLES[e["regle"]][0]
+    return e["rang"] if mode == "rang" else e["termes"][:mode]
+
+
+def autres_reponses(termes):
+    """Réponses que donnerait une autre règle, connue ou très simple, aux mêmes cinq termes."""
+    v, trouvees = [Fraction(x) for x in termes[:5]], set()
+    for nom, (mode, *_) in REGLES.items():
+        for d in range(1, 13) if mode == "rang" else [termes[:mode]]:
+            try:
+                t = derouler(nom, d)
+            except (ValueError, KeyError, IndexError):  # règle sans objet pour ces nombres
+                continue
+            if t[:5] == tuple(termes[:5]):
+                trouvees.add(t[5])
+    d1 = [b - a for a, b in zip(v, v[1:])]
+    d2 = [b - a for a, b in zip(d1, d1[1:])]
+    if len(set(d2)) == 1:  # polynôme de degré 2 au plus
+        trouvees.add(v[4] + d1[3] + d2[0])
+    if d1[0] and all(d1[i + 1] * d1[0] == d1[i] * d1[1] for i in range(3)):  # u' = a·u + b
+        trouvees.add(v[4] + d1[3] * d1[1] / d1[0])
+    det = v[1] * v[1] - v[0] * v[2]
+    if det:  # u'' = p·u' + q·u
+        p, q = (v[2] * v[1] - v[0] * v[3]) / det, (v[1] * v[3] - v[2] * v[2]) / det
+        if v[4] == p * v[3] + q * v[2]:
+            trouvees.add(p * v[4] + q * v[3])
+    return trouvees - {termes[5]}
 
 
 def controler(id_):
-    if id_ in SUITES:
-        e = SUITES[id_]
-        regle, t = REGLES[e["regle"]][0], e["termes"]
-        attendu = tuple(regle(e["rang"] + i) for i in range(6)) if "rang" in e else (t[0], *map(regle, t[:-1]))
-        if t != attendu:
-            raise ValueError(f"{id_} : la règle donne {attendu}")
-    elif id_ in SUSPECTS:
-        e = SUSPECTS[id_]
+    e = TOUTES[id_]
+    if "termes" in e:
+        t = tuple(e["termes"])
+        if t != derouler(e["regle"], depart(e)):
+            raise ValueError(f"{id_} : la règle donne {derouler(e['regle'], depart(e))}")
+        if autres_reponses(t):
+            raise ValueError(f"{id_} : une autre règle donne {autres_reponses(t)}")
+    elif "dits" in e:
         verites = tuple(c == "T" for c in e["verites"])
         if mondes(e) != [(None if e.get("sans_coupable") else e["reponse"], verites)]:
             raise ValueError(f"{id_} : solutions trouvées {mondes(e)}")
@@ -290,12 +385,125 @@ def controler(id_):
         if len(e["etapes"][-1][2]) != len(e["noms"]):
             raise ValueError(f"{id_} : verdicts incomplets")
     else:
-        e = FIGURES[id_]
         if len(formes(e["traits"], e["forme"])) != e["total"]:
             raise ValueError(f"{id_} : total faux")
 
 
-TOUTES = {**SUITES, **SUSPECTS, **FIGURES}
+# --- Réserve produite par generer.py --------------------------------------------------------------
+
+def figure(base, args, sans=()):
+    """Figure d'une famille, dont on retire les traits `sans`."""
+    traits = BASES[base](*args)
+    return [t for i, t in enumerate(traits) if i not in sans]
+
+
+def etages(n):
+    return [(A, B), (B, C), (C, A)] + [s for t in (i / n for i in range(1, n)) for s in (
+        (entre(A, B, t), entre(A, C, t)), (entre(B, A, t), entre(B, C, t)), (entre(C, A, t), entre(C, B, t)))]
+
+
+# Les bords viennent en premier : generer.py ne les retire jamais.
+BASES = {
+    "eventail": lambda a, b: [(A, B), (B, C), (C, A)] + [(B, entre(C, A, i / (a + 1))) for i in range(1, a + 1)]
+                             + [(C, entre(B, A, i / (b + 1))) for i in range(1, b + 1)],
+    "pyramide": etages,
+    "etoile": lambda: [(p, q) for k in (1, 2) for p, q in zip(pentagone(), pentagone()[k:] + pentagone()[:k])],
+    "vitrail": lambda n: bords_dabord(grille(n)) + DIAGONALES + LOSANGE,
+    "hexagone": lambda: [(HEXA[i], HEXA[(i + k) % 6]) for k in (1, 2) for i in range(6)]
+                        + [(HEXA[i], HEXA[i + 3]) for i in range(3)],
+    "grille": lambda n, *boites: bords_dabord(grille(n))
+                                 + [t for x, y in boites for t in grille(2, x / (2 * n), y / (2 * n), 1 / n)],
+}
+
+
+def bords_dabord(traits):
+    bord = lambda t: any(t[0][i] == t[1][i] and t[0][i] in (0, 1) for i in (0, 1))
+    return sorted(traits, key=lambda t: not bord(t))
+
+
+def liste(noms, moi, qui):
+    mots = ["me" if i == moi else noms[i] for i in qui]
+    return " or ".join(mots)
+
+
+def phrase_de(noms, moi, dit):
+    genre, x = dit
+    return {"oui": lambda: f"It was {liste(noms, moi, x)}.", "non": lambda: f"It wasn't {liste(noms, moi, x)}.",
+            "ment": lambda: f"{noms[x]} is lying.", "vrai": lambda: f"{noms[x]} is telling the truth."}[genre]()
+
+
+def test_de(dit):
+    genre, x = dit
+    return {"oui": lambda q, v: q in x, "non": lambda q, v: q not in x,
+            "ment": lambda q, v: not v[x], "vrai": lambda q, v: v[x]}[genre]
+
+
+CONDITIONS = {
+    "un_vrai": ("Only one of them is telling the truth.", lambda q, v: sum(v) == 1),
+    "deux_vrais": ("Two are telling the truth. Two are lying.", lambda q, v: sum(v) == 2),
+    "un_faux": ("Only one of them is lying.", lambda q, v: sum(v) == 3),
+    "coupable_honnete": ("The culprit is the only honest one.", lambda q, v: all(x == (i == q) for i, x in enumerate(v))),
+    "coupable_menteur": ("The culprit is the only liar.", lambda q, v: all(x != (i == q) for i, x in enumerate(v))),
+}
+
+
+def si_coupable(specs, q):
+    """Vérité de chaque phrase si q est coupable ; les renvois d'une phrase à l'autre ne bouclent jamais."""
+    v = {}
+    while len(v) < len(specs):
+        avant = len(v)
+        for i, (genre, x) in enumerate(specs):
+            if genre in ("oui", "non") or x in v:
+                v[i] = test_de((genre, x))(q, v)
+        if len(v) == avant:
+            raise ValueError("phrases en boucle")
+    return tuple(v[i] for i in range(len(specs)))
+
+
+def suspects(noms, specs, condition, reponse, **reste):
+    """Complète un problème de suspects de la réserve ; la solution essaie chaque suspect tour à tour."""
+    regle, test = CONDITIONS[condition]
+    lettres = lambda v: "".join("FT"[x] for x in v)
+    etapes = []
+    for q in [i for i in range(len(noms)) if i != reponse]:
+        v = si_coupable(specs, q)
+        if test(q, v):
+            raise ValueError(f"{noms[q]} pourrait aussi être coupable")
+        if condition == "coupable_honnete":
+            faute = f"{noms[q]} would be lying" if not v[q] else \
+                f"{next(n for i, n in enumerate(noms) if v[i] and i != q)} would be honest too"
+        elif condition == "coupable_menteur":
+            faute = f"{noms[q]} would be honest" if v[q] else \
+                f"{next(n for i, n in enumerate(noms) if not v[i] and i != q)} would be lying too"
+        else:
+            n = sum(v) if condition != "un_faux" else len(v) - sum(v)
+            mot = ("truth" if condition != "un_faux" else "lie") + "s" * (n != 1)
+            faute = f"we'd get {NOMBRES[n] if n else 'zero'} {mot}"
+        etapes.append((f"If {noms[q]} did it, {faute}. Nope.", (q,), "0123", lettres(v)))
+    verites = lettres(si_coupable(specs, reponse))
+    etapes.append((f"If {noms[reponse]} did it, everything fits. Found you.", (reponse,), "0123", verites))
+    return {"noms": noms, "regle": regle, "condition": test, "reponse": reponse, "verites": verites, "etapes": etapes,
+            "dits": [(phrase_de(noms, i, s), test_de(s)) for i, s in enumerate(specs)], **reste}
+
+
+def completer(id_, e):
+    if id_.startswith("suspects-"):
+        return suspects(**e)
+    if id_.startswith("figure-"):
+        return {**e, "traits": figure(e["base"], e["args"], e["sans"])}
+    return e
+
+
+RESERVE = Path(__file__).resolve().parent.parent / "enigmes.json"
+
+
+def charger():
+    """Énigmes écrites à la main, puis réserve, dans l'ordre de publication."""
+    reserve = json.loads(RESERVE.read_text("utf-8")) if RESERVE.exists() else {}
+    return {**SUITES, **SUSPECTS, **FIGURES, **{i: completer(i, e) for i, e in reserve.items()}}
+
+
+TOUTES = charger()
 
 
 def format_de(id_):
