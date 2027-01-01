@@ -1,0 +1,29 @@
+{
+  "legende": "Even my grandma saw it\nWhite to move. Mate in 2.\nHow long did it take you? Drop it in the comments 👇\n\n#chess #chesspuzzle #chesstactics #learnontiktok #chikchok",
+  "style": {
+    "type": "mat2",
+    "palette": "foret",
+    "accroche": "grandma",
+    "solution": "easy_now",
+    "fin": "nap",
+    "abonnement": "next",
+    "question": "time",
+    "hashtags": "tactics",
+    "rebours": "barre",
+    "son": "marimba",
+    "reflexion": 11,
+    "ton": "humour"
+  },
+  "probleme": {
+    "id": "006pe",
+    "type": "mat2",
+    "niveau": 1612,
+    "fen": "r4r2/2q1Nb2/5Qpk/2n4p/pp5P/8/1PP2PP1/2KR3R w - - 0 29",
+    "solution": [
+      "e7f5",
+      "h6h7",
+      "f6g7"
+    ],
+    "source": "lichess.org/training/006pe · niveau 1612"
+  }
+}
