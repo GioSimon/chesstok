@@ -1,0 +1,29 @@
+{
+  "legende": "Do you see it yet?\nWhite to move and win material.\nSave this one and flex at your next club night 😎\n\n#chess #chesschallenge #brainteaser #chesstok #chikchok",
+  "style": {
+    "type": "gain",
+    "palette": "craie",
+    "accroche": "see_it",
+    "solution": "watch",
+    "fin": "ouch",
+    "abonnement": "elo",
+    "question": "save",
+    "hashtags": "challenge",
+    "rebours": "points",
+    "son": "horloge",
+    "reflexion": 12,
+    "ton": "défi"
+  },
+  "probleme": {
+    "id": "003S3",
+    "type": "gain",
+    "niveau": 1319,
+    "fen": "1r3k1r/pNqnppb1/6pn/2p3Np/7P/2P2Q2/PP3PP1/R1B1K2R w KQ - 3 16",
+    "solution": [
+      "g5e6",
+      "f8g8",
+      "e6c7"
+    ],
+    "source": "lichess.org/training/003S3 · niveau 1319"
+  }
+}
