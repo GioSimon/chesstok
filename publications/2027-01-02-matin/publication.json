@@ -1,0 +1,31 @@
+{
+  "legende": "Hold on, let me cook\nWhite to move. Mate in 3.\nWhat was your first instinct? No judgment (okay, a little) 😅\n\n#chess #chesspuzzle #chesstactics #learnontiktok #chikchok",
+  "style": {
+    "type": "mat3",
+    "palette": "marine",
+    "accroche": "cook",
+    "solution": "gift",
+    "fin": "ko",
+    "abonnement": "coach",
+    "question": "first",
+    "hashtags": "tactics",
+    "rebours": "chiffre",
+    "son": "horloge",
+    "reflexion": 15,
+    "ton": "argot"
+  },
+  "probleme": {
+    "id": "00JR7",
+    "type": "mat3",
+    "niveau": 1452,
+    "fen": "r5k1/pp2q1p1/2p1p2p/3nP1pP/3P2P1/2PQ1r2/PPB5/R5K1 w - - 0 24",
+    "solution": [
+      "d3h7",
+      "g8f7",
+      "c2g6",
+      "f7f8",
+      "h7h8"
+    ],
+    "source": "lichess.org/training/00JR7 · niveau 1452"
+  }
+}
