@@ -1,0 +1,29 @@
+{
+  "legende": "Brain still buffering?\nWhite to move. Mate in 2.\nHow long did it take you? Drop it in the comments 👇\n\n#chess #chessplayer #chessgame #chesshumor #chikchok",
+  "style": {
+    "type": "mat2",
+    "palette": "violet",
+    "accroche": "buffering",
+    "solution": "magic",
+    "fin": "curtains",
+    "abonnement": "blunder",
+    "question": "time",
+    "hashtags": "community",
+    "rebours": "barre",
+    "son": "marimba",
+    "reflexion": 11,
+    "ton": "humour"
+  },
+  "probleme": {
+    "id": "009BH",
+    "type": "mat2",
+    "niveau": 1400,
+    "fen": "3r3k/6p1/4Q3/4B3/1p3P2/4PKP1/3q4/8 w - - 18 52",
+    "solution": [
+      "e6h6",
+      "h8g8",
+      "h6g7"
+    ],
+    "source": "lichess.org/training/009BH · niveau 1400"
+  }
+}
